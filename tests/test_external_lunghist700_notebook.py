@@ -23,6 +23,14 @@ class ExternalLungHist700NotebookTests(unittest.TestCase):
         self.assertNotIn("optimizer.step", self.source)
         self.assertNotIn("loss.backward", self.source)
 
+    def test_every_code_cell_is_valid_python(self) -> None:
+        for index, cell in enumerate(self.notebook["cells"]):
+            if cell.get("cell_type") != "code":
+                continue
+            cell_source = "".join(cell.get("source", []))
+            with self.subTest(cell_index=index):
+                compile(cell_source, f"notebook_cell_{index}", "exec")
+
     def test_notebook_uses_official_archive_and_frozen_checkpoint(self) -> None:
         self.assertIn("https://ndownloader.figshare.com/files/45206104", self.source)
         self.assertIn("82cb8790152631eba41da228522ad0ef", self.source)

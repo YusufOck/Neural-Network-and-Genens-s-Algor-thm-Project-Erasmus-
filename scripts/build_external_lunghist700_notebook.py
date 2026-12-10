@@ -145,7 +145,7 @@ cells = [
                 if completed.returncode == 0:
                     print(f'{name} extraction completed.')
                     return True
-                output_tail = '\n'.join(completed.stdout.splitlines()[-40:])
+                output_tail = '\\n'.join(completed.stdout.splitlines()[-40:])
                 print(f'{name} failed with return code {completed.returncode}.')
                 if output_tail:
                     print(output_tail)
@@ -164,7 +164,7 @@ cells = [
                 )
                 if install.returncode != 0:
                     print('Could not install unar; falling back to 7z.')
-                    print('\n'.join(install.stdout.splitlines()[-40:]))
+                    print('\\n'.join(install.stdout.splitlines()[-40:]))
 
             extracted_ok = False
             if shutil.which('unar'):
