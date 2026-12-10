@@ -57,12 +57,19 @@ class ExternalLungHist700NotebookTests(unittest.TestCase):
         self.assertLess(self.source.index("--preflight-only"), self.source.index("AUTHORIZE_EXTERNAL_AUDIT = False"))
         self.assertIn("691 images / 45 patients", self.source)
 
-    def test_rar_extraction_uses_unar_with_7z_fallback_and_diagnostics(self) -> None:
+    def test_rar_extraction_uses_pinned_official_unrar_then_fallbacks(self) -> None:
+        self.assertIn("https://www.rarlab.com/rar/rarlinux-x64-723.tar.gz", self.source)
+        self.assertIn("759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588", self.source)
+        self.assertIn("official RARLAB unrar 7.23", self.source)
+        self.assertLess(self.source.index("official RARLAB unrar 7.23"), self.source.index("'unar'"))
         self.assertIn("apt-get', 'install', '-y', '-qq', 'unar", self.source)
         self.assertIn("['unar', '-f', '-o'", self.source)
-        self.assertIn("falling back to 7z", self.source)
         self.assertIn("stdout=subprocess.PIPE", self.source)
         self.assertIn("Send the extractor output above to Codex", self.source)
+
+    def test_each_extractor_attempt_cleans_partial_output(self) -> None:
+        self.assertIn("Never mix files from two extractors", self.source)
+        self.assertIn("shutil.rmtree(EXTRACTED)", self.source)
 
     def test_review_package_contains_all_required_evidence(self) -> None:
         for name in (

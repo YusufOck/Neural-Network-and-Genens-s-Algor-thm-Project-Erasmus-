@@ -108,3 +108,16 @@ checkpoint için raporlanır; klinik doğrulama olarak sunulmaz.
    inference koşusunda aç.
 5. Çıktı paketini yerelde hash ve metrik aritmetiğiyle yeniden doğrula.
 6. Ancak bundan sonra raporun eğri açıklaması ve dış-genelleme bölümünü güncelle.
+
+## Çalıştırma kaydı
+
+- 10 Aralık 2026: Colab resmî Figshare arşivini `670356405` byte ve
+  `82cb8790152631eba41da228522ad0ef` MD5 ile doğruladı. Dolayısıyla indirilen arşiv bozuk veya
+  eksik değildir.
+- Aynı koşuda Colab `unar` aracı 72 dosyada `Attempted to read more data than was available`, eski
+  `7z` ise `Unsupported Method` hatası verdi. Çıkarma tamamlanmadı; preflight ve model inference'ı
+  başlamadı.
+- Notebook, sonuç görülmeden yalnız altyapı düzeltmesi olarak, SHA-256 değeri
+  `759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588` olan resmî RARLAB Linux
+  `unrar 7.23` paketini öncelikle kullanacak ve her başarısız çıkarıcı denemesinden önce yarım
+  çıktı klasörünü temizleyecek şekilde güncellendi.

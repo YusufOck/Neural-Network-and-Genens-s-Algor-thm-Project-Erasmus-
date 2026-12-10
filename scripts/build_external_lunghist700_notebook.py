@@ -161,11 +161,11 @@ cells = [
 
         metadata_candidates = list(EXTRACTED.rglob('data.csv')) if EXTRACTED.exists() else []
         if len(metadata_candidates) != 1:
-            if EXTRACTED.exists():
-                shutil.rmtree(EXTRACTED)
-            EXTRACTED.mkdir(parents=True)
-
             def try_extract(name, command):
+                # Never mix files from two extractors after a partial failure.
+                if EXTRACTED.exists():
+                    shutil.rmtree(EXTRACTED)
+                EXTRACTED.mkdir(parents=True)
                 print(f'Extracting LungHist700 with {name}; this may take a few minutes...')
                 completed = subprocess.run(
                     command,
@@ -183,27 +183,53 @@ cells = [
                     print(output_tail)
                 return False
 
-            # Colab's old p7zip build can reject valid modern RAR archives. Install `unar`,
-            # which supports the official LungHist700 RAR, and keep 7z only as a fallback.
-            if not shutil.which('unar'):
-                subprocess.run(['apt-get', 'update', '-qq'], check=True)
-                install = subprocess.run(
-                    ['apt-get', 'install', '-y', '-qq', 'unar'],
-                    stdout=subprocess.PIPE,
-                    stderr=subprocess.STDOUT,
-                    text=True,
-                    check=False,
-                )
-                if install.returncode != 0:
-                    print('Could not install unar; falling back to 7z.')
-                    print('\\n'.join(install.stdout.splitlines()[-40:]))
+            # The verified Figshare archive uses a RAR method that Colab's old 7z and `unar`
+            # do not extract reliably. Use the pinned official RARLAB Linux extractor first.
+            rarlab_url = 'https://www.rarlab.com/rar/rarlinux-x64-723.tar.gz'
+            rarlab_sha256 = '759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588'
+            rarlab_package = DATA_BASE / 'rarlinux-x64-723.tar.gz'
+            rarlab_dir = DATA_BASE / 'rar'
+            if not rarlab_package.is_file() or sha256(rarlab_package) != rarlab_sha256:
+                if rarlab_package.exists():
+                    rarlab_package.unlink()
+                print('Downloading the pinned official RARLAB Linux extractor...')
+                urllib.request.urlretrieve(rarlab_url, rarlab_package)
+            assert sha256(rarlab_package) == rarlab_sha256, 'RARLAB extractor SHA-256 mismatch.'
+            if rarlab_dir.exists():
+                shutil.rmtree(rarlab_dir)
+            subprocess.run(
+                ['tar', '-xzf', str(rarlab_package), '-C', str(DATA_BASE)],
+                check=True,
+            )
+            unrar_binary = rarlab_dir / 'unrar'
+            assert unrar_binary.is_file(), f'Official unrar binary not found: {unrar_binary}'
+            unrar_binary.chmod(0o755)
 
-            extracted_ok = False
-            if shutil.which('unar'):
-                extracted_ok = try_extract(
-                    'unar',
-                    ['unar', '-f', '-o', str(EXTRACTED), str(ARCHIVE)],
-                )
+            extracted_ok = try_extract(
+                'official RARLAB unrar 7.23',
+                [str(unrar_binary), 'x', '-o+', '-y', str(ARCHIVE), str(EXTRACTED) + '/'],
+            )
+
+            # These are diagnostic fallbacks only. Every attempt starts from an empty directory.
+            if not extracted_ok:
+                if not shutil.which('unar'):
+                    subprocess.run(['apt-get', 'update', '-qq'], check=True)
+                    install = subprocess.run(
+                        ['apt-get', 'install', '-y', '-qq', 'unar'],
+                        stdout=subprocess.PIPE,
+                        stderr=subprocess.STDOUT,
+                        text=True,
+                        check=False,
+                    )
+                    if install.returncode != 0:
+                        print('Could not install unar; continuing to the 7z fallback.')
+                        print('\\n'.join(install.stdout.splitlines()[-40:]))
+                if shutil.which('unar'):
+                    extracted_ok = try_extract(
+                        'unar',
+                        ['unar', '-f', '-o', str(EXTRACTED), str(ARCHIVE)],
+                    )
+
             if not extracted_ok:
                 if not shutil.which('7z'):
                     subprocess.run(['apt-get', 'update', '-qq'], check=True)
@@ -214,7 +240,8 @@ cells = [
                 )
             if not extracted_ok:
                 raise RuntimeError(
-                    'The verified LungHist700 archive could not be extracted with unar or 7z. '
+                    'The verified LungHist700 archive could not be extracted with official '
+                    'RARLAB unrar, unar or 7z. '
                     'Send the extractor output above to Codex.'
                 )
         metadata_candidates = list(EXTRACTED.rglob('data.csv'))
