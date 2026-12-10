@@ -32,6 +32,13 @@ class ExternalLungHist700NotebookTests(unittest.TestCase):
         self.assertLess(self.source.index("--preflight-only"), self.source.index("AUTHORIZE_EXTERNAL_AUDIT = False"))
         self.assertIn("691 images / 45 patients", self.source)
 
+    def test_rar_extraction_uses_unar_with_7z_fallback_and_diagnostics(self) -> None:
+        self.assertIn("apt-get', 'install', '-y', '-qq', 'unar", self.source)
+        self.assertIn("['unar', '-f', '-o'", self.source)
+        self.assertIn("falling back to 7z", self.source)
+        self.assertIn("stdout=subprocess.PIPE", self.source)
+        self.assertIn("Send the extractor output above to Codex", self.source)
+
     def test_review_package_contains_all_required_evidence(self) -> None:
         for name in (
             "summary.json",

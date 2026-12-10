@@ -127,16 +127,64 @@ cells = [
         assert ARCHIVE.stat().st_size == EXPECTED_ARCHIVE_SIZE, 'Archive size mismatch.'
         assert md5(ARCHIVE) == EXPECTED_ARCHIVE_MD5, 'Archive MD5 mismatch.'
 
-        if not shutil.which('7z'):
-            subprocess.run(['apt-get', 'update', '-qq'], check=True)
-            subprocess.run(['apt-get', 'install', '-y', '-qq', 'p7zip-full'], check=True)
         metadata_candidates = list(EXTRACTED.rglob('data.csv')) if EXTRACTED.exists() else []
         if len(metadata_candidates) != 1:
             if EXTRACTED.exists():
                 shutil.rmtree(EXTRACTED)
             EXTRACTED.mkdir(parents=True)
-            print('Extracting LungHist700; output may be quiet for a few minutes...')
-            subprocess.run(['7z', 'x', '-y', str(ARCHIVE), f'-o{EXTRACTED}'], check=True)
+
+            def try_extract(name, command):
+                print(f'Extracting LungHist700 with {name}; this may take a few minutes...')
+                completed = subprocess.run(
+                    command,
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.STDOUT,
+                    text=True,
+                    check=False,
+                )
+                if completed.returncode == 0:
+                    print(f'{name} extraction completed.')
+                    return True
+                output_tail = '\n'.join(completed.stdout.splitlines()[-40:])
+                print(f'{name} failed with return code {completed.returncode}.')
+                if output_tail:
+                    print(output_tail)
+                return False
+
+            # Colab's old p7zip build can reject valid modern RAR archives. Install `unar`,
+            # which supports the official LungHist700 RAR, and keep 7z only as a fallback.
+            if not shutil.which('unar'):
+                subprocess.run(['apt-get', 'update', '-qq'], check=True)
+                install = subprocess.run(
+                    ['apt-get', 'install', '-y', '-qq', 'unar'],
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.STDOUT,
+                    text=True,
+                    check=False,
+                )
+                if install.returncode != 0:
+                    print('Could not install unar; falling back to 7z.')
+                    print('\n'.join(install.stdout.splitlines()[-40:]))
+
+            extracted_ok = False
+            if shutil.which('unar'):
+                extracted_ok = try_extract(
+                    'unar',
+                    ['unar', '-f', '-o', str(EXTRACTED), str(ARCHIVE)],
+                )
+            if not extracted_ok:
+                if not shutil.which('7z'):
+                    subprocess.run(['apt-get', 'update', '-qq'], check=True)
+                    subprocess.run(['apt-get', 'install', '-y', '-qq', 'p7zip-full'], check=True)
+                extracted_ok = try_extract(
+                    '7z',
+                    ['7z', 'x', '-y', str(ARCHIVE), f'-o{EXTRACTED}'],
+                )
+            if not extracted_ok:
+                raise RuntimeError(
+                    'The verified LungHist700 archive could not be extracted with unar or 7z. '
+                    'Send the extractor output above to Codex.'
+                )
         metadata_candidates = list(EXTRACTED.rglob('data.csv'))
         assert len(metadata_candidates) == 1, f'Expected one data.csv after extraction, found {len(metadata_candidates)}.'
         image_count = len(list(EXTRACTED.rglob('*.jpg'))) + len(list(EXTRACTED.rglob('*.jpeg')))
