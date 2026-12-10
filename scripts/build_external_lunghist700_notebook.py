@@ -7,7 +7,8 @@ from textwrap import dedent
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "notebooks" / "resnet18_external_lunghist700_colab.ipynb"
+OUTPUT = ROOT / "notebooks" / "resnet18_external_lunghist700_clean_colab.ipynb"
+LEGACY_OUTPUT = ROOT / "notebooks" / "resnet18_external_lunghist700_colab.ipynb"
 EVALUATOR = ROOT / "src" / "evaluate_external_lunghist700.py"
 CONFIG = ROOT / "config" / "external_lunghist700_v1.json"
 
@@ -47,27 +48,58 @@ cells = [
         model weights**. The official archive, frozen model, evaluation code, configuration and
         complete 691-image inventory are hash/count checked before any reportable inference.
 
-        Run cells 1–3 first and send the preflight output to Codex. The reportable inference is
+        Run code cells 1–4 first and send the preflight output to Codex. The reportable inference is
         separately locked behind `AUTHORIZE_EXTERNAL_AUDIT = True`.
         """
     ),
-    markdown("## 1. Mount Drive and load the locked repository"),
+    markdown(
+        """
+        ## 1. Connect Google Drive only
+
+        This cell performs no download, extraction or model inference. If Colab reports
+        `credential propagation was unsuccessful`, use **Runtime → Disconnect and delete
+        runtime**, make sure the intended Google account is active and third-party cookies are
+        allowed for Colab, then reopen this clean notebook and rerun only this cell.
+        """
+    ),
     code(
-        f"""
+        """
         from pathlib import Path
-        import hashlib, json, os, shutil, subprocess, sys, time, urllib.request, zipfile
+        import sys
 
         assert 'google.colab' in sys.modules, 'This notebook is intended for Google Colab.'
         from google.colab import drive, files
-        drive.mount('/content/drive')
+        DRIVE_ROOT = Path('/content/drive')
+        MY_DRIVE = DRIVE_ROOT / 'MyDrive'
+
+        if not MY_DRIVE.is_dir():
+            print('Google Drive authorization is starting. Complete the account prompt once.')
+            try:
+                drive.mount(str(DRIVE_ROOT), force_remount=False, timeout_ms=120000)
+            except Exception as exc:
+                raise RuntimeError(
+                    'DRIVE_AUTH_FAILED: Colab could not transfer your Google credentials. '
+                    'No project step has started. Use Runtime > Disconnect and delete runtime, '
+                    'keep the intended Google account active, allow third-party cookies for '
+                    'Colab, reopen the clean notebook and rerun this first code cell.'
+                ) from exc
+
+        assert MY_DRIVE.is_dir(), 'Drive mount did not create /content/drive/MyDrive.'
+        print('DRIVE_READY:', MY_DRIVE)
+        """
+    ),
+    markdown("## 2. Load the locked repository and verify the frozen checkpoint"),
+    code(
+        f"""
+        import hashlib, json, os, shutil, subprocess, time, urllib.request, zipfile
 
         REPOSITORY_URL = 'https://github.com/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-.git'
         PROJECT_ROOT = Path('/content/NNGA')
-        CHECKPOINT = Path('/content/drive/MyDrive/NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth')
+        CHECKPOINT = MY_DRIVE / 'NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth'
         DATA_BASE = Path('/content/LungHist700_external_v1')
         ARCHIVE = DATA_BASE / 'LungHist700.rar'
         EXTRACTED = DATA_BASE / 'extracted'
-        OUTPUT_DIR = Path('/content/drive/MyDrive/NNGA_OUTPUTS/resnet18_external_lunghist700_v1')
+        OUTPUT_DIR = MY_DRIVE / 'NNGA_OUTPUTS/resnet18_external_lunghist700_v1'
         REVIEW_ZIP = OUTPUT_DIR.parent / 'resnet18_external_lunghist700_v1_review_package.zip'
         DOWNLOAD_URL = 'https://ndownloader.figshare.com/files/45206104'
         EXPECTED_ARCHIVE_SIZE = 670356405
@@ -103,7 +135,7 @@ cells = [
         assert sha256(EVALUATOR) == EXPECTED_EVALUATOR_SHA256, 'Evaluator SHA-256 mismatch.'
         assert sha256(CONFIG) == EXPECTED_CONFIG_SHA256, 'External-audit config SHA-256 mismatch.'
         OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-        print('Drive mounted.')
+        print('Repository and frozen inputs verified.')
         print('Git commit:', COMMIT)
         print('Evaluator SHA-256:', sha256(EVALUATOR))
         print('Config SHA-256:', sha256(CONFIG))
@@ -111,7 +143,7 @@ cells = [
         print('Permanent output:', OUTPUT_DIR)
         """
     ),
-    markdown("## 2. Download and extract the official LungHist700 archive"),
+    markdown("## 3. Download and extract the official LungHist700 archive"),
     code(
         """
         DATA_BASE.mkdir(parents=True, exist_ok=True)
@@ -195,7 +227,7 @@ cells = [
     ),
     markdown(
         """
-        ## 3. Controlled preflight — no reportable inference
+        ## 4. Controlled preflight — no reportable inference
 
         This verifies the archive, checkpoint, 691-image/45-patient metadata inventory, label
         mapping, class counts, magnification counts and runtime. It loads the checkpoint but does
@@ -232,7 +264,7 @@ cells = [
     ),
     markdown(
         """
-        ## 4. Locked full external inference
+        ## 5. Locked full external inference
 
         Run only after reviewing the preflight output with Codex. This cell evaluates all 691
         external images exactly once. It still performs no training or weight update.
@@ -260,7 +292,7 @@ cells = [
         print('Restricted lung-3 metrics:', summary['restricted_lung_3_way_metrics'])
         """
     ),
-    markdown("## 5. Verify, package and download the review evidence"),
+    markdown("## 6. Verify, package and download the review evidence"),
     code(
         """
         required = [
@@ -303,4 +335,6 @@ notebook = {
     "nbformat_minor": 5,
 }
 OUTPUT.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+LEGACY_OUTPUT.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 print(OUTPUT)
+print(LEGACY_OUTPUT)

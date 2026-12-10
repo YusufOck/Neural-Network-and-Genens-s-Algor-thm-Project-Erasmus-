@@ -6,7 +6,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "notebooks" / "resnet18_external_lunghist700_colab.ipynb"
+NOTEBOOK = ROOT / "notebooks" / "resnet18_external_lunghist700_clean_colab.ipynb"
+LEGACY_NOTEBOOK = ROOT / "notebooks" / "resnet18_external_lunghist700_colab.ipynb"
 
 
 class ExternalLungHist700NotebookTests(unittest.TestCase):
@@ -22,6 +23,22 @@ class ExternalLungHist700NotebookTests(unittest.TestCase):
         self.assertIn("does_not_train_or_change_weights", self.source)
         self.assertNotIn("optimizer.step", self.source)
         self.assertNotIn("loss.backward", self.source)
+
+    def test_clean_and_legacy_links_have_identical_notebook_content(self) -> None:
+        legacy = json.loads(LEGACY_NOTEBOOK.read_text(encoding="utf-8"))
+        self.assertEqual(self.notebook, legacy)
+
+    def test_drive_auth_is_isolated_and_actionable(self) -> None:
+        code_cells = [
+            "".join(cell.get("source", []))
+            for cell in self.notebook["cells"]
+            if cell.get("cell_type") == "code"
+        ]
+        self.assertIn("drive.mount", code_cells[0])
+        self.assertIn("DRIVE_AUTH_FAILED", code_cells[0])
+        self.assertNotIn("git clone", code_cells[0])
+        self.assertNotIn("urlretrieve", code_cells[0])
+        self.assertNotIn("CHECKPOINT", code_cells[0])
 
     def test_every_code_cell_is_valid_python(self) -> None:
         for index, cell in enumerate(self.notebook["cells"]):
