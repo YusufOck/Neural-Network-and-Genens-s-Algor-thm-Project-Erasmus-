@@ -1,0 +1,49 @@
+from __future__ import annotations
+
+import json
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+NOTEBOOK = ROOT / "notebooks" / "resnet18_external_lunghist700_colab.ipynb"
+
+
+class ExternalLungHist700NotebookTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.notebook = json.loads(NOTEBOOK.read_text(encoding="utf-8"))
+        cls.source = "\n".join(
+            "".join(cell.get("source", [])) for cell in cls.notebook["cells"]
+        )
+
+    def test_notebook_is_locked_and_inference_only(self) -> None:
+        self.assertIn("AUTHORIZE_EXTERNAL_AUDIT = False", self.source)
+        self.assertIn("does_not_train_or_change_weights", self.source)
+        self.assertNotIn("optimizer.step", self.source)
+        self.assertNotIn("loss.backward", self.source)
+
+    def test_notebook_uses_official_archive_and_frozen_checkpoint(self) -> None:
+        self.assertIn("https://ndownloader.figshare.com/files/45206104", self.source)
+        self.assertIn("82cb8790152631eba41da228522ad0ef", self.source)
+        self.assertIn("538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d", self.source)
+
+    def test_preflight_precedes_authorized_run(self) -> None:
+        self.assertLess(self.source.index("--preflight-only"), self.source.index("AUTHORIZE_EXTERNAL_AUDIT = False"))
+        self.assertIn("691 images / 45 patients", self.source)
+
+    def test_review_package_contains_all_required_evidence(self) -> None:
+        for name in (
+            "summary.json",
+            "predictions.csv",
+            "subgroup_metrics.csv",
+            "native_26way_confusion_matrix.png",
+            "restricted_lung_confusion_matrix.png",
+            "seeded_review_contact_sheet.jpg",
+            "hash_manifest.json",
+        ):
+            self.assertIn(name, self.source)
+
+
+if __name__ == "__main__":
+    unittest.main()

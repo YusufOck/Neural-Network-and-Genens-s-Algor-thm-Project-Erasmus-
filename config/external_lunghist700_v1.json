@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_external_inference",
+  "experiment_type": "external_generalization_audit",
+  "does_not_train_or_change_weights": true,
+  "seed": 42,
+  "model": {
+    "live_demo_config": "config/live_demo_resnet18_lastblock_v1.json",
+    "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+    "image_size": 224,
+    "normalization": "imagenet",
+    "augmentation": "none"
+  },
+  "dataset": {
+    "name": "LungHist700",
+    "article_doi": "10.1038/s41597-024-03944-3",
+    "figshare_article_id": 25459174,
+    "figshare_doi": "10.6084/m9.figshare.25459174.v1",
+    "archive_file_id": 45206104,
+    "archive_name": "LungHist700.rar",
+    "download_url": "https://ndownloader.figshare.com/files/45206104",
+    "archive_size_bytes": 670356405,
+    "archive_md5": "82cb8790152631eba41da228522ad0ef",
+    "expected_image_count": 691,
+    "expected_patient_count": 45,
+    "expected_resolution_counts": {
+      "20x": 359,
+      "40x": 332
+    },
+    "expected_superclass_counts": {
+      "aca": 280,
+      "nor": 151,
+      "scc": 260
+    }
+  },
+  "label_mapping": {
+    "aca": "lung_aca",
+    "nor": "lung_bnt",
+    "scc": "lung_scc"
+  },
+  "primary_evaluation": {
+    "name": "native_26_way_argmax",
+    "description": "The unchanged 26-output model is evaluated directly; every prediction outside the mapped lung leaf is an error.",
+    "metrics": [
+      "accuracy",
+      "macro_f1",
+      "balanced_accuracy",
+      "per_class_precision_recall_f1"
+    ]
+  },
+  "diagnostic_evaluation": {
+    "name": "restricted_lung_3_way_argmax",
+    "description": "A secondary diagnostic compares only lung_aca, lung_bnt and lung_scc logits; it is not the primary model output.",
+    "metrics": [
+      "accuracy",
+      "macro_f1",
+      "balanced_accuracy",
+      "per_class_precision_recall_f1"
+    ]
+  },
+  "subgroups": [
+    "resolution",
+    "differentiation"
+  ],
+  "review_sampling": {
+    "samples_per_true_class": 4,
+    "selection": "seeded_random_independent_of_prediction_outcome"
+  },
+  "limitations": [
+    "This is cross-dataset educational evaluation, not clinical validation.",
+    "The source images differ in institution, acquisition, magnification and resolution from LC25000.",
+    "The native 26-way result is primary; the restricted three-lung-class result is a secondary diagnostic.",
+    "No external image may be used for training, checkpoint selection or hyperparameter tuning."
+  ]
+}
