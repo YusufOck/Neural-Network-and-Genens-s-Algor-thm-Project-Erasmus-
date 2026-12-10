@@ -14,9 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from evaluate_external_lunghist700 import (  # noqa: E402
+    ExternalRecord,
     load_inventory,
     subgroup_metrics,
     targeted_metrics,
+    validate_inventory,
 )
 
 
@@ -86,6 +88,39 @@ class ExternalLungHist700Tests(unittest.TestCase):
         next(self.images.rglob("*.jpg")).unlink()
         with self.assertRaises(FileNotFoundError):
             load_inventory(self.root, self.config)
+
+    def test_inventory_accepts_reused_image_id_when_paths_are_unique(self) -> None:
+        records = [
+            ExternalRecord(
+                image_path=self.root / "first.jpg",
+                relative_path="data/images/aca_bd/aca_bd_20x_901.jpg",
+                image_id="901",
+                patient_id="1",
+                superclass="aca",
+                subclass="bd",
+                resolution="20x",
+                true_leaf="lung_aca",
+            ),
+            ExternalRecord(
+                image_path=self.root / "second.jpg",
+                relative_path="data/images/aca_bd/aca_bd_40x_901.jpg",
+                image_id="901",
+                patient_id="1",
+                superclass="aca",
+                subclass="bd",
+                resolution="40x",
+                true_leaf="lung_aca",
+            ),
+        ]
+        config = {
+            "dataset": {
+                "expected_image_count": 2,
+                "expected_patient_count": 1,
+                "expected_resolution_counts": {"20x": 1, "40x": 1},
+                "expected_superclass_counts": {"aca": 2},
+            }
+        }
+        validate_inventory(records, config)
 
     def test_native_metrics_penalize_predictions_outside_lung_labels(self) -> None:
         metrics = targeted_metrics(

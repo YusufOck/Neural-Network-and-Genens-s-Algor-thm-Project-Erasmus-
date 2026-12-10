@@ -121,3 +121,9 @@ checkpoint için raporlanır; klinik doğrulama olarak sunulmaz.
   `759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588` olan resmî RARLAB Linux
   `unrar 7.23` paketini öncelikle kullanacak ve her başarısız çıkarıcı denemesinden önce yarım
   çıktı klasörünü temizleyecek şekilde güncellendi.
+- Resmî RARLAB aracıyla çıkarma daha sonra tamamlandı ve preflight programı başlatıldı; fakat
+  evaluator'ın `image_id` alanını küresel benzersiz sanan hatalı kapısı nedeniyle inference
+  öncesinde durdu. Resmî CSV'de 691 satır/45 hasta bulunmasına rağmen yalnız 134 farklı
+  `image_id` değeri vardır ve 115 ID değeri birden fazla satırda kullanılır. Benzersiz kayıt
+  anahtarı tam göreli görüntü yoludur. Bu kapı gerçek metadata düzenine göre düzeltildi; bu
+  başarısız preflight sırasında dış görüntü inference'ı başlamadı.

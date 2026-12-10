@@ -165,8 +165,8 @@ def validate_inventory(records: Sequence[ExternalRecord], config: dict[str, Any]
         raise ValueError(f"Image count mismatch: {len(records)} != {expected_images}")
     if len({record.relative_path for record in records}) != len(records):
         raise ValueError("Duplicate relative image paths in LungHist700 inventory")
-    if len({record.image_id for record in records}) != len(records):
-        raise ValueError("Duplicate image_id values in LungHist700 metadata")
+    # Official LungHist700 metadata reuses image_id across class/magnification rows.
+    # The unique row key is the full relative image path, which is checked above.
     patient_count = len({record.patient_id for record in records})
     if patient_count != int(dataset_config["expected_patient_count"]):
         raise ValueError(
@@ -441,7 +441,7 @@ def save_seeded_contact_sheet(
     draw = ImageDraw.Draw(canvas)
     font = load_font(17)
     small = load_font(14)
-    sample_ids: list[str] = []
+    sample_paths: list[str] = []
     for position, selected_index in enumerate(selected):
         record = records[selected_index]
         result = rows[selected_index]
@@ -458,10 +458,10 @@ def save_seeded_contact_sheet(
         draw.text((x + 8, text_y + 25), f"Native: {result['native_predicted_leaf']}", fill="#166534" if result["native_correct"] else "#b91c1c", font=small)
         draw.text((x + 8, text_y + 48), f"Lung-3: {result['restricted_predicted_leaf']}", fill="#166534" if result["restricted_correct"] else "#b91c1c", font=small)
         draw.text((x + 8, text_y + 71), f"{result['resolution']} | {result['differentiation']} | ID {result['image_id']}", fill="#374151", font=small)
-        sample_ids.append(str(result["image_id"]))
+        sample_paths.append(str(result["relative_path"]))
     output_path.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(output_path, quality=94)
-    return sample_ids
+    return sample_paths
 
 
 def hash_manifest(output_dir: Path) -> dict[str, Any]:
@@ -538,6 +538,8 @@ def main() -> None:
         "metadata_path": str(metadata_path),
         "metadata_sha256": sha256_file(metadata_path),
         "image_count": len(records),
+        "unique_relative_path_count": len({record.relative_path for record in records}),
+        "unique_image_id_value_count": len({record.image_id for record in records}),
         "patient_count": len({record.patient_id for record in records}),
         "resolution_counts": dict(sorted(Counter(record.resolution for record in records).items())),
         "superclass_counts": dict(sorted(Counter(record.superclass for record in records).items())),
@@ -572,7 +574,7 @@ def main() -> None:
     write_csv(output_dir / "subgroup_metrics.csv", subgroup_rows)
     save_confusion_matrices(rows, class_names, target_leaves, output_dir)
     save_subgroup_plot(subgroup_rows, output_dir / "subgroup_accuracy.png")
-    sample_ids = save_seeded_contact_sheet(
+    sample_paths = save_seeded_contact_sheet(
         records,
         rows,
         target_leaves,
@@ -593,7 +595,7 @@ def main() -> None:
         "label_mapping": config["label_mapping"],
         "native_26_way_metrics": native_metrics,
         "restricted_lung_3_way_metrics": restricted_metrics,
-        "seeded_review_image_ids": sample_ids,
+        "seeded_review_relative_paths": sample_paths,
         "review_selection_depends_on_prediction_outcome": False,
         "limitations": config["limitations"],
     }

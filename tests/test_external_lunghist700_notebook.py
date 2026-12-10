@@ -56,6 +56,8 @@ class ExternalLungHist700NotebookTests(unittest.TestCase):
     def test_preflight_precedes_authorized_run(self) -> None:
         self.assertLess(self.source.index("--preflight-only"), self.source.index("AUTHORIZE_EXTERNAL_AUDIT = False"))
         self.assertIn("691 images / 45 patients", self.source)
+        self.assertIn("The complete evaluator output is printed above", self.source)
+        self.assertIn("unique_relative_path_count", self.source)
 
     def test_rar_extraction_uses_pinned_official_unrar_then_fallbacks(self) -> None:
         self.assertIn("https://www.rarlab.com/rar/rarlinux-x64-723.tar.gz", self.source)

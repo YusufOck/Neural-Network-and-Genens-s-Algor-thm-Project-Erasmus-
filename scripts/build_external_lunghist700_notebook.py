@@ -280,10 +280,24 @@ cells = [
             '--batch-size', '32', '--workers', '2', '--preflight-only',
         ]
         print('Preflight command:', ' '.join(command))
-        subprocess.run(command, cwd=PROJECT_ROOT, check=True)
+        completed = subprocess.run(
+            command,
+            cwd=PROJECT_ROOT,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            check=False,
+        )
+        print(completed.stdout)
+        if completed.returncode != 0:
+            raise RuntimeError(
+                f'Preflight failed with return code {completed.returncode}. '
+                'The complete evaluator output is printed above; no external inference started.'
+            )
         preflight = json.loads((OUTPUT_DIR / 'preflight_report.json').read_text(encoding='utf-8'))
         assert preflight['does_not_train_or_change_weights'] is True
         assert preflight['image_count'] == 691 and preflight['patient_count'] == 45
+        assert preflight['unique_relative_path_count'] == 691
         assert preflight['checkpoint_sha256'] == EXPECTED_CHECKPOINT_SHA256
         assert preflight['archive_md5'] == EXPECTED_ARCHIVE_MD5
         print('PREFLIGHT PASSED: 691 images / 45 patients; no reportable inference started.')
