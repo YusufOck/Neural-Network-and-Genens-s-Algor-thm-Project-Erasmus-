@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "lunghist700_external_generalization_v1_preflight_complete",
+  "does_not_train_or_change_weights": true,
+  "config_sha256": "1dd480f63f65244e802b52f3f216ad6665f2f356d351a712785648a933ba44ce",
+  "archive_md5": "82cb8790152631eba41da228522ad0ef",
+  "archive_size_bytes": 670356405,
+  "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "metadata_path": "/content/LungHist700_external_v1/extracted/data/data.csv",
+  "metadata_sha256": "3aee2079e771bf1f8456291dd53c0adb637cdb6de93e7dad848ad1a8a71794fc",
+  "image_count": 691,
+  "unique_relative_path_count": 691,
+  "unique_image_id_value_count": 134,
+  "patient_count": 45,
+  "resolution_counts": {
+    "20x": 359,
+    "40x": 332
+  },
+  "superclass_counts": {
+    "aca": 280,
+    "nor": 151,
+    "scc": 260
+  },
+  "label_mapping": {
+    "aca": "lung_aca",
+    "nor": "lung_bnt",
+    "scc": "lung_scc"
+  },
+  "device": "cuda"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "artifact_count": 8,
+  "artifacts": [
+    {
+      "name": "native_26way_confusion_matrix.png",
+      "size_bytes": 133537,
+      "sha256": "1c7c7d9de7c3a4044f9c49442b27ed626de098b89e78537c573b1fa3f674672f"
+    },
+    {
+      "name": "predictions.csv",
+      "size_bytes": 836652,
+      "sha256": "c7ed43c1f69d94722a4441d0261dca5e2f2adc27180b32fa64083e2231e7364b"
+    },
+    {
+      "name": "preflight_report.json",
+      "size_bytes": 948,
+      "sha256": "b2c7a4d7d46013fe99271dcaf4627e0169b66c22e1d214804bfd5b998cedf2be"
+    },
+    {
+      "name": "restricted_lung_confusion_matrix.png",
+      "size_bytes": 55804,
+      "sha256": "373c7a0ca7415dd4702b039aa9cf9f27fa099189171200afa887fc55546c511b"
+    },
+    {
+      "name": "seeded_review_contact_sheet.jpg",
+      "size_bytes": 775656,
+      "sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2"
+    },
+    {
+      "name": "subgroup_accuracy.png",
+      "size_bytes": 76124,
+      "sha256": "0092ca6f79ef829194352aa4ba5d9ce734b247259e48ae7420bcc692f632daca"
+    },
+    {
+      "name": "subgroup_metrics.csv",
+      "size_bytes": 705,
+      "sha256": "77c66c8db800e131885b756733347cc6f765063c2c4c1993163ece8082d9c8cc"
+    },
+    {
+      "name": "summary.json",
+      "size_bytes": 3315,
+      "sha256": "e59f4c4a6037c1d6ae3eb160f0a711ee86cf1002da0258e2d5507a40f33c6687"
+    }
+  ]
+}

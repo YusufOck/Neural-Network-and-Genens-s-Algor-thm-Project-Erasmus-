@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "status": "lunghist700_external_generalization_v1_complete",
+  "experiment_type": "external_generalization_audit",
+  "does_not_train_or_change_weights": true,
+  "config_sha256": "1dd480f63f65244e802b52f3f216ad6665f2f356d351a712785648a933ba44ce",
+  "archive_md5": "82cb8790152631eba41da228522ad0ef",
+  "archive_size_bytes": 670356405,
+  "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "metadata_sha256": "3aee2079e771bf1f8456291dd53c0adb637cdb6de93e7dad848ad1a8a71794fc",
+  "image_count": 691,
+  "patient_count": 45,
+  "class_names": [
+    "lung_aca",
+    "lung_bnt",
+    "lung_scc"
+  ],
+  "label_mapping": {
+    "aca": "lung_aca",
+    "nor": "lung_bnt",
+    "scc": "lung_scc"
+  },
+  "native_26_way_metrics": {
+    "support": 691,
+    "accuracy": 0.10274963820549927,
+    "macro_f1": 0.1478993744325409,
+    "balanced_accuracy": 0.09049559711811367,
+    "per_class": {
+      "lung_aca": {
+        "support": 280,
+        "true_positive": 26,
+        "precision": 0.49056603773584906,
+        "recall": 0.09285714285714286,
+        "f1": 0.15615615615615616
+      },
+      "lung_bnt": {
+        "support": 151,
+        "true_positive": 2,
+        "precision": 1.0,
+        "recall": 0.013245033112582781,
+        "f1": 0.0261437908496732
+      },
+      "lung_scc": {
+        "support": 260,
+        "true_positive": 43,
+        "precision": 0.6231884057971014,
+        "recall": 0.16538461538461538,
+        "f1": 0.26139817629179335
+      }
+    }
+  },
+  "restricted_lung_3_way_metrics": {
+    "support": 691,
+    "accuracy": 0.48914616497829233,
+    "macro_f1": 0.4168667140143274,
+    "balanced_accuracy": 0.43128108094995515,
+    "per_class": {
+      "lung_aca": {
+        "support": 280,
+        "true_positive": 174,
+        "precision": 0.4275184275184275,
+        "recall": 0.6214285714285714,
+        "f1": 0.5065502183406114
+      },
+      "lung_bnt": {
+        "support": 151,
+        "true_positive": 15,
+        "precision": 1.0,
+        "recall": 0.09933774834437085,
+        "f1": 0.18072289156626503
+      },
+      "lung_scc": {
+        "support": 260,
+        "true_positive": 149,
+        "precision": 0.5539033457249071,
+        "recall": 0.573076923076923,
+        "f1": 0.5633270321361058
+      }
+    }
+  },
+  "seeded_review_relative_paths": [
+    "data/images/aca_bd/aca_bd_20x_20.jpg",
+    "data/images/aca_bd/aca_bd_40x_11.jpg",
+    "data/images/aca_md/aca_md_20x_7.jpg",
+    "data/images/aca_md/aca_md_20x_83.jpg",
+    "data/images/nor/nor_20x_37.jpg",
+    "data/images/nor/nor_20x_54.jpg",
+    "data/images/nor/nor_20x_303.jpg",
+    "data/images/nor/nor_40x_903.jpg",
+    "data/images/scc_bd/scc_bd_20x_84.jpg",
+    "data/images/scc_bd/scc_bd_20x_404.jpg",
+    "data/images/scc_bd/scc_bd_20x_405.jpg",
+    "data/images/scc_pd/scc_pd_40x_16.jpg"
+  ],
+  "review_selection_depends_on_prediction_outcome": false,
+  "limitations": [
+    "This is cross-dataset educational evaluation, not clinical validation.",
+    "The source images differ in institution, acquisition, magnification and resolution from LC25000.",
+    "The native 26-way result is primary; the restricted three-lung-class result is a secondary diagnostic.",
+    "No external image may be used for training, checkpoint selection or hyperparameter tuning."
+  ]
+}

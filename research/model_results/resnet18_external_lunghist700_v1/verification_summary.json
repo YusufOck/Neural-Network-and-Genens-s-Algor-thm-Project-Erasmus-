@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "status": "independent_local_verification_complete",
+  "verified_on": "2026-12-10",
+  "review_package_sha256": "b19a9a7c11ed43285d5cbb74384c7cf082e84a72a464f5494799e44300a00cdd",
+  "manifest_artifact_count": 8,
+  "manifest_artifacts_verified": 8,
+  "manifest_size_mismatches": 0,
+  "manifest_hash_mismatches": 0,
+  "prediction_row_count": 691,
+  "unique_relative_path_count": 691,
+  "unique_patient_count": 45,
+  "class_support": {
+    "lung_aca": 280,
+    "lung_bnt": 151,
+    "lung_scc": 260
+  },
+  "independently_recomputed": {
+    "native_26_way": {
+      "correct": 71,
+      "accuracy": 0.10274963820549927,
+      "macro_f1": 0.1478993744325409,
+      "balanced_accuracy": 0.09049559711811367
+    },
+    "restricted_lung_3_way": {
+      "correct": 338,
+      "accuracy": 0.48914616497829233,
+      "macro_f1": 0.4168667140143274,
+      "balanced_accuracy": 0.43128108094995515
+    },
+    "paired_correctness": {
+      "both_correct": 71,
+      "native_only_correct": 0,
+      "restricted_only_correct": 267,
+      "both_wrong": 353
+    }
+  },
+  "native_prediction_diagnostics": {
+    "inside_mapped_lung_classes": 124,
+    "outside_mapped_lung_classes": 567,
+    "breast_malignant_predictions": 499,
+    "mean_native_confidence": 0.9085060327425707,
+    "mean_native_confidence_when_wrong": 0.9158610312688735
+  },
+  "subgroup_accuracy": {
+    "20x_native": 0.005571030640668524,
+    "20x_restricted": 0.43454038997214484,
+    "40x_native": 0.20783132530120482,
+    "40x_restricted": 0.5481927710843374
+  },
+  "visual_artifacts_reviewed": [
+    "native_26way_confusion_matrix.png",
+    "restricted_lung_confusion_matrix.png",
+    "subgroup_accuracy.png",
+    "seeded_review_contact_sheet.jpg"
+  ],
+  "interpretation": "The fixed model exhibits substantial cross-dataset/source shift. The restricted three-lung diagnostic retains partial subtype signal, while the native 26-way output is dominated by non-lung predictions, especially breast_malignant."
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_scale_sensitivity_inference",
+  "experiment_type": "post_hoc_external_preprocessing_sensitivity_audit",
+  "does_not_train_or_change_weights": true,
+  "does_not_select_or_replace_the_model": true,
+  "results_known_before_freeze": {
+    "direct_resize_v1_baseline": true,
+    "new_scale_variants": false
+  },
+  "seed": 42,
+  "authorization_token": "FROZEN_LUNGHIST700_SCALE_V2",
+  "model": {
+    "live_demo_config": "config/live_demo_resnet18_lastblock_v1.json",
+    "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+    "image_size": 224,
+    "normalization": "imagenet",
+    "augmentation": "none"
+  },
+  "dataset": {
+    "name": "LungHist700",
+    "article_doi": "10.1038/s41597-024-03944-3",
+    "figshare_article_id": 25459174,
+    "figshare_doi": "10.6084/m9.figshare.25459174.v1",
+    "archive_file_id": 45206104,
+    "archive_name": "LungHist700.rar",
+    "download_url": "https://ndownloader.figshare.com/files/45206104",
+    "archive_size_bytes": 670356405,
+    "archive_md5": "82cb8790152631eba41da228522ad0ef",
+    "expected_image_count": 691,
+    "expected_patient_count": 45,
+    "expected_resolution_counts": {
+      "20x": 359,
+      "40x": 332
+    },
+    "expected_superclass_counts": {
+      "aca": 280,
+      "nor": 151,
+      "scc": 260
+    }
+  },
+  "label_mapping": {
+    "aca": "lung_aca",
+    "nor": "lung_bnt",
+    "scc": "lung_scc"
+  },
+  "view_variants": [
+    {
+      "id": "direct_resize_224",
+      "description": "Exact v1 baseline: resize the complete 1200x1600 image directly to 224x224.",
+      "view_count": 1
+    },
+    {
+      "id": "center_square_1200",
+      "description": "Aspect-preserving central square crop using the shorter image side, then resize to 224x224.",
+      "view_count": 1
+    },
+    {
+      "id": "five_crop_768_mean_logits",
+      "description": "Fixed 768x768 top-left, top-right, bottom-left, bottom-right and center crops; resize each to 224x224 and average logits.",
+      "crop_size": 768,
+      "view_count": 5
+    },
+    {
+      "id": "full_plus_five_crop_768_mean_logits",
+      "description": "Average logits from the direct full-image view and the same five fixed 768x768 crops.",
+      "crop_size": 768,
+      "view_count": 6
+    }
+  ],
+  "aggregation": "arithmetic_mean_of_pre_softmax_logits",
+  "evaluation": {
+    "primary": "native_26_way_argmax",
+    "secondary_diagnostic": "restricted_lung_3_way_argmax",
+    "metrics": [
+      "accuracy",
+      "macro_f1",
+      "balanced_accuracy",
+      "per_class_precision_recall_f1"
+    ],
+    "subgroups": [
+      "resolution",
+      "differentiation"
+    ]
+  },
+  "patient_cluster_bootstrap": {
+    "enabled": true,
+    "replicates": 1000,
+    "confidence_level": 0.95,
+    "seed": 42,
+    "sampling_unit": "patient_id"
+  },
+  "baseline_reproduction_gate": {
+    "variant": "direct_resize_224",
+    "absolute_tolerance": 1e-10,
+    "native_accuracy": 0.10274963820549927,
+    "native_macro_f1": 0.1478993744325409,
+    "restricted_accuracy": 0.48914616497829233,
+    "restricted_macro_f1": 0.4168667140143274
+  },
+  "reporting_contract": {
+    "selection_rule": "none_report_all_variants",
+    "may_relabel_best_variant_as_confirmatory": false,
+    "may_hide_direct_resize_baseline": false,
+    "external_images_may_be_used_for_training": false,
+    "external_images_may_be_used_for_checkpoint_selection": false
+  },
+  "review_sampling": {
+    "samples_per_true_class": 4,
+    "selection": "same_seeded_random_paths_as_v1_independent_of_prediction_outcome"
+  },
+  "limitations": [
+    "This is a post-hoc preprocessing sensitivity audit designed after the direct-resize baseline was known.",
+    "All four predefined variants must be reported; no variant replaces the frozen model or the original baseline.",
+    "Normal LungHist700 tissue is mapped to the LC25000-derived lung_bnt output as a non-malignant correspondence, but the terms are not perfectly identical.",
+    "The source images differ in institution, patient population, acquisition, magnification, resolution and staining from LC25000.",
+    "No external image is used for training, checkpoint selection or hyperparameter tuning.",
+    "This educational cross-dataset audit is not clinical validation."
+  ]
+}
