@@ -1,0 +1,16 @@
+{
+  "status": "selected_visual_review_complete",
+  "reviewed_files": [
+    "robustness_curves.png",
+    "per_class_recall_heatmap.png",
+    "review_panels/lymph_mcl__jpeg.png",
+    "review_panels/lung_aca__saturation.png"
+  ],
+  "all_130_panels_individually_reviewed": false,
+  "observations": [
+    "Both main plots agree with the verified numerical results.",
+    "The frozen MCL example changes from a correct clean MCL prediction to CLL/FL after JPEG re-encoding.",
+    "The frozen lung ACA example changes to cervix PAB at saturation 0.4 and kidney normal at saturation 0.",
+    "These examples illustrate measured sensitivities; they do not prove a specific medical or causal explanation."
+  ]
+}

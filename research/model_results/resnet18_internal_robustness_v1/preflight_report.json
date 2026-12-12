@@ -1,0 +1,21 @@
+{
+  "status": "resnet18_internal_robustness_v1_preflight_complete",
+  "image_count": 19500,
+  "class_count": 26,
+  "variant_count": 16,
+  "total_predictions": 312000,
+  "does_not_train_or_select_a_model": true,
+  "test_images_content_sha256": "bbd594e68202a10dd05f7bbd74887ac159ac8cbb44098a6833e962eafaac5f19",
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "review_image_count": 26
+}

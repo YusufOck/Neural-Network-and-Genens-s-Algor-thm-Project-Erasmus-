@@ -194,6 +194,12 @@ görüntüsünde 312.000 tahmin üretecek. Her 1.500 görüntülük parça hash 
 kod, ortam, model ve config resume sözleşmesinde sabittir.
 
 **Hazırlık doğrulandı:** altı odaklı test ve toplam 287/287 proje testi geçti. Sentetik dört-görüntü
-smoke'u altyapı kanıtıdır. **Gerçek dayanıklılık koşusu henüz başlamadı; sonuç yoktur.**
+smoke'u altyapı kanıtıdır. **Gerçek koşu daha sonra tamamlandı:** 396/396 artifact ve 312.000
+tahmin bağımsız doğrulandı. Clean leaf uyuşmazlığı 0; confidence farkı en fazla 4,7684e-7.
+Severe blur accuracy %72,39; 64px %67,55; JPEG15 %77,15; brightness0,45 %88,93;
+grayscale %55,01. JPEG70 genel accuracy %94,90 iken MCL recall %0,80'dir.
+İki ana grafik ve iki örnek panel incelendi; 130 panelin tümü tek tek incelenmedi.
 LungHist700 v1/v2 dış kaynak sonuçları korunur. Bu yeni iç-veri bozulma denetimi onları değiştirmez.
-Ayrıntılı plan: `research/INTERNAL_ROBUSTNESS_RESNET18_V1_PLAN_TR.md`.
+Ayrıntılı sonuç: `research/INTERNAL_ROBUSTNESS_RESNET18_V1_RESULT_TR.md`.
+Devam işi: İngilizce DOCX ve ana sonuç anlatımına dış kaynak + dayanıklılık bulgularını eklemek.
+Bu denetimde DOCX değiştirilmedi; yeni eğitim/Colab koşusu gerekmiyor.

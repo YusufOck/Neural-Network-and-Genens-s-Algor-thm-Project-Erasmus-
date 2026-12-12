@@ -78,10 +78,12 @@ also providing the professor-requested eight-group evaluation.
 See [Dataset Taxonomy](docs/DATASET_TAXONOMY.md) for the full semantic interpretation and safe
 wording for every leaf.
 
-The follow-up [internal robustness audit](docs/INTERNAL_ROBUSTNESS_AUDIT.md) is prepared for
-Colab/T4: the fixed model will evaluate all 19,500 test images under 16 clean/corrupted input
-conditions. Full-run results are pending. It complements the completed LungHist700 external
-source and scale-sensitivity audits; it does not replace them.
+The [internal robustness audit](docs/INTERNAL_ROBUSTNESS_AUDIT.md) evaluated the fixed model on
+all 19,500 test images under 16 clean/corrupted input conditions. All 312,000 predictions were
+independently verified. Clean accuracy is 99.6462%, falling to 67.5538% at 64px resolution and
+55.0051% under grayscale. JPEG quality 70 leaves only 0.8% MCL recall despite 94.9026% overall
+accuracy. [Results, curves and image comparisons](research/model_results/resnet18_internal_robustness_v1/README.md)
+complement the completed LungHist700 external source and scale-sensitivity audits.
 
 ## Data audit and fixed split
 

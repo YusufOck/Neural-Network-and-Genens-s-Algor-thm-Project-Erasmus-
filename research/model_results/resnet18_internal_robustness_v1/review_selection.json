@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "rule": "one_sha256_seeded_path_per_leaf_before_corrupted_predictions",
+  "relative_paths": [
+    "ALL/all_benign/all_benign_4904.jpg",
+    "ALL/all_early/all_early_2380.jpg",
+    "ALL/all_pre/all_pre_2628.jpg",
+    "ALL/all_pro/all_pro_2593.jpg",
+    "Brain Cancer/brain_glioma/brain_glioma_0461.jpg",
+    "Brain Cancer/brain_menin/brain_menin_4421.jpg",
+    "Brain Cancer/brain_tumor/brain_tumor_0219.jpg",
+    "Breast Cancer/breast_benign/breast_benign_4157.jpg",
+    "Breast Cancer/breast_malignant/breast_malignant_3604.jpg",
+    "Cervical Cancer/cervix_dyk/cervix_dyk_3687.jpg",
+    "Cervical Cancer/cervix_koc/cervix_koc_4914.jpg",
+    "Cervical Cancer/cervix_mep/cervix_mep_3994.jpg",
+    "Cervical Cancer/cervix_pab/cervix_pab_2403.jpg",
+    "Cervical Cancer/cervix_sfi/cervix_sfi_3988.jpg",
+    "Lung and Colon Cancer/colon_aca/colon_aca_4145.jpg",
+    "Lung and Colon Cancer/colon_bnt/colon_bnt_1766.jpg",
+    "Kidney Cancer/kidney_normal/kidney_normal_4744.jpg",
+    "Kidney Cancer/kidney_tumor/kidney_tumor_4741.jpg",
+    "Lung and Colon Cancer/lung_aca/lung_aca_1049.jpg",
+    "Lung and Colon Cancer/lung_bnt/lung_bnt_1482.jpg",
+    "Lung and Colon Cancer/lung_scc/lung_scc_4980.jpg",
+    "Lymphoma/lymph_cll/lymph_cll_0744.jpg",
+    "Lymphoma/lymph_fl/lymph_fl_3746.jpg",
+    "Lymphoma/lymph_mcl/lymph_mcl_1063.jpg",
+    "Oral Cancer/oral_normal/oral_normal_3648.jpg",
+    "Oral Cancer/oral_scc/oral_scc_2478.jpg"
+  ]
+}

@@ -1,7 +1,8 @@
 # Sabit ResNet18 görüntü bozulma denetimi v1
 
-Tarih: 2026-12-12. Durum: Kod ve Colab notebook hazır; yerel kontroller geçti.
-Gerçek 19.500 görüntülük model çıkarımı henüz başlamadı.
+Tarih: 2026-12-12. Durum: Gerçek Colab koşusu ve tam sayısal doğrulama tamamlandı.
+396 artifact ve 312.000 tahmin doğrulandı. Sonuç:
+`research/INTERNAL_ROBUSTNESS_RESNET18_V1_RESULT_TR.md`.
 
 ## Amaç ve kapsam
 
@@ -83,5 +84,5 @@ Bu belge eğitim veya gerçek sonuç üretildiği anlamına gelmez.
 Evaluator SHA-256: `6f029583754cfed13ff4445f740cff5709cdf4630b0811aac384ea80b6074ef5`.
 Config SHA-256: `aafb0b6e7a416eb6a2daeecc09fcd4f24c43e00d4f34f44907aa4360549e92b7`.
 
-Sıradaki kullanıcı adımı: Colab/T4 üzerinde 1–3. kod hücreleri ve preflight;
-başarılı kontrolden sonra 4. hücre ile gerçek audit, 5. hücre ile review ZIP.
+Yukarıdaki hazırlıktan sonra Colab/T4 preflight, gerçek audit ve review ZIP aşamaları tamamlandı.
+396 artifact ve 312.000 tahmin bağımsız doğrulandı; sonuç belgesi bir sonraki rapor güncellemesinin kaynağıdır.

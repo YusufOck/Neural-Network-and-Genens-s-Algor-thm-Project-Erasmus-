@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "image_count": 19500,
+  "leaf_prediction_mismatches": 0,
+  "mismatch_paths": [],
+  "max_confidence_abs_difference": 4.76837158203125e-07,
+  "confidence_tolerance": 0.0001
+}

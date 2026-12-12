@@ -1,6 +1,7 @@
 # Fixed-model internal robustness audit
 
-Status: implementation prepared and locally tested; the full checkpoint audit in Colab is pending.
+Status: the full Colab audit completed; all 396 source artifacts and 312,000 predictions were
+independently verified. [Results and visual evidence](../research/model_results/resnet18_internal_robustness_v1/README.md).
 
 The audit measures how the existing 26-leaf last-block ResNet18 responds to reduced image quality.
 It uses the exact same 19,500 test images and checkpoint as the completed internal benchmark.

@@ -1,0 +1,144 @@
+{
+  "package_sha256": "ad1fa7d914ac78150b9799f321baa1c09f6499b3350c8c2664180fe68121e106",
+  "status": "full_scope_numeric_verification_complete_visual_review_pending",
+  "artifact_count": 396,
+  "verified_variants": 16,
+  "prediction_rows_verified": 312000,
+  "probability_vectors_verified": 312000,
+  "variants_verified": 16,
+  "image_count_per_variant": 19500,
+  "clean_leaf_mismatches": 0,
+  "clean_max_confidence_difference": 4.76837158203125e-07,
+  "review_selection_reproduced": true,
+  "review_panels": 130,
+  "variants": [
+    {
+      "variant": "clean",
+      "accuracy": 0.9964615384615385,
+      "macro_f1": 0.9964624118758975,
+      "parent_accuracy": 0.9998974358974358,
+      "weakest_leaf": "oral_normal",
+      "minimum_recall": 0.976
+    },
+    {
+      "variant": "blur_0_5",
+      "accuracy": 0.9882051282051282,
+      "macro_f1": 0.988116844110343,
+      "parent_accuracy": 0.9998461538461538,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.8293333333333334
+    },
+    {
+      "variant": "blur_1_0",
+      "accuracy": 0.952,
+      "macro_f1": 0.9516862430509605,
+      "parent_accuracy": 0.9927692307692307,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.704
+    },
+    {
+      "variant": "blur_2_0",
+      "accuracy": 0.7238974358974359,
+      "macro_f1": 0.7139672618104472,
+      "parent_accuracy": 0.8501025641025641,
+      "weakest_leaf": "lymph_fl",
+      "minimum_recall": 0.17733333333333334
+    },
+    {
+      "variant": "resolution_160",
+      "accuracy": 0.9628717948717949,
+      "macro_f1": 0.9624160200506451,
+      "parent_accuracy": 0.9972307692307693,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.6453333333333333
+    },
+    {
+      "variant": "resolution_112",
+      "accuracy": 0.9097435897435897,
+      "macro_f1": 0.9080639525575134,
+      "parent_accuracy": 0.973025641025641,
+      "weakest_leaf": "brain_tumor",
+      "minimum_recall": 0.5253333333333333
+    },
+    {
+      "variant": "resolution_64",
+      "accuracy": 0.6755384615384615,
+      "macro_f1": 0.657985830254532,
+      "parent_accuracy": 0.7953333333333333,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.006666666666666667
+    },
+    {
+      "variant": "jpeg_70",
+      "accuracy": 0.949025641025641,
+      "macro_f1": 0.9355865240274196,
+      "parent_accuracy": 0.995948717948718,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.008
+    },
+    {
+      "variant": "jpeg_40",
+      "accuracy": 0.9311282051282052,
+      "macro_f1": 0.9176875113660927,
+      "parent_accuracy": 0.9768717948717949,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.018666666666666668
+    },
+    {
+      "variant": "jpeg_15",
+      "accuracy": 0.7715384615384615,
+      "macro_f1": 0.7767392997660654,
+      "parent_accuracy": 0.8388717948717949,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.013333333333333334
+    },
+    {
+      "variant": "brightness_0_85",
+      "accuracy": 0.9946153846153846,
+      "macro_f1": 0.9946187542299469,
+      "parent_accuracy": 0.9997948717948718,
+      "weakest_leaf": "oral_normal",
+      "minimum_recall": 0.9666666666666667
+    },
+    {
+      "variant": "brightness_0_65",
+      "accuracy": 0.9756923076923077,
+      "macro_f1": 0.9756043530838284,
+      "parent_accuracy": 0.9970769230769231,
+      "weakest_leaf": "colon_aca",
+      "minimum_recall": 0.82
+    },
+    {
+      "variant": "brightness_0_45",
+      "accuracy": 0.8893333333333333,
+      "macro_f1": 0.8884815482095626,
+      "parent_accuracy": 0.9564615384615385,
+      "weakest_leaf": "colon_aca",
+      "minimum_recall": 0.45066666666666666
+    },
+    {
+      "variant": "saturation_0_7",
+      "accuracy": 0.9888717948717949,
+      "macro_f1": 0.9888891018526498,
+      "parent_accuracy": 0.9995384615384615,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.8733333333333333
+    },
+    {
+      "variant": "saturation_0_4",
+      "accuracy": 0.8862564102564102,
+      "macro_f1": 0.8818474470442257,
+      "parent_accuracy": 0.9741025641025641,
+      "weakest_leaf": "lymph_mcl",
+      "minimum_recall": 0.23466666666666666
+    },
+    {
+      "variant": "saturation_0_0",
+      "accuracy": 0.5500512820512821,
+      "macro_f1": 0.490975638618322,
+      "parent_accuracy": 0.7001538461538461,
+      "weakest_leaf": "lung_aca",
+      "minimum_recall": 0.0
+    }
+  ]
+}
