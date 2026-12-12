@@ -78,6 +78,11 @@ also providing the professor-requested eight-group evaluation.
 See [Dataset Taxonomy](docs/DATASET_TAXONOMY.md) for the full semantic interpretation and safe
 wording for every leaf.
 
+The follow-up [internal robustness audit](docs/INTERNAL_ROBUSTNESS_AUDIT.md) is prepared for
+Colab/T4: the fixed model will evaluate all 19,500 test images under 16 clean/corrupted input
+conditions. Full-run results are pending. It complements the completed LungHist700 external
+source and scale-sensitivity audits; it does not replace them.
+
 ## Data audit and fixed split
 
 The audit accepted 130,000 images after excluding two `*.bak.jpg` files. All accepted images open

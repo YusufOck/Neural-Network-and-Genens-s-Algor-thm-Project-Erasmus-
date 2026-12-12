@@ -182,3 +182,18 @@ Bu bölümdeki sonuçlar yalnızca iki sınıfa değil, 130.000 kabul edilen gö
 Bir pilotta bulunan eşik veya kural, yukarıdaki 2–5. adımlarda doğrulanmadan bütün veri setine
 uygulanamaz. Buna karşılık, nihai split hazırlanırken 26 alt sınıftan hiçbiri yalnızca pilotta yer
 almadığı gerekçesiyle denetimsiz bırakılamaz.
+
+## Güncel checkpoint — 12 Aralık 2026: internal robustness hazırlığı
+
+Mehmet'in onayıyla sabit last-block ResNet18 için sentetik görüntü bozulma denetimi hazırlandı.
+Kod: `src/evaluate_internal_robustness.py`; notebook:
+`notebooks/resnet18_internal_robustness_colab.ipynb`; İngilizce kullanım/dosya haritası:
+`docs/INTERNAL_ROBUSTNESS_AUDIT.md`. Orijinal + beş eksenin üçer seviyesi, aynı 19.500 test
+görüntüsünde 312.000 tahmin üretecek. Her 1.500 görüntülük parça hash ile kaydedilir.
+Önce bütün clean tahminlerin yeniden üretimi gerekir. Gerçek test görüntülerinin içerik hash'i,
+kod, ortam, model ve config resume sözleşmesinde sabittir.
+
+**Hazırlık doğrulandı:** altı odaklı test ve toplam 287/287 proje testi geçti. Sentetik dört-görüntü
+smoke'u altyapı kanıtıdır. **Gerçek dayanıklılık koşusu henüz başlamadı; sonuç yoktur.**
+LungHist700 v1/v2 dış kaynak sonuçları korunur. Bu yeni iç-veri bozulma denetimi onları değiştirmez.
+Ayrıntılı plan: `research/INTERNAL_ROBUSTNESS_RESNET18_V1_PLAN_TR.md`.
