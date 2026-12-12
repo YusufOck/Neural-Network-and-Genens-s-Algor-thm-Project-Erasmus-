@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "artifact_count": 16,
+  "artifacts": [
+    {
+      "name": "baseline_reproduction_gate.json",
+      "size_bytes": 607,
+      "sha256": "2549d28c325fdfabbe47254646ae6e9cce5bb3cdb1a25a106d4a0517a3c67d38"
+    },
+    {
+      "name": "confusion_matrices/center_square_1200/native_26way_confusion_matrix.png",
+      "size_bytes": 135463,
+      "sha256": "ad13c1ccc6ff81fd7880a3ac8d79c8b20d10c5a44de1613769d13556170ed392"
+    },
+    {
+      "name": "confusion_matrices/center_square_1200/restricted_lung_confusion_matrix.png",
+      "size_bytes": 56931,
+      "sha256": "2a54800bb6d9fe4341417fbc94b8dc4358e0b7419b53276b7140513a795af882"
+    },
+    {
+      "name": "confusion_matrices/direct_resize_224/native_26way_confusion_matrix.png",
+      "size_bytes": 133537,
+      "sha256": "1c7c7d9de7c3a4044f9c49442b27ed626de098b89e78537c573b1fa3f674672f"
+    },
+    {
+      "name": "confusion_matrices/direct_resize_224/restricted_lung_confusion_matrix.png",
+      "size_bytes": 55804,
+      "sha256": "373c7a0ca7415dd4702b039aa9cf9f27fa099189171200afa887fc55546c511b"
+    },
+    {
+      "name": "confusion_matrices/five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+      "size_bytes": 137185,
+      "sha256": "a98ac8eae0bc763762975a6d2dd2479a6cb8c4492693774a3d590172f5b08923"
+    },
+    {
+      "name": "confusion_matrices/five_crop_768_mean_logits/restricted_lung_confusion_matrix.png",
+      "size_bytes": 54752,
+      "sha256": "35a04ec67f0fe225c79e2f10b0d5e5656ba2acdbab166490b7bad5f8f660950b"
+    },
+    {
+      "name": "confusion_matrices/full_plus_five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+      "size_bytes": 133123,
+      "sha256": "6117beca26738e878ba85ad89462460f1ea8a17c2f1457958254b03ecf2174b9"
+    },
+    {
+      "name": "confusion_matrices/full_plus_five_crop_768_mean_logits/restricted_lung_confusion_matrix.png",
+      "size_bytes": 54358,
+      "sha256": "623e539a1eeac5cd512ac24c930ffbd20f599d6d261dd00f5ece45fbb029a424"
+    },
+    {
+      "name": "patient_cluster_bootstrap.csv",
+      "size_bytes": 3420,
+      "sha256": "7af2c048bd7b73168da9f82ade992114499d05e2ed4dd8d15e081ba9e7252b1f"
+    },
+    {
+      "name": "predictions_all_variants.csv",
+      "size_bytes": 3411760,
+      "sha256": "9792691d2f5a1c909fe0c6a2683d060bb02a1b8eaeab2ebaf7b3bed6adbe497d"
+    },
+    {
+      "name": "preflight_report.json",
+      "size_bytes": 1041,
+      "sha256": "0c27e2da2bfc1050563a14e1be2de7b619555d4b0b1ba3e32b6257a984687458"
+    },
+    {
+      "name": "seeded_variant_review_contact_sheet.jpg",
+      "size_bytes": 1302734,
+      "sha256": "bd7b9281a2f2beb6f445fb51a77a90d343a0cf360981d58e64b8b1016b5b2972"
+    },
+    {
+      "name": "subgroup_metrics_all_variants.csv",
+      "size_bytes": 3115,
+      "sha256": "f4d74569000ad113c8e6786756c9ad8a308ae5fec60f5842a8e984368a03a4d3"
+    },
+    {
+      "name": "summary.json",
+      "size_bytes": 19914,
+      "sha256": "68247a2a5c84b3454c1ae9bb0febc95f8b95974a2e25d490813009b905491c53"
+    },
+    {
+      "name": "variant_metric_comparison.png",
+      "size_bytes": 114335,
+      "sha256": "7da24fe0c70c3ab3e7936bb8bc0dc4349a33371fff01187e59dc2204436f019f"
+    }
+  ]
+}

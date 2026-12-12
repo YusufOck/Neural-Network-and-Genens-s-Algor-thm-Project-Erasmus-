@@ -1,7 +1,8 @@
 # LungHist700 ölçek ve giriş duyarlılığı denetimi v2 — dondurulmuş plan
 
 Tarih: 2026-12-12  
-Durum: **Sonuçlar görülmeden donduruldu; yeni varyantlar henüz çalıştırılmadı.**
+Durum: **Plan sonuçlardan önce donduruldu; koşu tamamlandı ve bağımsız doğrulandı.**
+Sonuç kaydı: `research/LUNGHIST700_SCALE_SENSITIVITY_V2_RESULT_TR.md`
 
 ## Neden bu deneyi yapıyoruz?
 

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "absolute_tolerance": 1e-10,
+  "observed": {
+    "native_accuracy": 0.10274963820549927,
+    "native_macro_f1": 0.1478993744325409,
+    "restricted_accuracy": 0.48914616497829233,
+    "restricted_macro_f1": 0.4168667140143274
+  },
+  "expected": {
+    "native_accuracy": 0.10274963820549927,
+    "native_macro_f1": 0.1478993744325409,
+    "restricted_accuracy": 0.48914616497829233,
+    "restricted_macro_f1": 0.4168667140143274
+  },
+  "absolute_differences": {
+    "native_accuracy": 0.0,
+    "native_macro_f1": 0.0,
+    "restricted_accuracy": 0.0,
+    "restricted_macro_f1": 0.0
+  }
+}
