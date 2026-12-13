@@ -173,3 +173,14 @@ read together with dataset composition. The eight parents are strongly associate
 modality and data source, and the dataset was already augmented. The practical split protects all
 known exact and reviewed relations, but unknown near relatives may remain. Results therefore
 demonstrate strong performance on this controlled dataset benchmark, not clinical generalization.
+
+## Prepared follow-up: controlled robustness training
+
+After the completed internal corruption and external source audits, a matched augmentation
+ablation was prepared. Control and robust ResNet18 arms start from the same head-only epoch-9
+checkpoint, use the same fixed split and train for 12 epochs each. Only the robust arm receives
+additional train-only corruptions. Both use a shared clean/corrupted validation score and a
+98.5% clean validation macro-F1 floor. Training, internal 16-condition comparison and external
+four-variant comparison are separate stages. **Real training results are pending.**
+
+See [Controlled Robustness Training](CONTROLLED_ROBUSTNESS_TRAINING.md) for the frozen protocol.

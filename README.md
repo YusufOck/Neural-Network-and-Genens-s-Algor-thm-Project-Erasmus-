@@ -85,6 +85,10 @@ independently verified. Clean accuracy is 99.6462%, falling to 67.5538% at 64px 
 accuracy. [Results, curves and image comparisons](research/model_results/resnet18_internal_robustness_v1/README.md)
 complement the completed LungHist700 external source and scale-sensitivity audits.
 
+A [controlled robustness-training follow-up](docs/CONTROLLED_ROBUSTNESS_TRAINING.md) is prepared:
+matched control and corruption-augmented ResNet18 arms share initialization, split, training
+budget and validation selection. Training and before/after comparison results are pending.
+
 ## Data audit and fixed split
 
 The audit accepted 130,000 images after excluding two `*.bak.jpg` files. All accepted images open

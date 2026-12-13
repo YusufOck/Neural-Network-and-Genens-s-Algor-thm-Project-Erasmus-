@@ -203,3 +203,19 @@ LungHist700 v1/v2 dış kaynak sonuçları korunur. Bu yeni iç-veri bozulma den
 Ayrıntılı sonuç: `research/INTERNAL_ROBUSTNESS_RESNET18_V1_RESULT_TR.md`.
 Devam işi: İngilizce DOCX ve ana sonuç anlatımına dış kaynak + dayanıklılık bulgularını eklemek.
 Bu denetimde DOCX değiştirilmedi; yeni eğitim/Colab koşusu gerekmiyor.
+
+## Güncel checkpoint — 13 Aralık 2026: kontrollü dayanıklılık eğitimi
+
+Mehmet, audit bulgularını gidermek için yeni eğitim karşılaştırmasının hazırlanmasını onayladı.
+`src/train_controlled_robustness.py`, `src/compare_controlled_robustness.py`, config ve
+`notebooks/resnet18_controlled_robustness_training_colab.ipynb` hazırlandı. Yeni control/robust
+kollar aynı epoch-9 başlangıcından aynı split, bütçe ve validation seçim kuralıyla 12'şer epoch
+çalışacak. Yalnız robust kolunda train bozulmaları var. Clean validation macro-F1 >=0,985
+koşuluyla, full-clean ve beş bozulmalı validation-proxy ortak skoru checkpoint seçiyor.
+Test/dış veri eğitim veya seçimde açılmıyor. Batch-level iki yuvalı checkpoint resume,
+16-koşullu internal karşılaştırma ve dört-varyantlı LungHist700 aşaması ayrı tutuldu.
+
+**Hazırlık doğrulandı:** yedi odaklı ve toplam **294/294** proje testi geçti.
+**Gerçek preflight ve yeni eğitim henüz çalışmadı.** İlk kullanıcı adımı Colab/T4 1–3. kod
+hücreleri. Plan: `research/ROBUSTNESS_TRAINING_RESNET18_V1_PLAN_TR.md`; İngilizce rehber:
+`docs/CONTROLLED_ROBUSTNESS_TRAINING.md`. DOCX ve eski sonuçlar değiştirilmedi.
