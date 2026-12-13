@@ -1,0 +1,30 @@
+{
+  "experiment_id": "resnet18_controlled_robustness_training_v1",
+  "config_sha256": "0de8fc9d9ca4280929e9b74081917f86c5bd69e15219203ce09274cbc14c6bf6",
+  "init_checkpoint_sha256": "20613069067825ea0dfa30e2242678b863cd0acd7b9be3c5b88f265d39285177",
+  "split_sha256": "999bf7a9bd1bba9f2957a9db0e13ae72adb3ecb8fdbc1f33cce40b083c1cf171",
+  "train_validation_content_sha256": "9c5690c7c03625579f14be760703342f0c8eb4828465de88572457d6157863aa",
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "dependencies": {
+    "src/train_controlled_robustness.py": "a519d64144b45826fd5c29e6c3d8c57acbae010f1fb239c96925146d054cd150",
+    "config/robustness_training_resnet18_v1.json": "0de8fc9d9ca4280929e9b74081917f86c5bd69e15219203ce09274cbc14c6bf6",
+    "src/evaluate_internal_robustness.py": "6f029583754cfed13ff4445f740cff5709cdf4630b0811aac384ea80b6074ef5",
+    "src/train.py": "807a23e40ea3aaa5c0c98737beddb637d71c5e5a9e5f230aa0b75d0be7212a77",
+    "src/training_support.py": "5443e910daee53385453419c1ccf3eb934a6ff204358145b00046df391983e21",
+    "src/predict_image.py": "79b18d906e0580f0931441a597cec6b1e9f9f5b51e56158d4a3a2d0ce945a0b2",
+    "src/data_index.py": "330f54c7de2f9a959800fb1fc983075cd0740630b26451e05c0d840e13fbcc35",
+    "src/fixed_split_manifest.py": "9de78fb1eab9adcc107a0cc4599e71e7a866d2120af6d0faffc67d7829119a74",
+    "config/live_demo_resnet18_lastblock_v1.json": "546d6d2720ececb4f9dad4be0a66800ab0f71bc7d19f176a3f160fe5862b2424",
+    "config/label_taxonomy.json": "63820de352eb442cacf7f9701ac6006ff3c16a26642eae5042015941d8d8dd1b"
+  }
+}

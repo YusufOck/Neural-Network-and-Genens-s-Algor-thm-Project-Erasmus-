@@ -219,3 +219,12 @@ Test/dış veri eğitim veya seçimde açılmıyor. Batch-level iki yuvalı chec
 **Gerçek preflight ve yeni eğitim henüz çalışmadı.** İlk kullanıcı adımı Colab/T4 1–3. kod
 hücreleri. Plan: `research/ROBUSTNESS_TRAINING_RESNET18_V1_PLAN_TR.md`; İngilizce rehber:
 `docs/CONTROLLED_ROBUSTNESS_TRAINING.md`. DOCX ve eski sonuçlar değiştirilmedi.
+
+### Eğitim sonucu — aynı gün gelen paket doğrulandı
+
+İki kol 12 epoch'u tamamladı. 15 artifact'in hash/boyutları, iki history, 3.900 validation-only
+proxy ve seçim kuralı doğrulandı; iki öğrenme grafiği incelendi. Control epoch7 clean/corrupt
+macro-F1 `0,993273/0,936607`; robust epoch12 `0,994625/0,990466`. Bozulmalı validation artışı
+5,3859 yüzde puan. Checkpoint byte'ları pakette yoktur; karşılaştırma aşaması Drive hash'lerini
+kontrol eder. Test/dış veri henüz değerlendirilmedi. Sonraki işlem **6. hücre** internal karşılaştırma,
+ardından 7. hücre review ZIP. Sonuç: `research/CONTROLLED_ROBUSTNESS_TRAINING_V1_RESULT_TR.md`.

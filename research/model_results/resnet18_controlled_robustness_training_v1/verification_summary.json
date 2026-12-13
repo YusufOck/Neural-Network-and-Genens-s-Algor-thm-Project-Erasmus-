@@ -1,0 +1,58 @@
+{
+  "status": "training_package_verified_selected_visual_review_pending",
+  "package_sha256": "59dce134e9ec69bea6e59495ef9114f7c1b5b0dba8fdb64d0f66b525efdbd1fd",
+  "artifact_count": 15,
+  "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+  "histories_verified": 2,
+  "epochs_per_arm": 12,
+  "validation_proxy_rows_verified": 3900,
+  "proxy_selection_reproduced": true,
+  "checkpoint_selection_reproduced": true,
+  "validation_aggregate_arithmetic_verified": true,
+  "checkpoint_bytes_in_package": false,
+  "raw_validation_predictions_in_package": false,
+  "test_evaluated": false,
+  "external_evaluated": false,
+  "limitations": [
+    "Aggregate validation arithmetic was checked; per-image validation predictions are not packaged.",
+    "Checkpoint bytes remain in Drive and will be SHA-256 verified by the comparison stage.",
+    "The recorded source-image content digest was not recomputed in this package-only audit."
+  ],
+  "arms": {
+    "control": {
+      "selected_epoch": 7,
+      "epochs_completed": 12,
+      "clean_validation_macro_f1": 0.9932733065811529,
+      "corrupted_validation_macro_f1": 0.9366070139793269,
+      "selection_score": 0.9649401602802399,
+      "checkpoint_sha256": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc",
+      "by_corruption": {
+        "blur_1_0": 0.9612796913377124,
+        "resolution_112": 0.9373633198780127,
+        "jpeg_40": 0.923296778947456,
+        "brightness_0_65": 0.9516869932803405,
+        "saturation_0_4": 0.9094082864531127
+      }
+    },
+    "robust": {
+      "selected_epoch": 12,
+      "epochs_completed": 12,
+      "clean_validation_macro_f1": 0.9946248498905856,
+      "corrupted_validation_macro_f1": 0.9904656539108039,
+      "selection_score": 0.9925452519006948,
+      "checkpoint_sha256": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361",
+      "by_corruption": {
+        "blur_1_0": 0.9905320963060019,
+        "resolution_112": 0.9887365776533876,
+        "jpeg_40": 0.9907670509855815,
+        "brightness_0_65": 0.9933357069137762,
+        "saturation_0_4": 0.9889568376952724
+      }
+    }
+  },
+  "robust_minus_control": {
+    "clean_validation_macro_f1": 0.0013515433094327678,
+    "corrupted_validation_macro_f1": 0.05385863993147699,
+    "selection_score": 0.02760509162045488
+  }
+}

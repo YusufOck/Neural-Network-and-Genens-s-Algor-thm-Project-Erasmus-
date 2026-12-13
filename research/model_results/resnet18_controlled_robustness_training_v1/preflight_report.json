@@ -1,0 +1,16 @@
+{
+  "status": "controlled_robustness_training_preflight_complete",
+  "train": 91000,
+  "validation": 19500,
+  "corrupted_validation_proxy": 3900,
+  "test_images_opened": 0,
+  "trainable_parameters": 8407066,
+  "arms": [
+    "control",
+    "robust"
+  ],
+  "epochs_per_arm": 12,
+  "clean_macro_f1_floor": 0.985,
+  "training_started": false,
+  "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23"
+}

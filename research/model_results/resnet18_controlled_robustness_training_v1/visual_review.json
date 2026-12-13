@@ -1,0 +1,10 @@
+{
+  "status": "both_learning_curves_reviewed",
+  "files": ["control/learning_curves.png", "robust/learning_curves.png"],
+  "observations": [
+    "Control clean validation remains high while corrupted-proxy macro-F1 stays lower; its composite score peaks at epoch 7.",
+    "Robust corrupted-proxy macro-F1 approaches clean validation; the highest eligible composite score is at epoch 12.",
+    "Train, clean validation and corrupted proxy curves represent different input conditions and model modes.",
+    "The curves support the recorded validation interpretation; they do not establish test or external improvement."
+  ]
+}

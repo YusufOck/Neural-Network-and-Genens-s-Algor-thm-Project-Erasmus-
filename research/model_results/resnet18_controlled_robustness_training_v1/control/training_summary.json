@@ -1,0 +1,22 @@
+{
+  "status": "controlled_robustness_arm_training_complete",
+  "arm": "control",
+  "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+  "epochs_completed": 12,
+  "eligible_checkpoint": true,
+  "best": {
+    "epoch": 7,
+    "train_loss": 0.027003762904931356,
+    "train_accuracy": 0.9914835164835165,
+    "train_macro_f1": 0.9914837743101016,
+    "clean_validation_macro_f1": 0.9932733065811529,
+    "corrupted_validation_macro_f1": 0.9366070139793269,
+    "selection_score": 0.9649401602802399,
+    "eligible": true,
+    "learning_rate": 0.0001,
+    "checkpoint_sha256": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc"
+  },
+  "checkpoint_sha256": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc",
+  "test_evaluated": false,
+  "external_evaluated": false
+}

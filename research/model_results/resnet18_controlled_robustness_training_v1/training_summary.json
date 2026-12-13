@@ -1,0 +1,53 @@
+{
+  "status": "controlled_robustness_training_complete",
+  "arms": {
+    "control": {
+      "status": "controlled_robustness_arm_training_complete",
+      "arm": "control",
+      "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+      "epochs_completed": 12,
+      "eligible_checkpoint": true,
+      "best": {
+        "epoch": 7,
+        "train_loss": 0.027003762904931356,
+        "train_accuracy": 0.9914835164835165,
+        "train_macro_f1": 0.9914837743101016,
+        "clean_validation_macro_f1": 0.9932733065811529,
+        "corrupted_validation_macro_f1": 0.9366070139793269,
+        "selection_score": 0.9649401602802399,
+        "eligible": true,
+        "learning_rate": 0.0001,
+        "checkpoint_sha256": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc"
+      },
+      "checkpoint_sha256": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc",
+      "test_evaluated": false,
+      "external_evaluated": false
+    },
+    "robust": {
+      "status": "controlled_robustness_arm_training_complete",
+      "arm": "robust",
+      "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+      "epochs_completed": 12,
+      "eligible_checkpoint": true,
+      "best": {
+        "epoch": 12,
+        "train_loss": 0.02062974021050076,
+        "train_accuracy": 0.9931428571428571,
+        "train_macro_f1": 0.9931426873455571,
+        "clean_validation_macro_f1": 0.9946248498905856,
+        "corrupted_validation_macro_f1": 0.9904656539108039,
+        "selection_score": 0.9925452519006948,
+        "eligible": true,
+        "learning_rate": 0.0001,
+        "checkpoint_sha256": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361"
+      },
+      "checkpoint_sha256": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361",
+      "test_evaluated": false,
+      "external_evaluated": false
+    }
+  },
+  "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+  "test_evaluated": false,
+  "external_evaluated": false,
+  "ready_for_comparison": true
+}

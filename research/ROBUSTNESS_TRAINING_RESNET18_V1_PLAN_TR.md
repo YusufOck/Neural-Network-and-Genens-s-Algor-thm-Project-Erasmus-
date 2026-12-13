@@ -1,7 +1,9 @@
 # Kontrollü dayanıklılık eğitimi — dondurulmuş plan
 
 Tarih: 2026-12-13. Mehmet uygulama ve Colab hazırlığını onayladı.
-Durum: Kod ve Colab notebook hazır; yerel kontroller tamamlandı. Gerçek eğitim başlamadı.
+Durum: İki kolun gerçek eğitimi tamamlandı; 15 artifact ve validation seçimleri doğrulandı.
+Sonuç: `research/CONTROLLED_ROBUSTNESS_TRAINING_V1_RESULT_TR.md`.
+Internal/external karşılaştırmalar henüz çalışmadı.
 
 ## Soru ve adil karşılaştırma
 

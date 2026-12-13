@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "name": "config_snapshot.json",
+      "sha256": "c65fa7838c6008ae508e7550cccdcd79310aad5a66f760cc9fb8920eb54e68ec",
+      "size_bytes": 3303
+    },
+    {
+      "name": "control/best_validation_metrics.json",
+      "sha256": "b920509dfc76c2edd5ae81a54f7567fec395553c1e985077f78a00d1350ebc84",
+      "size_bytes": 26397
+    },
+    {
+      "name": "control/history.csv",
+      "sha256": "3c9c2b9d087d26e9b259c43a0b0cab3490c3607aa57862eff45166eab93d0b14",
+      "size_bytes": 1707
+    },
+    {
+      "name": "control/last_checkpoint.json",
+      "sha256": "d9ca5d61fb4c1ffbaa25b9d1d00eb25316e4e6e6b5847b9485d3d8d3976dddb0",
+      "size_bytes": 146
+    },
+    {
+      "name": "control/learning_curves.png",
+      "sha256": "a99d2595e35ff52b2775a728cedcf75d9cb0e081bbfbacec3b40ecba89e417a6",
+      "size_bytes": 73026
+    },
+    {
+      "name": "control/training_summary.json",
+      "sha256": "a1e4608ab60bc00704734a790fabaf8f2bc085a5c9ed40770fb855c37164c11f",
+      "size_bytes": 838
+    },
+    {
+      "name": "preflight_report.json",
+      "sha256": "5341f05eebaaff247f6ca058d1c99408e5d0a85f39ffc07b06c847827afe04e9",
+      "size_bytes": 437
+    },
+    {
+      "name": "robust/best_validation_metrics.json",
+      "sha256": "3365a14f91bd50d6bb98a716eb6aa68ab3ae14847d2dd9f953d638eb6ee399f6",
+      "size_bytes": 25120
+    },
+    {
+      "name": "robust/history.csv",
+      "sha256": "b841db9a6f8c573f55c45b5a76c4efdf62700b1524fff98683092d89dc7a1fb5",
+      "size_bytes": 1702
+    },
+    {
+      "name": "robust/last_checkpoint.json",
+      "sha256": "3ae7d58c2b78caf677ee39e37187c3d5ed00574d8f964fe8764a5c982a4fc32f",
+      "size_bytes": 146
+    },
+    {
+      "name": "robust/learning_curves.png",
+      "sha256": "1689158247ade07ad9d378d11c849939eb108d83e6cab9bdd1459dc17619043f",
+      "size_bytes": 66638
+    },
+    {
+      "name": "robust/training_summary.json",
+      "sha256": "6cbb37e0f6bf40034b32bb9c9a0f4e65e101ad73c8b4f1624445d0f9b13f5a32",
+      "size_bytes": 837
+    },
+    {
+      "name": "training_contract.json",
+      "sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+      "size_bytes": 1760
+    },
+    {
+      "name": "training_summary.json",
+      "sha256": "4ff1ee08a9f921561b13a4b0f58fc5dbfee7f3ca3d392320bdb4b17e790596bb",
+      "size_bytes": 2137
+    },
+    {
+      "name": "validation_proxy.csv",
+      "sha256": "aa4718aa462b9588ed91df88701d8556fa3901acec129b3252f18e0e10fe5434",
+      "size_bytes": 432772
+    }
+  ]
+}

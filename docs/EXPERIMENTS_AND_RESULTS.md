@@ -174,13 +174,16 @@ modality and data source, and the dataset was already augmented. The practical s
 known exact and reviewed relations, but unknown near relatives may remain. Results therefore
 demonstrate strong performance on this controlled dataset benchmark, not clinical generalization.
 
-## Prepared follow-up: controlled robustness training
+## Controlled robustness training: validation verified, comparison pending
 
 After the completed internal corruption and external source audits, a matched augmentation
 ablation was prepared. Control and robust ResNet18 arms start from the same head-only epoch-9
 checkpoint, use the same fixed split and train for 12 epochs each. Only the robust arm receives
 additional train-only corruptions. Both use a shared clean/corrupted validation score and a
 98.5% clean validation macro-F1 floor. Training, internal 16-condition comparison and external
-four-variant comparison are separate stages. **Real training results are pending.**
+four-variant comparison are separate stages. Both arms completed 12 epochs. The frozen rule
+selected control epoch 7 and robust epoch 12. Clean validation macro-F1 is 99.3273% versus
+99.4625%; five-corruption proxy macro-F1 is 93.6607% versus 99.0466%. The package and selection
+were verified. **Internal test and external comparison results are pending.**
 
 See [Controlled Robustness Training](CONTROLLED_ROBUSTNESS_TRAINING.md) for the frozen protocol.
