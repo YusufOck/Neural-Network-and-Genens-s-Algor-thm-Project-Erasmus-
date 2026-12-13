@@ -188,6 +188,14 @@ were verified. Internal comparison then completed and all 624,000 new prediction
 Robust exceeds matched control in all 16 conditions; resolution64 accuracy is 94.6974% versus
 74.7949% control, and grayscale 84.5487% versus 65.5282%. Robust clean accuracy is 99.5282%,
 below the historical model's 99.6462% but above matched control's 99.2615%. MCL recall at JPEG70
-is 93.47% robust versus 1.87% control and 0.8% historical. **External comparison remains pending.**
+is 93.47% robust versus 1.87% control and 0.8% historical.
+
+The external comparison then completed on LungHist700. Five-crop native accuracy is 27.7858%
+historical, 30.9696% matched control and 18.3792% robust; corresponding native macro-F1 is
+35.7320%, 40.0283% and 26.2029%. Robust has lower native and restricted point estimates than
+matched control under all four input variants. The independently verified package includes
+5,528 new predictions and 48 reproduced patient-bootstrap interval rows. This distinguishes
+improved internal corruption robustness from the unresolved external-source generalization gap.
+See [external evidence](../research/model_results/resnet18_controlled_robustness_external_v1/README.md).
 
 See [Controlled Robustness Training](CONTROLLED_ROBUSTNESS_TRAINING.md) for the frozen protocol.

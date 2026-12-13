@@ -240,3 +240,19 @@ clean'de 23 ek hata korunarak raporlanır; grayscale lung ACA recall robust'ta h
 Ana grafik ve üç panel incelendi; 130 panelin tümü tek tek incelenmedi. Kesintiye bağlı eksik/bozuk
 artifact saptanmadı. Sonraki iş **8. hücre** LungHist700; **9. hücre** external review ZIP.
 Yeni eğitim/4./6. hücre tekrarı gerekmiyor. Sonuç: `research/CONTROLLED_ROBUSTNESS_INTERNAL_V1_RESULT_TR.md`.
+
+## Güncel checkpoint — 14 Aralık 2026: external karşılaştırma tamamlandı
+
+LungHist700 paketinin 45 source artifact'i ve 46 review kaydı doğrulandı. 691 görüntü/45 hasta
+üzerinde 5.528 yeni tahmin, metadata/olasılık/argmax, per-class/subgroup metrikler, 12 karşılaştırma
+satırı ve 1.000 tekrarlı hasta bootstrap'ının 48 aralık satırı bağımsız yeniden üretildi.
+Five-crop native accuracy tarihsel/control/robust %27,7858/%30,9696/%18,3792; restricted
+%57,0188/%56,0058/%54,1245. Robust, control'den dört varyantın tamamında native/restricted
+accuracy ve macro-F1 nokta tahmininde geride. İç dayanıklılık iyileşmesi dış kaynağa taşınmadı.
+
+Ana grafikler ve robust five-crop iki confusion matrix incelendi. Bütün varyantlar korunuyor;
+dış testten model/epoch yeniden seçilmedi. Hesaplamalar tamamlandı, yeni eğitim başlatılmadı.
+Sonraki iş: bu negatif dış kaynak bulgusunu iç-test kazanımlarıyla birlikte İngilizce DOCX'e eklemek.
+DOCX ve canlı demo checkpoint'i bu audit'te değiştirilmedi; kullanıcı kapak/deliverable değişiklikleri
+korunuyor. Kanıt: `research/CONTROLLED_ROBUSTNESS_EXTERNAL_V1_RESULT_TR.md` ve
+`research/model_results/resnet18_controlled_robustness_external_v1/`.

@@ -1,0 +1,234 @@
+{
+  "artifacts": [
+    {
+      "name": "comparison_metrics.csv",
+      "sha256": "853ae6f8721a67f5c8be936040b3f5e8f472afa43aceb36dea94fa2504007d7f",
+      "size_bytes": 1413
+    },
+    {
+      "name": "control/center_square_1200/metrics.json",
+      "sha256": "f98d66341974dd6ff107022cd550229286f52f635e50360e5514a8c0ce2bc089",
+      "size_bytes": 5412
+    },
+    {
+      "name": "control/center_square_1200/native_26way_confusion_matrix.png",
+      "sha256": "fcf9778efdf8b8a037ad81969e09d28e434677722ad2cfb3f47cd0fd4e0ebca8",
+      "size_bytes": 133570
+    },
+    {
+      "name": "control/center_square_1200/predictions.csv",
+      "sha256": "9c294fdaaf80fc78ce59ee42018350a39603f4f6ddb53b076b7a8c9b8561c039",
+      "size_bytes": 848110
+    },
+    {
+      "name": "control/center_square_1200/predictions.json",
+      "sha256": "30e67d66ef4cfbea7364a269623a0a46b9c5d01a6559431690ff381e0dfbe297",
+      "size_bytes": 1187130
+    },
+    {
+      "name": "control/center_square_1200/restricted_lung_confusion_matrix.png",
+      "sha256": "c2d7955ee2fc6c8be694abd55c1d9ec2f2842ad7d17f1b68e04c911dd4a68f51",
+      "size_bytes": 55364
+    },
+    {
+      "name": "control/direct_resize_224/metrics.json",
+      "sha256": "e1f05411c918b873081eb8cefc8b7f397960ca3ddcb189648d643a552df21b37",
+      "size_bytes": 5376
+    },
+    {
+      "name": "control/direct_resize_224/native_26way_confusion_matrix.png",
+      "sha256": "0113ac148c2a246366b6accc77c038ea6b7534274bb6c72b9830c00b4486b977",
+      "size_bytes": 135731
+    },
+    {
+      "name": "control/direct_resize_224/predictions.csv",
+      "sha256": "83c3a16c81f498081233e6c05d576c268141def64ccffd585c1c6be76be2f33f",
+      "size_bytes": 849786
+    },
+    {
+      "name": "control/direct_resize_224/predictions.json",
+      "sha256": "3b4f7bb8af8514882138c751abcfcaa24f458eb3dbd6dd3cd6984aabb31feb6a",
+      "size_bytes": 1188806
+    },
+    {
+      "name": "control/direct_resize_224/restricted_lung_confusion_matrix.png",
+      "sha256": "1ed5fee4fdb6cae42b2ee3fddd6d7bc04823a5d46c273da84989bbe11d160d4a",
+      "size_bytes": 56061
+    },
+    {
+      "name": "control/five_crop_768_mean_logits/metrics.json",
+      "sha256": "c3d5bf5f3ccb3baa81690487bcbf9fc6f961342ec0223d82c4b3574b2c5d8ba9",
+      "size_bytes": 5386
+    },
+    {
+      "name": "control/five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+      "sha256": "d95c3ab1887157d65a0737e75ffbcef314128cc497ef3cbe393ae2b51544c206",
+      "size_bytes": 132058
+    },
+    {
+      "name": "control/five_crop_768_mean_logits/predictions.csv",
+      "sha256": "6cb1ff72defd883e36f5cd51530d6d75b32a3e27705f8eebc19cfe9670d0a915",
+      "size_bytes": 850719
+    },
+    {
+      "name": "control/five_crop_768_mean_logits/predictions.json",
+      "sha256": "00370e67080395e687b5b877f9b8faf9173d0a4d4b1c25e7ff5870a22371d9e4",
+      "size_bytes": 1189739
+    },
+    {
+      "name": "control/five_crop_768_mean_logits/restricted_lung_confusion_matrix.png",
+      "sha256": "e2ef7cb5de94044905f74aa8206c574f8249d9c5e6b625ade21215860272102d",
+      "size_bytes": 55822
+    },
+    {
+      "name": "control/full_plus_five_crop_768_mean_logits/metrics.json",
+      "sha256": "5dd246a6b4c21822e201a2c1a2d421233092c29f309525571a4307a5ee692f60",
+      "size_bytes": 5417
+    },
+    {
+      "name": "control/full_plus_five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+      "sha256": "d722033e9f1fc4fea429e8b3dc09a86d95d03752187c4d7ffd461b612c58b4e5",
+      "size_bytes": 132782
+    },
+    {
+      "name": "control/full_plus_five_crop_768_mean_logits/predictions.csv",
+      "sha256": "63f13683015908df00ab1c34ed77aa79a742a8f4753784bd449dcfcc149aa9cc",
+      "size_bytes": 858492
+    },
+    {
+      "name": "control/full_plus_five_crop_768_mean_logits/predictions.json",
+      "sha256": "79f16bd94a46d709b376ef79278fc93d875ef0b39c84a3ab86e025aa06e557c9",
+      "size_bytes": 1197512
+    },
+    {
+      "name": "control/full_plus_five_crop_768_mean_logits/restricted_lung_confusion_matrix.png",
+      "sha256": "bdfe13e602946328253839856d6b40ceb02dccd3c18c03f7d59d0dcc79c0af88",
+      "size_bytes": 56065
+    },
+    {
+      "name": "external_before_after_comparison.png",
+      "sha256": "4b0917de083394c4f18f0fbf91470b0fe4a400e4dd3377b640e0181bab3b1d55",
+      "size_bytes": 129098
+    },
+    {
+      "name": "hash_manifest.json",
+      "sha256": "66619b096d61467a40a510215ca1fadc50d9b4a7ada837df54bdeefcf8c594ae",
+      "size_bytes": 8699
+    },
+    {
+      "name": "progress.json",
+      "sha256": "0b3560ad1043edf765bbee7952520119668325f38a70d878f29d8d8a39f9ac77",
+      "size_bytes": 1110
+    },
+    {
+      "name": "robust/center_square_1200/metrics.json",
+      "sha256": "30138e697718f5cdba926d6b4d22e6f91bb559217c180cd44327684d3eae18dd",
+      "size_bytes": 5408
+    },
+    {
+      "name": "robust/center_square_1200/native_26way_confusion_matrix.png",
+      "sha256": "13ec68f74697443483aed42668a18138e6df703f55e0c63103f3dba458078aab",
+      "size_bytes": 132619
+    },
+    {
+      "name": "robust/center_square_1200/predictions.csv",
+      "sha256": "679183562dec28327b00bcd236f6ced4471da9bde0502cae29696bceeb0f5cd6",
+      "size_bytes": 849981
+    },
+    {
+      "name": "robust/center_square_1200/predictions.json",
+      "sha256": "5df709f6aadacd1f3c9a26847767c1e7b18ac0ee17f1b5c544cff85ca30b9343",
+      "size_bytes": 1189001
+    },
+    {
+      "name": "robust/center_square_1200/restricted_lung_confusion_matrix.png",
+      "sha256": "947b43b2b3a3485610c6e61aed932cb0c903cd8a1ef0864ccc394c57d72af0e5",
+      "size_bytes": 56391
+    },
+    {
+      "name": "robust/direct_resize_224/metrics.json",
+      "sha256": "a3908debfffb8e255ac7fa968e03afad4a92300e9bbd065ebe501522e762ae4f",
+      "size_bytes": 5431
+    },
+    {
+      "name": "robust/direct_resize_224/native_26way_confusion_matrix.png",
+      "sha256": "877830543f0f79fe0761411a028d9ee1543bde2fae0bca24e044cb7577548638",
+      "size_bytes": 132293
+    },
+    {
+      "name": "robust/direct_resize_224/predictions.csv",
+      "sha256": "114471ed47301ee10d7a2a14963405cb2a4804ec92bf1db163740743090cde8a",
+      "size_bytes": 850582
+    },
+    {
+      "name": "robust/direct_resize_224/predictions.json",
+      "sha256": "e02cf68c46ede071565434b0bb2d3fd57957c3af69764eb95893629c390bb455",
+      "size_bytes": 1189602
+    },
+    {
+      "name": "robust/direct_resize_224/restricted_lung_confusion_matrix.png",
+      "sha256": "cdb48dc63dffe7d080bc63ca1cce9369cd2a98209b7ad371edc89f354acd2e3b",
+      "size_bytes": 55543
+    },
+    {
+      "name": "robust/five_crop_768_mean_logits/metrics.json",
+      "sha256": "787ac553c969d308dee4bee46f131cbe4f4fdbfcde3a89cfa3bfc32b91910d48",
+      "size_bytes": 5417
+    },
+    {
+      "name": "robust/five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+      "sha256": "f9353b182fd848ecec8272f52452a7ea1ee5af2a39fddae4fe54bbdae5224f1e",
+      "size_bytes": 132883
+    },
+    {
+      "name": "robust/five_crop_768_mean_logits/predictions.csv",
+      "sha256": "b365f14aacedf0d2190570f899e7db7affe2aab737a70e7ecd9d1eb68922385d",
+      "size_bytes": 853933
+    },
+    {
+      "name": "robust/five_crop_768_mean_logits/predictions.json",
+      "sha256": "a0b90d04a17650754e0b2b66f2f48e57cc64bbf057cbf7fcdeeb3a1793028509",
+      "size_bytes": 1192953
+    },
+    {
+      "name": "robust/five_crop_768_mean_logits/restricted_lung_confusion_matrix.png",
+      "sha256": "ad67b80585874f1fb0b13ec68efd9b0390ca65423420da8e151bcd826ffe4779",
+      "size_bytes": 56401
+    },
+    {
+      "name": "robust/full_plus_five_crop_768_mean_logits/metrics.json",
+      "sha256": "a1e0fd97c36d3e4111a7aa63248bf690c4403163cd0abaa805081b2b4405a491",
+      "size_bytes": 5355
+    },
+    {
+      "name": "robust/full_plus_five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+      "sha256": "45d511080097f1700a3fafc08d8e9fa28cc2398e1f46e4a37b267e02ff8d4bb9",
+      "size_bytes": 133353
+    },
+    {
+      "name": "robust/full_plus_five_crop_768_mean_logits/predictions.csv",
+      "sha256": "3e3eb716c627ae7ec37bd812efebabab203817bf4cb4cd6a07404d9e0d58cf1e",
+      "size_bytes": 860922
+    },
+    {
+      "name": "robust/full_plus_five_crop_768_mean_logits/predictions.json",
+      "sha256": "e4edc2d81a0f5562e74ac73758673ce6484593a290980ce6b79c7cabbef09824",
+      "size_bytes": 1199942
+    },
+    {
+      "name": "robust/full_plus_five_crop_768_mean_logits/restricted_lung_confusion_matrix.png",
+      "sha256": "60936ecba2cbf903dcf2d7dd5c44abaa189ad5f08eda2d686108614e0784c93f",
+      "size_bytes": 57227
+    },
+    {
+      "name": "run_contract.json",
+      "sha256": "a3817b73f9dfc28a8a0de65cce0ef0e1f33a905293530ac09817a1a8cd2f6f54",
+      "size_bytes": 1418
+    },
+    {
+      "name": "summary.json",
+      "sha256": "af0ad662a4daa035aafbbcc4216d265f0193af037ff01fb02c520db5798acb15",
+      "size_bytes": 61766
+    }
+  ]
+}

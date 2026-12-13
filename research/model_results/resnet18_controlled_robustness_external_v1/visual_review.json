@@ -1,0 +1,17 @@
+{
+  "status": "comparison_figures_and_two_confusion_matrices_reviewed",
+  "reviewed_files": [
+    "external_before_after_comparison.png",
+    "external_comparison_labeled.png",
+    "robust/five_crop_768_mean_logits/native_26way_confusion_matrix.png",
+    "robust/five_crop_768_mean_logits/restricted_lung_confusion_matrix.png"
+  ],
+  "source_images_reviewed_in_this_audit": false,
+  "observations": [
+    "The plots agree with the verified numerical point estimates and patient-bootstrap intervals.",
+    "The original numeric x-axis maps 0/1/2/3 to direct/center/five/full-plus-five variants; the derived plot labels these explicitly.",
+    "The native matrix shows extensive colon-ACA/breast-malignant predictions for all three true lung categories.",
+    "The restricted diagnostic matrix removes non-lung outputs but retains substantial ACA/SCC and normal-class confusion.",
+    "The package contains no raw external images, so no additional pathology image review is claimed."
+  ]
+}

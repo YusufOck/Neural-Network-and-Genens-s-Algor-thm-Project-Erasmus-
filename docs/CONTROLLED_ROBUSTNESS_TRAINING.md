@@ -4,9 +4,12 @@ Status: both training arms and the internal comparison completed and were indepe
 Clean validation macro-F1 is 99.3273% control versus 99.4625% robust; the five-corruption
 proxy mean is 93.6607% versus 99.0466%. Robust exceeds matched control in all 16 internal
 conditions; clean test accuracy is 99.5282%, resolution64 94.6974% and grayscale 84.5487%.
-External comparison remains pending.
+External comparison is now complete and verified: five-crop native accuracy is 30.9696% control
+versus 18.3792% robust (27.7858% historical). Internal robustness gains did not transfer to this
+external source. All four variants remain reported.
 [Verified training evidence](../research/model_results/resnet18_controlled_robustness_training_v1/README.md).
 [Verified internal comparison](../research/model_results/resnet18_controlled_robustness_internal_v1/README.md).
+[Verified external comparison](../research/model_results/resnet18_controlled_robustness_external_v1/README.md).
 
 [Open the complete Colab notebook](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_controlled_robustness_training_colab.ipynb)
 

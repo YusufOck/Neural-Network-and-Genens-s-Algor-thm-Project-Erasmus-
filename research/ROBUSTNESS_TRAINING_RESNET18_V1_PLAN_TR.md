@@ -4,7 +4,9 @@ Tarih: 2026-12-13. Mehmet uygulama ve Colab hazırlığını onayladı.
 Durum: İki kolun gerçek eğitimi tamamlandı; 15 artifact ve validation seçimleri doğrulandı.
 Sonuç: `research/CONTROLLED_ROBUSTNESS_TRAINING_V1_RESULT_TR.md`.
 Internal karşılaştırma da tamamlandı ve doğrulandı:
-`research/CONTROLLED_ROBUSTNESS_INTERNAL_V1_RESULT_TR.md`. External karşılaştırma henüz çalışmadı.
+`research/CONTROLLED_ROBUSTNESS_INTERNAL_V1_RESULT_TR.md`. External karşılaştırma 14 Aralık'ta
+tamamlandı ve doğrulandı: `research/CONTROLLED_ROBUSTNESS_EXTERNAL_V1_RESULT_TR.md`.
+Onaylı deney zinciri tamamlandı; sonraki iş bütün bulguların İngilizce rapora eklenmesi.
 
 ## Soru ve adil karşılaştırma
 

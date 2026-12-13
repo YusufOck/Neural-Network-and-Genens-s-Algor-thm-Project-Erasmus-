@@ -91,7 +91,10 @@ while clean validation changes from 99.3273% to 99.4625%. Both arms share initia
 split, budget and selection. The [verified internal comparison](research/model_results/resnet18_controlled_robustness_internal_v1/README.md)
 shows robust outperforming matched control in all 16 conditions. Robust accuracy is 99.5282%
 clean, 94.6974% at resolution64 and 84.5487% grayscale. The historical clean model remains
-slightly higher at 99.6462%; external before/after comparison is pending.
+slightly higher at 99.6462%. The [completed external comparison](research/model_results/resnet18_controlled_robustness_external_v1/README.md)
+does not show a corresponding generalization gain: with five crops, native accuracy is
+27.7858% historical, 30.9696% matched control and 18.3792% robust. All four variants and both
+the internal gains and external limitations are retained.
 
 ## Data audit and fixed split
 

@@ -155,7 +155,7 @@ For all seven Grad-CAM sheets, use
 | [`ga_random_shared_test_colab.ipynb`](../notebooks/ga_random_shared_test_colab.ipynb) | Frozen shared-test evaluation |
 | [`resnet18_live_demo_colab.ipynb`](../notebooks/resnet18_live_demo_colab.ipynb) | Inference-only frozen replay and live prediction |
 | [`resnet18_internal_robustness_colab.ipynb`](../notebooks/resnet18_internal_robustness_colab.ipynb) | Completed fixed-model corruption audit; 312,000 predictions verified |
-| [`resnet18_controlled_robustness_training_colab.ipynb`](../notebooks/resnet18_controlled_robustness_training_colab.ipynb) | Training and internal before-after comparison verified; external comparison pending |
+| [`resnet18_controlled_robustness_training_colab.ipynb`](../notebooks/resnet18_controlled_robustness_training_colab.ipynb) | Training, internal and external comparison complete and verified; internal gains did not transfer externally |
 
 See [Internal Robustness Audit](INTERNAL_ROBUSTNESS_AUDIT.md) for the five-cell execution order,
 resume procedure, frozen perturbations and output-file map.

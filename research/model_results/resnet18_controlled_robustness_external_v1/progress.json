@@ -1,0 +1,13 @@
+{
+  "run_contract_sha256": "a3817b73f9dfc28a8a0de65cce0ef0e1f33a905293530ac09817a1a8cd2f6f54",
+  "artifacts": {
+    "control/direct_resize_224/predictions.json": "3b4f7bb8af8514882138c751abcfcaa24f458eb3dbd6dd3cd6984aabb31feb6a",
+    "control/center_square_1200/predictions.json": "30e67d66ef4cfbea7364a269623a0a46b9c5d01a6559431690ff381e0dfbe297",
+    "control/five_crop_768_mean_logits/predictions.json": "00370e67080395e687b5b877f9b8faf9173d0a4d4b1c25e7ff5870a22371d9e4",
+    "control/full_plus_five_crop_768_mean_logits/predictions.json": "79f16bd94a46d709b376ef79278fc93d875ef0b39c84a3ab86e025aa06e557c9",
+    "robust/direct_resize_224/predictions.json": "e02cf68c46ede071565434b0bb2d3fd57957c3af69764eb95893629c390bb455",
+    "robust/center_square_1200/predictions.json": "5df709f6aadacd1f3c9a26847767c1e7b18ac0ee17f1b5c544cff85ca30b9343",
+    "robust/five_crop_768_mean_logits/predictions.json": "a0b90d04a17650754e0b2b66f2f48e57cc64bbf057cbf7fcdeeb3a1793028509",
+    "robust/full_plus_five_crop_768_mean_logits/predictions.json": "e4edc2d81a0f5562e74ac73758673ce6484593a290980ce6b79c7cabbef09824"
+  }
+}
