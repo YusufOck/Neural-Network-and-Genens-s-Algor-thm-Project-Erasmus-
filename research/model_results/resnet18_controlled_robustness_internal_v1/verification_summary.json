@@ -1,0 +1,409 @@
+{
+  "status": "full_scope_numeric_verification_complete_visual_review_pending",
+  "package_sha256": "e5b7b55090107c036187ab599d7e6d429698be666e9eb4b6dab1a4fff40d0c53",
+  "verified_model_variants": 48,
+  "source_artifact_count": 649,
+  "review_artifact_count": 650,
+  "new_probability_vectors_verified": 624000,
+  "historical_probability_vectors_reverified": 312000,
+  "new_prediction_csv_rows_verified": 624000,
+  "model_variant_results_verified": 48,
+  "paired_comparisons_verified": 32,
+  "review_selection_reproduced": true,
+  "review_panels": 130,
+  "mean_confidence_absolute_tolerance": 1e-06,
+  "max_mean_confidence_difference": 1.1167847191462243e-07,
+  "checkpoints": {
+    "control": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc",
+    "robust": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361"
+  },
+  "checkpoint_bytes_in_package": false,
+  "external_evaluated": false,
+  "test_image_content_digest_matches_historical": true,
+  "compact_metrics": [
+    {
+      "model": "historical",
+      "variant": "clean",
+      "accuracy": 0.9964615384615385,
+      "macro_f1": 0.9964624118758975,
+      "parent_accuracy": 0.9998974358974358,
+      "mcl_recall": 0.9933333333333333
+    },
+    {
+      "model": "historical",
+      "variant": "blur_0_5",
+      "accuracy": 0.9882051282051282,
+      "macro_f1": 0.988116844110343,
+      "parent_accuracy": 0.9998461538461538,
+      "mcl_recall": 0.8293333333333334
+    },
+    {
+      "model": "historical",
+      "variant": "blur_1_0",
+      "accuracy": 0.952,
+      "macro_f1": 0.9516862430509605,
+      "parent_accuracy": 0.9927692307692307,
+      "mcl_recall": 0.704
+    },
+    {
+      "model": "historical",
+      "variant": "blur_2_0",
+      "accuracy": 0.7238974358974359,
+      "macro_f1": 0.7139672618104472,
+      "parent_accuracy": 0.8501025641025641,
+      "mcl_recall": 0.22
+    },
+    {
+      "model": "historical",
+      "variant": "resolution_160",
+      "accuracy": 0.9628717948717949,
+      "macro_f1": 0.9624160200506451,
+      "parent_accuracy": 0.9972307692307693,
+      "mcl_recall": 0.6453333333333333
+    },
+    {
+      "model": "historical",
+      "variant": "resolution_112",
+      "accuracy": 0.9097435897435897,
+      "macro_f1": 0.9080639525575134,
+      "parent_accuracy": 0.973025641025641,
+      "mcl_recall": 0.5626666666666666
+    },
+    {
+      "model": "historical",
+      "variant": "resolution_64",
+      "accuracy": 0.6755384615384615,
+      "macro_f1": 0.657985830254532,
+      "parent_accuracy": 0.7953333333333333,
+      "mcl_recall": 0.006666666666666667
+    },
+    {
+      "model": "historical",
+      "variant": "jpeg_70",
+      "accuracy": 0.949025641025641,
+      "macro_f1": 0.9355865240274196,
+      "parent_accuracy": 0.995948717948718,
+      "mcl_recall": 0.008
+    },
+    {
+      "model": "historical",
+      "variant": "jpeg_40",
+      "accuracy": 0.9311282051282052,
+      "macro_f1": 0.9176875113660927,
+      "parent_accuracy": 0.9768717948717949,
+      "mcl_recall": 0.018666666666666668
+    },
+    {
+      "model": "historical",
+      "variant": "jpeg_15",
+      "accuracy": 0.7715384615384615,
+      "macro_f1": 0.7767392997660654,
+      "parent_accuracy": 0.8388717948717949,
+      "mcl_recall": 0.013333333333333334
+    },
+    {
+      "model": "historical",
+      "variant": "brightness_0_85",
+      "accuracy": 0.9946153846153846,
+      "macro_f1": 0.9946187542299469,
+      "parent_accuracy": 0.9997948717948718,
+      "mcl_recall": 0.98
+    },
+    {
+      "model": "historical",
+      "variant": "brightness_0_65",
+      "accuracy": 0.9756923076923077,
+      "macro_f1": 0.9756043530838284,
+      "parent_accuracy": 0.9970769230769231,
+      "mcl_recall": 0.9386666666666666
+    },
+    {
+      "model": "historical",
+      "variant": "brightness_0_45",
+      "accuracy": 0.8893333333333333,
+      "macro_f1": 0.8884815482095626,
+      "parent_accuracy": 0.9564615384615385,
+      "mcl_recall": 0.76
+    },
+    {
+      "model": "historical",
+      "variant": "saturation_0_7",
+      "accuracy": 0.9888717948717949,
+      "macro_f1": 0.9888891018526498,
+      "parent_accuracy": 0.9995384615384615,
+      "mcl_recall": 0.8733333333333333
+    },
+    {
+      "model": "historical",
+      "variant": "saturation_0_4",
+      "accuracy": 0.8862564102564102,
+      "macro_f1": 0.8818474470442257,
+      "parent_accuracy": 0.9741025641025641,
+      "mcl_recall": 0.23466666666666666
+    },
+    {
+      "model": "historical",
+      "variant": "saturation_0_0",
+      "accuracy": 0.5500512820512821,
+      "macro_f1": 0.490975638618322,
+      "parent_accuracy": 0.7001538461538461,
+      "mcl_recall": 0.19333333333333333
+    },
+    {
+      "model": "control",
+      "variant": "clean",
+      "accuracy": 0.9926153846153846,
+      "macro_f1": 0.9926088674170506,
+      "parent_accuracy": 0.9997435897435898,
+      "mcl_recall": 1.0
+    },
+    {
+      "model": "control",
+      "variant": "blur_0_5",
+      "accuracy": 0.9869230769230769,
+      "macro_f1": 0.9868541401499372,
+      "parent_accuracy": 0.9994871794871795,
+      "mcl_recall": 0.88
+    },
+    {
+      "model": "control",
+      "variant": "blur_1_0",
+      "accuracy": 0.961948717948718,
+      "macro_f1": 0.9615364325922903,
+      "parent_accuracy": 0.9956410256410256,
+      "mcl_recall": 0.6973333333333334
+    },
+    {
+      "model": "control",
+      "variant": "blur_2_0",
+      "accuracy": 0.7788205128205128,
+      "macro_f1": 0.7645513337651917,
+      "parent_accuracy": 0.9015897435897436,
+      "mcl_recall": 0.072
+    },
+    {
+      "model": "control",
+      "variant": "resolution_160",
+      "accuracy": 0.9721025641025641,
+      "macro_f1": 0.9715783619123013,
+      "parent_accuracy": 0.9983076923076923,
+      "mcl_recall": 0.6826666666666666
+    },
+    {
+      "model": "control",
+      "variant": "resolution_112",
+      "accuracy": 0.9346666666666666,
+      "macro_f1": 0.9325337403024071,
+      "parent_accuracy": 0.986,
+      "mcl_recall": 0.4653333333333333
+    },
+    {
+      "model": "control",
+      "variant": "resolution_64",
+      "accuracy": 0.747948717948718,
+      "macro_f1": 0.7259957707882866,
+      "parent_accuracy": 0.8831282051282051,
+      "mcl_recall": 0.0
+    },
+    {
+      "model": "control",
+      "variant": "jpeg_70",
+      "accuracy": 0.9512820512820512,
+      "macro_f1": 0.937080466183885,
+      "parent_accuracy": 0.9968205128205129,
+      "mcl_recall": 0.018666666666666668
+    },
+    {
+      "model": "control",
+      "variant": "jpeg_40",
+      "accuracy": 0.9384102564102564,
+      "macro_f1": 0.9243300232048577,
+      "parent_accuracy": 0.9871282051282051,
+      "mcl_recall": 0.024
+    },
+    {
+      "model": "control",
+      "variant": "jpeg_15",
+      "accuracy": 0.8224615384615385,
+      "macro_f1": 0.8171219284867578,
+      "parent_accuracy": 0.8997948717948718,
+      "mcl_recall": 0.068
+    },
+    {
+      "model": "control",
+      "variant": "brightness_0_85",
+      "accuracy": 0.9883589743589744,
+      "macro_f1": 0.9883673637703876,
+      "parent_accuracy": 0.9988717948717949,
+      "mcl_recall": 0.996
+    },
+    {
+      "model": "control",
+      "variant": "brightness_0_65",
+      "accuracy": 0.9511282051282052,
+      "macro_f1": 0.9511827843504659,
+      "parent_accuracy": 0.992051282051282,
+      "mcl_recall": 0.9333333333333333
+    },
+    {
+      "model": "control",
+      "variant": "brightness_0_45",
+      "accuracy": 0.864,
+      "macro_f1": 0.8610283495473492,
+      "parent_accuracy": 0.9594871794871795,
+      "mcl_recall": 0.7346666666666667
+    },
+    {
+      "model": "control",
+      "variant": "saturation_0_7",
+      "accuracy": 0.9870769230769231,
+      "macro_f1": 0.9870560480936663,
+      "parent_accuracy": 0.9990769230769231,
+      "mcl_recall": 0.924
+    },
+    {
+      "model": "control",
+      "variant": "saturation_0_4",
+      "accuracy": 0.9119487179487179,
+      "macro_f1": 0.9112457327542951,
+      "parent_accuracy": 0.9731794871794872,
+      "mcl_recall": 0.44666666666666666
+    },
+    {
+      "model": "control",
+      "variant": "saturation_0_0",
+      "accuracy": 0.6552820512820513,
+      "macro_f1": 0.6118175703074337,
+      "parent_accuracy": 0.7997435897435897,
+      "mcl_recall": 0.3373333333333333
+    },
+    {
+      "model": "robust",
+      "variant": "clean",
+      "accuracy": 0.9952820512820513,
+      "macro_f1": 0.9952873818897765,
+      "parent_accuracy": 0.999948717948718,
+      "mcl_recall": 0.9946666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "blur_0_5",
+      "accuracy": 0.9941025641025641,
+      "macro_f1": 0.9941157865339402,
+      "parent_accuracy": 0.999948717948718,
+      "mcl_recall": 0.9866666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "blur_1_0",
+      "accuracy": 0.9910769230769231,
+      "macro_f1": 0.9910952399200794,
+      "parent_accuracy": 0.9997435897435898,
+      "mcl_recall": 0.9893333333333333
+    },
+    {
+      "model": "robust",
+      "variant": "blur_2_0",
+      "accuracy": 0.952974358974359,
+      "macro_f1": 0.952951316258097,
+      "parent_accuracy": 0.9962564102564102,
+      "mcl_recall": 0.84
+    },
+    {
+      "model": "robust",
+      "variant": "resolution_160",
+      "accuracy": 0.9933333333333333,
+      "macro_f1": 0.9933475337252978,
+      "parent_accuracy": 0.9998974358974358,
+      "mcl_recall": 0.9893333333333333
+    },
+    {
+      "model": "robust",
+      "variant": "resolution_112",
+      "accuracy": 0.987948717948718,
+      "macro_f1": 0.9879758343248228,
+      "parent_accuracy": 0.9995384615384615,
+      "mcl_recall": 0.9906666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "resolution_64",
+      "accuracy": 0.946974358974359,
+      "macro_f1": 0.9463621785278351,
+      "parent_accuracy": 0.9981025641025641,
+      "mcl_recall": 0.6693333333333333
+    },
+    {
+      "model": "robust",
+      "variant": "jpeg_70",
+      "accuracy": 0.9914358974358974,
+      "macro_f1": 0.9914320102140027,
+      "parent_accuracy": 0.9998461538461538,
+      "mcl_recall": 0.9346666666666666
+    },
+    {
+      "model": "robust",
+      "variant": "jpeg_40",
+      "accuracy": 0.9904615384615385,
+      "macro_f1": 0.9904611689605396,
+      "parent_accuracy": 0.9997948717948718,
+      "mcl_recall": 0.9546666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "jpeg_15",
+      "accuracy": 0.9336923076923077,
+      "macro_f1": 0.9330506724205827,
+      "parent_accuracy": 0.9841025641025641,
+      "mcl_recall": 0.8706666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "brightness_0_85",
+      "accuracy": 0.9943589743589744,
+      "macro_f1": 0.9943629443129344,
+      "parent_accuracy": 0.9998974358974358,
+      "mcl_recall": 0.9906666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "brightness_0_65",
+      "accuracy": 0.9923076923076923,
+      "macro_f1": 0.9923078329438095,
+      "parent_accuracy": 0.9995384615384615,
+      "mcl_recall": 0.9826666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "brightness_0_45",
+      "accuracy": 0.9814358974358974,
+      "macro_f1": 0.9814061297594409,
+      "parent_accuracy": 0.9985641025641026,
+      "mcl_recall": 0.8706666666666667
+    },
+    {
+      "model": "robust",
+      "variant": "saturation_0_7",
+      "accuracy": 0.9941025641025641,
+      "macro_f1": 0.9941060688693761,
+      "parent_accuracy": 0.9997948717948718,
+      "mcl_recall": 0.9773333333333334
+    },
+    {
+      "model": "robust",
+      "variant": "saturation_0_4",
+      "accuracy": 0.9884615384615385,
+      "macro_f1": 0.9884230035127585,
+      "parent_accuracy": 0.9993846153846154,
+      "mcl_recall": 0.8893333333333333
+    },
+    {
+      "model": "robust",
+      "variant": "saturation_0_0",
+      "accuracy": 0.8454871794871794,
+      "macro_f1": 0.8396781608409583,
+      "parent_accuracy": 0.9347179487179487,
+      "mcl_recall": 0.6613333333333333
+    }
+  ]
+}

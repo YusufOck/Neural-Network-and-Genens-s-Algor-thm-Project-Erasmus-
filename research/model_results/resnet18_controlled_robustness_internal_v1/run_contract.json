@@ -1,0 +1,28 @@
+{
+  "training_summary_sha256": "4ff1ee08a9f921561b13a4b0f58fc5dbfee7f3ca3d392320bdb4b17e790596bb",
+  "checkpoint_sha256": {
+    "control": "1fbd8d2a9178bc0d942ceb1f34c36dd0c97ac525cd964ec70d9b7828f6a562fc",
+    "robust": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361"
+  },
+  "config_sha256": "0de8fc9d9ca4280929e9b74081917f86c5bd69e15219203ce09274cbc14c6bf6",
+  "comparison_code_sha256": "4e187750537db2f181408ca8a4440a50f6c8bebb0f5b9c38f39023ba3e0f2a1c",
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "stage": "internal",
+  "comparison_dependencies": {
+    "src/evaluate_external_lunghist700.py": "5088983be01b2f053a5c333ed81efdaca56f9270aebc79e7e310329ecf046cb2",
+    "src/evaluate_external_lunghist700_scale_sensitivity.py": "cdb9c26051c0cf178aa63545186f14550f8943181d56703ac7e4212123f83745"
+  },
+  "test_images_content_sha256": "bbd594e68202a10dd05f7bbd74887ac159ac8cbb44098a6833e962eafaac5f19",
+  "historical_manifest_sha256": "6b790709ea9cb5c36dd2986df4f3485219232f35cfc00a85351ba4c8723eee05",
+  "audit_config_sha256": "aafb0b6e7a416eb6a2daeecc09fcd4f24c43e00d4f34f44907aa4360549e92b7"
+}

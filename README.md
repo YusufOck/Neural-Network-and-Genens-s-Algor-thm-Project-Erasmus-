@@ -88,7 +88,10 @@ complement the completed LungHist700 external source and scale-sensitivity audit
 A [controlled robustness-training follow-up](docs/CONTROLLED_ROBUSTNESS_TRAINING.md) completed
 both matched 12-epoch arms. Corrupted-validation macro-F1 improves from 93.6607% to 99.0466%,
 while clean validation changes from 99.3273% to 99.4625%. Both arms share initialization,
-split, budget and selection. Internal test and external before/after comparisons are pending.
+split, budget and selection. The [verified internal comparison](research/model_results/resnet18_controlled_robustness_internal_v1/README.md)
+shows robust outperforming matched control in all 16 conditions. Robust accuracy is 99.5282%
+clean, 94.6974% at resolution64 and 84.5487% grayscale. The historical clean model remains
+slightly higher at 99.6462%; external before/after comparison is pending.
 
 ## Data audit and fixed split
 

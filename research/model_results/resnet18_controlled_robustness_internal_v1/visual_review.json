@@ -1,0 +1,17 @@
+{
+  "status": "main_comparison_and_three_panels_reviewed",
+  "reviewed_files": [
+    "before_after_comparison.png",
+    "before_after_panels/lymph_mcl__jpeg.png",
+    "before_after_panels/lung_aca__saturation.png",
+    "before_after_panels/kidney_normal__resolution.png"
+  ],
+  "all_130_panels_individually_reviewed": false,
+  "observations": [
+    "The accuracy and macro-F1 plot agrees with the independently verified results.",
+    "The JPEG15 MCL example is corrected by robust while historical/control predict FL.",
+    "The grayscale lung ACA example remains a high-confidence lung-SCC error under robust; the leaf error persists despite parent recovery.",
+    "The resolution64 kidney-normal example is corrected by robust while historical/control predict brain-meningioma/kidney-tumor.",
+    "Image examples illustrate, but do not replace, complete class and condition metrics."
+  ]
+}

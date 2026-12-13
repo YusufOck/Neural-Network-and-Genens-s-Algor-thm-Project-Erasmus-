@@ -1,9 +1,12 @@
 # Controlled ResNet18 robustness training
 
-Status: both training arms completed and the review package was independently verified.
+Status: both training arms and the internal comparison completed and were independently verified.
 Clean validation macro-F1 is 99.3273% control versus 99.4625% robust; the five-corruption
-proxy mean is 93.6607% versus 99.0466%. Internal test and external comparisons remain pending.
+proxy mean is 93.6607% versus 99.0466%. Robust exceeds matched control in all 16 internal
+conditions; clean test accuracy is 99.5282%, resolution64 94.6974% and grayscale 84.5487%.
+External comparison remains pending.
 [Verified training evidence](../research/model_results/resnet18_controlled_robustness_training_v1/README.md).
+[Verified internal comparison](../research/model_results/resnet18_controlled_robustness_internal_v1/README.md).
 
 [Open the complete Colab notebook](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_controlled_robustness_training_colab.ipynb)
 

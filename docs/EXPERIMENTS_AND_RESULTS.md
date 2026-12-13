@@ -184,6 +184,10 @@ additional train-only corruptions. Both use a shared clean/corrupted validation 
 four-variant comparison are separate stages. Both arms completed 12 epochs. The frozen rule
 selected control epoch 7 and robust epoch 12. Clean validation macro-F1 is 99.3273% versus
 99.4625%; five-corruption proxy macro-F1 is 93.6607% versus 99.0466%. The package and selection
-were verified. **Internal test and external comparison results are pending.**
+were verified. Internal comparison then completed and all 624,000 new predictions were verified.
+Robust exceeds matched control in all 16 conditions; resolution64 accuracy is 94.6974% versus
+74.7949% control, and grayscale 84.5487% versus 65.5282%. Robust clean accuracy is 99.5282%,
+below the historical model's 99.6462% but above matched control's 99.2615%. MCL recall at JPEG70
+is 93.47% robust versus 1.87% control and 0.8% historical. **External comparison remains pending.**
 
 See [Controlled Robustness Training](CONTROLLED_ROBUSTNESS_TRAINING.md) for the frozen protocol.

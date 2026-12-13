@@ -228,3 +228,15 @@ macro-F1 `0,993273/0,936607`; robust epoch12 `0,994625/0,990466`. Bozulmalı val
 5,3859 yüzde puan. Checkpoint byte'ları pakette yoktur; karşılaştırma aşaması Drive hash'lerini
 kontrol eder. Test/dış veri henüz değerlendirilmedi. Sonraki işlem **6. hücre** internal karşılaştırma,
 ardından 7. hücre review ZIP. Sonuç: `research/CONTROLLED_ROBUSTNESS_TRAINING_V1_RESULT_TR.md`.
+
+### Internal karşılaştırma sonucu — paket doğrulandı
+
+649 source artifact ve 650 review kaydı hash/boyut olarak doğrulandı. 624.000 yeni ve 312.000
+tarihsel olasılık vektöründen 48 model/koşul metriği ve 32 paired tablo yeniden üretildi.
+Robust control'den 16/16 koşulda iyi; clean accuracy tarihsel/control/robust
+%99,6462/%99,2615/%99,5282. Resolution64 %67,5538/%74,7949/%94,6974; grayscale
+%55,0051/%65,5282/%84,5487. MCL JPEG70 recall %0,80/%1,87/%93,47. Tarihsel modele göre
+clean'de 23 ek hata korunarak raporlanır; grayscale lung ACA recall robust'ta hâlâ %26.
+Ana grafik ve üç panel incelendi; 130 panelin tümü tek tek incelenmedi. Kesintiye bağlı eksik/bozuk
+artifact saptanmadı. Sonraki iş **8. hücre** LungHist700; **9. hücre** external review ZIP.
+Yeni eğitim/4./6. hücre tekrarı gerekmiyor. Sonuç: `research/CONTROLLED_ROBUSTNESS_INTERNAL_V1_RESULT_TR.md`.
