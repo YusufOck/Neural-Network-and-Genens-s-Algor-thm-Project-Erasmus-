@@ -277,3 +277,28 @@ Sonraki iş, checkpoint ve preprocessing seçimini tahminlerden önce sabitleyen
 değerlendirmesini hazırlamak. Bütün26 çıktı ana değerlendirmede korunacak; organ-kısıtlı
 metrik varsa ayrı koşullu görev olacak. Eski LungHist700 sonucu korunuyor.
 Kanıt ve görseller: `research/dataset_audits/crc_val_he_7k_v1/README.md`.
+
+### CRC Colab değerlendirmesi — hazırlık tamamlandı, tahmin bekliyor
+
+`notebooks/resnet18_external_crc7k_colab.ipynb` beş kod hücresiyle hazır. Sabit özgün
+last-block checkpoint538f289... kullanılıyor; robust/control modeline geçiş veya
+checkpoint seçimi yok. RGB/bilinear224/ImageNet preprocessing tek varyant. Ana sonuç
+native26, ek sonuç ayrı koşullu colon2; macro-F1 iki destekli gerçek sınıfta ortalanır.
+Diğer5.206 kategori ground-truth ile dışarıda. Sekiz görsel örneği audit'teki sabit
+örnek manifestinden geliyor; tahmin sonucuna göre seçilmiyor.
+
+Yerelde gerçek arşivden1.974 dosyanın tamamı çıkarıldı/açıldı/SHA-256 ile doğrulandı;
+model yüklenmedi veya gerçek görüntüye forward uygulanmadı. Dokuz odaklı test geçti:
+unknown kategori ekleme/etiket değiştirme/eksik uygun dosya, native26 dış-kolon hatası,
+kesintisiz-kesintili aynı çıktı, tamamlanmış chunk atlama, bozuk chunk ve sözleşme
+değişiminde durma, bozuk kaynak dosyasını koruma, sonlandırma/rapor kesintisinden
+chunks ile kurtarma, notebook beş hücre syntax/hash kontrolleri. Sentetik test
+skorları CRC model performansı değildir.
+
+Kalıcı output: `MyDrive/NNGA_OUTPUTS/resnet18_external_crc7k_v1`. Modelin parametre ve
+buffer durumları inference öncesi/sonrası parmak iziyle karşılaştırılacak;256 görüntüde
+bir kayıt8parça olarak Drive'a yazılacak. İlk3 kod hücresi hazırlık/preflight;4.hücre
+`AUTHORIZE_EXTERNAL_CRC7K=True` ile gerçek inference;5.hücre review ZIP indirir.
+Orijinal Multi Cancer ZIP gerekli değil. Gerçek T4/checkpoint preflight ve CRC tahmini
+**henüz çalışmadı**. Kullanım: `docs/EXTERNAL_CRC7K_EVALUATION.md`. Yerel hazırlık kanıtı:
+`research/experiment_preparations/external_crc7k_v1/verification.json`.

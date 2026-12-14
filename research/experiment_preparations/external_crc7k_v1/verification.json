@@ -1,0 +1,32 @@
+{
+  "status": "ready_for_colab_real_model_evaluation_pending",
+  "date": "2026-12-14",
+  "local_python": "3.10.11",
+  "real_data_preparation": {
+    "status": "crc7k_data_preparation_complete",
+    "config_sha256": "47e97a500be5aaddc846bada5b71b9b07e33f423cdec72d918456749fca7a2e7",
+    "evaluator_sha256": "d5ebe1763e88c9ca135ba2e97d839d30a782efd04ef76af235cfee3eb9a6926d",
+    "model_loaded": false,
+    "image_inference_performed": false,
+    "eligible_image_count": 1974,
+    "leaf_counts": {
+      "colon_bnt": 741,
+      "colon_aca": 1233
+    },
+    "archive_sha256": "1bcb631804a7136dbea427bc83826f2b6b6f61939470d8aec4aede93bfaaf1af",
+    "excluded_image_count": 5206
+  },
+  "focused_test_command": "py -3.10 -m unittest discover -s tests -p test_external_crc7k.py -v",
+  "focused_tests_passed": 9,
+  "notebook_code_cells": 5,
+  "all_code_cells_parse_under_python_3_10": true,
+  "real_crc_model_inference_performed": false,
+  "original_checkpoint_and_T4_preflight_executed_locally": false,
+  "files_sha256": {
+    "src/evaluate_external_crc7k.py": "d5ebe1763e88c9ca135ba2e97d839d30a782efd04ef76af235cfee3eb9a6926d",
+    "config/external_crc7k_v1.json": "47e97a500be5aaddc846bada5b71b9b07e33f423cdec72d918456749fca7a2e7",
+    "scripts/build_external_crc7k_notebook.py": "1a17240727afa829e2295ecfc6351aa5d0e176328dbe68b4ed3d96eeb0f29ee2",
+    "notebooks/resnet18_external_crc7k_colab.ipynb": "d7c32c2391aca682c1037c1d800440eb86d76cd7946018b1c95710f693cc6f8d",
+    "tests/test_external_crc7k.py": "a073af98783a6fe2f3a057d7efaf83a640abd1fe3a9b1c71035e9bd7a2b305b3"
+  }
+}

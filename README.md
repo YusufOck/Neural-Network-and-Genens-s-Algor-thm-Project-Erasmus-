@@ -100,6 +100,9 @@ A subsequent [CRC-VAL-HE-7K input compatibility audit](research/dataset_audits/c
 verified a 1,974-image known-label colon subset (1,233 tumor epithelium,741 normal
 mucosa) and compared its images with the local source. This is dataset screening;
 no model performance on this new cohort has been measured.
+The [five-cell CRC Colab notebook and recovery instructions](docs/EXTERNAL_CRC7K_EVALUATION.md)
+are ready. Real-data preparation and nine focused infrastructure tests passed;
+the actual checkpoint/T4 preflight and external inference remain a Colab action.
 
 ## Data audit and fixed split
 

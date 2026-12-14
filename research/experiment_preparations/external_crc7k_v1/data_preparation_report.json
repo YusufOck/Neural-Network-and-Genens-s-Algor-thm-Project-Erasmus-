@@ -1,0 +1,14 @@
+{
+  "status": "crc7k_data_preparation_complete",
+  "config_sha256": "47e97a500be5aaddc846bada5b71b9b07e33f423cdec72d918456749fca7a2e7",
+  "evaluator_sha256": "d5ebe1763e88c9ca135ba2e97d839d30a782efd04ef76af235cfee3eb9a6926d",
+  "model_loaded": false,
+  "image_inference_performed": false,
+  "eligible_image_count": 1974,
+  "leaf_counts": {
+    "colon_bnt": 741,
+    "colon_aca": 1233
+  },
+  "archive_sha256": "1bcb631804a7136dbea427bc83826f2b6b6f61939470d8aec4aede93bfaaf1af",
+  "excluded_image_count": 5206
+}
