@@ -1,0 +1,24 @@
+{
+  "status": "organ_specified_demo_prepared_real_checkpoint_replay_pending",
+  "date": "2026-12-14",
+  "user_rejected_new_training_data": true,
+  "user_supplied_group_is_required": true,
+  "no_new_training_or_weights": true,
+  "focused_tests_passed": 8,
+  "saved_crc_stable_probability_decisions_checked": 1838,
+  "notebook_code_cells": 5,
+  "local_python": "3.10.11",
+  "preview_generated_from_saved_verified_prediction": true,
+  "preview_visually_opened": true,
+  "fresh_actual_model_replay_executed": false,
+  "files_sha256": {
+    "config/organ_aware_demo_v1.json": "f94dc5cb6e966597d627464e800beb3b0e18fa3e94673c970db7c5fe70204123",
+    "src/predict_organ_aware.py": "0841341e2af83c13f03248f4065653b7ff1fd10435abd180c255239b813dabd7",
+    "scripts/build_organ_aware_demo_notebook.py": "2f04b91432558d97ef12e42dbfb84f3185ebf1343d1d2a6757e515632108fb4e",
+    "scripts/build_organ_aware_demo_preview.py": "768a7027c52b61dcfd5dfd9b951a83de7d9e7518392fa5ce43e932eaa2212c0f",
+    "notebooks/resnet18_organ_aware_demo_colab.ipynb": "0616272c1f5dca6493b6744995c25f163df88def6d88e208779f011367abab08",
+    "tests/test_organ_aware_demo.py": "d83ce50f436c7902cba987aeeda6b157b0607b45b5799f6eab1fd25647d237ae",
+    "research/interface_previews/organ_aware_demo_v1/preview_from_verified_sample08.png": "751356db9f311a5a4638b455d0509a63310a4c742df0881f56d44efa758c77c9",
+    "research/interface_previews/organ_aware_demo_v1/preview_provenance.json": "b6a80dd8e99ca6552b31580a1fbf289271a46f08d0c0d171ce6998984d55b14c"
+  }
+}

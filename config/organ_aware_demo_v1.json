@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "mode": "user_supplied_organ_or_specimen_group",
+  "does_not_train_or_select_a_model": true,
+  "automatic_organ_detection": false,
+  "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "crc_protocol": "config/external_crc7k_v1.json",
+  "crc_protocol_sha256": "47e97a500be5aaddc846bada5b71b9b07e33f423cdec72d918456749fca7a2e7",
+  "crc_evaluator_sha256": "d5ebe1763e88c9ca135ba2e97d839d30a782efd04ef76af235cfee3eb9a6926d",
+  "reference_predictions": "research/model_results/resnet18_external_crc7k_v1/predictions.json",
+  "reference_predictions_sha256": "ad1c9e2fffd29ba981689e71138a3c7a18249ac10ac80d810b27dfe442e3f601",
+  "confidence_absolute_tolerance": 0.0001,
+  "groups": {
+    "Colon": ["colon_aca", "colon_bnt"],
+    "Lung": ["lung_aca", "lung_bnt", "lung_scc"],
+    "Breast": ["breast_benign", "breast_malignant"],
+    "Brain": ["brain_glioma", "brain_menin", "brain_tumor"],
+    "Cervix": ["cervix_dyk", "cervix_koc", "cervix_mep", "cervix_pab", "cervix_sfi"],
+    "Kidney": ["kidney_normal", "kidney_tumor"],
+    "Oral cavity": ["oral_normal", "oral_scc"],
+    "Blood smear - ALL": ["all_benign", "all_early", "all_pre", "all_pro"],
+    "Lymphoma histology": ["lymph_cll", "lymph_fl", "lymph_mcl"]
+  },
+  "group_notes": {
+    "Colon": "Benign colon tissue versus adenocarcinoma. External NORM represents normal mucosa only.",
+    "Lung": "Benign lung tissue, adenocarcinoma or squamous cell carcinoma.",
+    "Breast": "Existing benign versus malignant breast labels.",
+    "Brain": "Three tumor categories only; no normal/no-tumor output is available.",
+    "Cervix": "Five cervical cell morphology categories; these are not cancer stages.",
+    "Kidney": "Existing normal versus tumor labels; no stage output.",
+    "Oral cavity": "Existing normal versus squamous cell carcinoma labels.",
+    "Blood smear - ALL": "Benign reference and ALL subtype labels; early/pre/pro are not progression stages.",
+    "Lymphoma histology": "Three existing lymphoma categories; no normal reference output."
+  },
+  "interpretation": "The user supplies the group. The same 26-output model runs once; only logits inside that group determine the conditional result. The image organ itself is not verified by this mode.",
+  "external_evidence_scope": "Only Colon has the completed CRC-VAL-HE-7K conditional benchmark: accuracy0.8191489361702128, macro-F1 0.7788097840978748. This does not establish external performance for every group or improve the unrestricted native26 benchmark.",
+  "review_replay": "Replay all eight pre-frozen CRC examples and compare to their saved native/conditional predictions; reference reproduction is not eight-case accuracy."
+}

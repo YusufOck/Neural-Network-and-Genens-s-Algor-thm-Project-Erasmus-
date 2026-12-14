@@ -105,6 +105,13 @@ show 20.5674% native26 accuracy and 81.9149% conditional known-colon2 accuracy, 
 macro-F1 of 29.3846% and 77.8810%, respectively. These are different tasks: conditional
 organ information improves discrimination but does not establish free26-way generalization.
 
+Mehmet subsequently chose an [organ-specified application mode](docs/ORGAN_AWARE_DEMO.md)
+using the same checkpoint and training data. The user supplies the organ/specimen
+group; the program reports a conditional label inside that group and retains the
+native26 result separately. The [new Colab demo](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_organ_aware_demo_colab.ipynb)
+is prepared with eight passing focused tests. Its real checkpoint replay is pending;
+this interface is not automatic organ detection or a new training improvement.
+
 ## Data audit and fixed split
 
 The audit accepted 130,000 images after excluding two `*.bak.jpg` files. All accepted images open

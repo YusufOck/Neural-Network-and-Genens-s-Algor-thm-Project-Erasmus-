@@ -323,3 +323,29 @@ pikselleri yerel denetlenmiş TIFF'lerle birebir eşleşti. Üç ham grafik ve t
 grafik incelendi; bütün1.974görüntü gözle tek tek incelenmedi. Görev **tamamlandı**.
 Sonraki raporlama adımı iki görevi açıkça ayırarak İngilizce rapora eklemek; DOCX bu
 audit'te değiştirilmedi. Kanıt:`research/model_results/resnet18_external_crc7k_v1/README.md`.
+
+## Güncel kapsam kararı — 14 Aralık 2026: organ kullanıcıdan alınacak
+
+Kullanıcı yeni eğitim verisi eklemeyi açıkça reddetti ve mevcut modelle organın
+seçildiği kullanımı seçti. Yeni veri/eğitim/yeniden checkpoint seçimi yapılmıyor.
+Yeni modda organ/örnek grubu kullanıcı girdisi; aynı26çıktının sadece o gruptaki
+logitleri koşullu sonuç için karşılaştırılır. Eski native26 sonuçları korunur.
+Bu, otomatik organ tespitindeki sorunun çözüldüğü veya ağırlıkların iyileştiği iddiası değil.
+
+`notebooks/resnet18_organ_aware_demo_colab.ipynb` beş hücreyle hazır. Dördüncü hücrede
+GROUP ve IMAGE_SOURCE seçilir; bilinen CRC örnekleri yalnız Colon ile kullanılabilir.
+Diğer gruplar için uygun yükleme/Drive görüntüsü seçilir; program bilinmeyen görüntünün
+gerçek organını otomatik doğrulamaz. Sekiz eski CRC örneği beşinci hücrede kayıtlı
+native/conditional çıktılara karşı tekrar üretilecek;8/8tekrar üretim5/8doğru örnekten
+farklıdır. Bütünörnekler, hatalar dahil, pakette korunur.
+
+Dokuz seçilebilir grup vardır: eski Lung-and-Colon grubu arayüzde iki organa ayrılır;
+orijinal8parent/26leaf eğitim etiketleri değişmez. ALL ve lymphoma örnek gruplarıdır.
+Sekiz odaklı test geçti: grupkapsamı, logitmaskeleme, gerçeketiketin karar girdisi
+olmaması, ağırlıkların değişmemesi, geçersiz seçimler,1.838sayısalkararlıCRCkaydıyla
+uyum ve notebooksyntax/hash kontrolleri. Kaydedilmiş gerçek sample08'den arayüz
+önizlemesi üretildi/açıldı; bu yeni modelforward değildir.
+
+Yeni modun gerçekcheckpoint/T4replay'i henüz bekliyor. Kolona ait önceki dış kanıt
+%81,91accuracy/%77,88macroF1; normalmukoza recall%52,23. Diğergruplar için aynıdışbaşarı
+varsayılmaz. Eğitimkapsamı genişletilmeyecek. Kullanım:`docs/ORGAN_AWARE_DEMO.md`.

@@ -1,0 +1,18 @@
+{
+  "status": "ui_preview_from_existing_verified_prediction",
+  "not_a_new_inference_run": true,
+  "reference_predictions_sha256": "ad1c9e2fffd29ba981689e71138a3c7a18249ac10ac80d810b27dfe442e3f601",
+  "source_image_sha256": "be8882d7f6abc8b94318e93ea53b44f9e1fabfbc80de7948b42cbd20ac4aaa67",
+  "source_relative_path": "CRC-VAL-HE-7K/NORM/NORM-TCGA-ICAGCHVP.tif",
+  "predictor_sha256": "0841341e2af83c13f03248f4065653b7ff1fd10435abd180c255239b813dabd7",
+  "organ_config_sha256": "f94dc5cb6e966597d627464e800beb3b0e18fa3e94673c970db7c5fe70204123",
+  "result": {
+    "selected_group": "Colon",
+    "predicted_leaf": "colon_bnt",
+    "conditional_score": 0.9541800618171692,
+    "expected_leaf_when_known": "colon_bnt",
+    "correct_when_known": true,
+    "native_predicted_leaf": "breast_malignant",
+    "native_confidence": 0.9999544620513916
+  }
+}
