@@ -3,6 +3,25 @@
 Status: source-document audit only. No new archive download, inference, training,
 checkpoint selection or modification of the fixed split occurred.
 
+## User-confirmed evaluation scope
+
+On 14 December 2026 Mehmet explicitly chose evaluation only on external images whose
+ground-truth categories meaningfully match existing trained leaves. A dataset may
+cover a subset of the 26 leaves; it need not contain all 26. Determine eligibility
+from documented labels, modality and target semantics before inference, never from
+whether the model predicts correctly. Exclude unknown or ambiguous categories from
+the scored known-class cohort and report their counts and reasons. Do not silently
+map every normal/benign label or every cancer subtype to the nearest available leaf.
+Unknown-class rejection is outside this requested experiment scope.
+
+Keep the model's native 26-output decision unchanged in the primary evaluation. If
+an eligible colon_aca image receives breast_malignant, this is a genuine known-class
+generalization error and stays in the metric. Restricting the logits to the known
+organ is a separate conditional analysis, not required by filtering input labels.
+Previous LungHist700 results are retained: ACA and SCC are trained targets, with the
+normal-to-benign-tissue mapping limitation already documented. This decision does
+not itself authorize another inference run or training.
+
 ## Purpose and selection criteria
 
 Mehmet requested additional external datasets compatible with the existing model.
