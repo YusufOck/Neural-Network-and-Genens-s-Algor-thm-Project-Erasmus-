@@ -2,6 +2,19 @@
 
 Son güncelleme: 2026-12-14
 
+## Güncel ek çalışma — kaynak verisiyle boya çeşitlendirmesi
+
+- **Hazırlık uygulandı; gerçek eğitim başlamadı.** Yeni kontrol/stain kolları aynı orijinal
+  last-block modelden başlayacak; yalnız mevcut91.000 train ve19.500 validation kullanılacak.
+- Model26 sınıf arasından tahmin yapmaya devam eder; kullanıcı organ bilgisi vermez.
+-12 histoloji alt sınıfında H/E boya çeşitlendirmesi, iki kolda6'şar epoch ve eşit seçim kuralı.
+- Python3.10 yerel altyapı testleri ve train görüntülerinden renk önizlemesi doğrulandı;
+  bunlar modelin dış veri başarısının iyileştiğini göstermez.
+- Sonraki işlem: [yeni Colab](../notebooks/resnet18_source_only_stain_colab.ipynb) ilk3 kod
+  hücresi, ardından doğrulanan hazırlıkla eğitim; eğitim paketi incelendikten sonra ayrı sabit
+  checkpoint karşılaştırması hazırlanacak. Eski sonuçlar ve split korunuyor.
+- Tasarım ve kullanım: [Source-only stain training](../docs/SOURCE_ONLY_STAIN_TRAINING.md).
+
 Bu dosya, küçük bir pilotun yanlışlıkla bütün veri setinde tamamlanmış bir denetim gibi
 anlatılmasını önlemek için projenin tek durum kontrol listesidir. Bir adım ancak aşağıdaki
 tanımlara göre işaretlenir.

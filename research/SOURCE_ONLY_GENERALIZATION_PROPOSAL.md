@@ -1,5 +1,11 @@
 # Source-only external-generalization follow-up: proposal
 
+**Implementation update,14 December2026:** the approved training preparation is now available in
+[SOURCE_ONLY_STAIN_TRAINING](../docs/SOURCE_ONLY_STAIN_TRAINING.md), with a separate frozen
+configuration, trainer, source-image previews and five-cell Colab notebook. The historical design
+discussion below is retained. The implemented v1 omits crops, starts both arms at the original
+last-block checkpoint, and fixes6 epochs per arm. Real training/evaluation results are still pending.
+
 Date: 14 December 2026. Status: **design proposal only**, not an implemented,
 frozen or executed experiment. No new training, external-data download, checkpoint
 replacement or result deletion occurred in preparing this document.

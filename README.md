@@ -18,6 +18,11 @@ random-search comparison.
 
 ## Project at a glance
 
+**Current follow-up —14 December2026:** a bounded source-only H&E augmentation experiment
+is [prepared for Colab](docs/SOURCE_ONLY_STAIN_TRAINING.md). It retains all26 prediction choices
+and uses no external training data or supplied organ. Training and follow-up evaluations have
+not run; no new accuracy result is claimed.
+
 | Item | Verified value |
 |---|---:|
 | Accepted images | 130,000 |

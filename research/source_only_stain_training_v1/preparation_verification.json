@@ -1,0 +1,21 @@
+{
+  "status": "source_only_stain_training_preparation_verified_not_trained",
+  "date": "2026-12-14",
+  "local_python": "3.10",
+  "new_focused_tests_passed": 7,
+  "historical_controlled_robustness_regression_tests_passed": 7,
+  "test_scope": "Software fixtures, real ResNet construction and notebook contract; not new model performance.",
+  "notebook_code_cell_count": 5,
+  "notebook_dependency_hashes_verified": 12,
+  "fixed_source_histology_training_paths": 42000,
+  "real_train_only_preview_images": 26,
+  "real_train_only_preview_histology_images": 12,
+  "preview_contact_sheets_generated": 7,
+  "representative_contact_sheets_retained_here": 3,
+  "non_histology_stain_preview_mean_abs_rgb_change": 0.0,
+  "test_or_external_images_opened_in_preparation": 0,
+  "real_model_training_started": false,
+  "real_drive_checkpoint_preflight_completed": false,
+  "new_test_or_external_evaluation_completed": false,
+  "next_step": "Run Colab code cells1-3 and inspect preflight/previews; actual matched training is cell4, followed by training evidence download in cell5."
+}
