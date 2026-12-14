@@ -1,5 +1,13 @@
 # Organ-specified use of the existing model
 
+**Inactive prototype — requirement clarified on 14 December 2026.** The user
+explained that the intended goal is unrestricted 26-class generalization while
+training only on the existing dataset, not supplying the organ. The assistant's
+earlier interpretation was incorrect. Do not treat this notebook as the active
+next step or as a remedy for the poor native26 result. Historical implementation
+and evidence below are retained; no completed experiment was deleted.
+Current direction: [source-only proposal](../research/SOURCE_ONLY_GENERALIZATION_PROPOSAL.md).
+
 Mehmet Yusuf Ocak — Erasmus, Neural Networks and Genetic Algorithms.
 
 On 14 December 2026 Mehmet explicitly chose to keep the current training-data scope

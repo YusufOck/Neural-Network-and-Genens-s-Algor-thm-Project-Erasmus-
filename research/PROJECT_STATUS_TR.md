@@ -349,3 +349,19 @@ uyum ve notebooksyntax/hash kontrolleri. Kaydedilmiş gerçek sample08'den aray�
 Yeni modun gerçekcheckpoint/T4replay'i henüz bekliyor. Kolona ait önceki dış kanıt
 %81,91accuracy/%77,88macroF1; normalmukoza recall%52,23. Diğergruplar için aynıdışbaşarı
 varsayılmaz. Eğitimkapsamı genişletilmeyecek. Kullanım:`docs/ORGAN_AWARE_DEMO.md`.
+
+## Son açıklama — organ seçimi çözüm değil; özgün 26 sınıflı görev korunacak
+
+Kullanıcı önceki yanıtının yanlış yorumlandığını açıkladı: amaç mevcut eğitim verisiyle
+dış kaynakları tanıyan26çıktılı modeli geliştirmek; organı kullanıcıdan almak değil.
+Organ seçilen prototip aktif öneriden çıkarıldı; geçmişi silinmedi. Yeni eğitim verisi
+eklenmeyecek, inference'ta gerçekorgan/etiket verilmeyecek.
+
+Yeni yön yalnız öneri olarak `research/SOURCE_ONLY_GENERALIZATION_PROPOSAL.md` içinde
+kaydedildi: özgüntrain görüntülerinden H&E boya/stil çeşitliliği, gerekçelendirilebilen
+ölçek/kadraj çeşitliliği, eşitbütçeli kontrol ve train/validation-only seçim. Eski genel
+bozmaaugmentasyonun dışgenellemeyi artırmadığı biliniyor; aynıdeney tekrar önerilmiyor.
+Yeni politika henüz kodlanmadı/eğitilmedi, sayısalbaşarı sözü verilmedi. %70 hedefi
+accuracyyanında macroF1/recall ile de değerlendirilmeli. Testkohortları daha önce görüldü;
+takipdeneyi exploratory olacak. Kötü dışsonuçlar gizleme amacıyla silinmedi; içbozma
+testleri gerçekdayanıklılık katkısı olarak korunacak, bağımsız dışveri diye sunulmayacak.
