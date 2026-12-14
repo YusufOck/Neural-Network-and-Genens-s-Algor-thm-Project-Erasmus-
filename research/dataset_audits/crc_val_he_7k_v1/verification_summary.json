@@ -1,0 +1,12 @@
+{
+  "status": "independent_inventory_and_signature_checks_passed",
+  "external_image_count": 7180,
+  "eligible_image_count": 1974,
+  "local_colon_image_count": 10000,
+  "nearest_distances_recomputed_with_python_bit_count": 17,
+  "archive_member_sha256_spot_checks": 25,
+  "full_zip_name_to_inventory_join": true,
+  "exact_ground_truth_inclusion_set_verified": true,
+  "canonical_pixel_hash_disjointness_verified": true,
+  "model_inference_performed": false
+}

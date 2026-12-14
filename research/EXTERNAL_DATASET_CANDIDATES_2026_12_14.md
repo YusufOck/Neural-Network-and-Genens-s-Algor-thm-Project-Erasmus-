@@ -1,7 +1,10 @@
 # External dataset compatibility screening — 14 December 2026
 
-Status: source-document audit only. No new archive download, inference, training,
-checkpoint selection or modification of the fixed split occurred.
+Initial status: source-document screening only. Follow-up on the same day completed
+the CRC-VAL-HE-7K archive/input compatibility audit; no model inference, training,
+checkpoint selection or modification of the fixed split occurred. Updated evidence:
+[CRC input audit](dataset_audits/crc_val_he_7k_v1/README.md). Historical candidate
+descriptions below preserve which facts were pending at initial screening.
 
 ## User-confirmed evaluation scope
 
@@ -111,6 +114,16 @@ dataset and check the archive's terms before any redistribution.
   from its organ name alone. https://zenodo.org/records/8368163
 
 ## Proposed next audit (not executed)
+
+Update: this input audit has now completed. All7,180 source images decoded; the
+eligible subset is TUM1,233 + NORM741 =1,974, excluding5,206 other tissue targets.
+Exact encoded overlap against130,000 fixed-manifest images and canonical RGB224
+overlap against10,000 colon images were zero. Single-orientation pHash minimum
+distance10; six nearest pairs and eight seeded comparison pairs were viewed.
+There are visible stain/context differences and no verified local physical scale.
+Accept as a known-label subset candidate for a subsequent frozen-model experiment,
+not as evidence of high accuracy or perfect independence. Model evaluation remains
+not started. The following text is the original proposed audit scope:
 
 Inspect CRC-VAL-HE-7K first: verify archive integrity, ground-truth counts, provenance
 and detectable overlaps; compare representative fields to the local colon images

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "crc7k_input_compatibility_audit_complete",
+  "does_not_run_a_model": true,
+  "not_a_performance_result": true,
+  "archive": {
+    "url": "https://zenodo.org/api/records/1214456/files/CRC-VAL-HE-7K.zip/content",
+    "size_bytes": 800276929,
+    "md5": "2fd1651b4f94ebd818ebf90ad2b6ce06",
+    "sha256": "1bcb631804a7136dbea427bc83826f2b6b6f61939470d8aec4aede93bfaaf1af"
+  },
+  "external_image_count": 7180,
+  "source_label_counts": {
+    "ADI": 1338,
+    "BACK": 847,
+    "DEB": 339,
+    "LYM": 634,
+    "MUC": 1035,
+    "MUS": 592,
+    "NORM": 741,
+    "STR": 421,
+    "TUM": 1233
+  },
+  "eligible_image_count": 1974,
+  "eligible_leaf_counts": {
+    "colon_bnt": 741,
+    "colon_aca": 1233
+  },
+  "excluded_image_count": 5206,
+  "excluded_categories": {
+    "ADI": 1338,
+    "BACK": 847,
+    "DEB": 339,
+    "LYM": 634,
+    "MUC": 1035,
+    "MUS": 592,
+    "STR": 421
+  },
+  "external_dimensions": {
+    "224x224": 7180
+  },
+  "external_formats": {
+    "TIFF": 7180
+  },
+  "fixed_local_manifest_sha256": "999bf7a9bd1bba9f2957a9db0e13ae72adb3ecb8fdbc1f33cce40b083c1cf171",
+  "non_manifest_local_images_excluded": [
+    "Oral Cancer/oral_normal/oral_normal_1777.bak.jpg",
+    "Oral Cancer/oral_scc/oral_scc_0645.bak.jpg"
+  ],
+  "eligible_sha256_unique": 1974,
+  "eligible_rgb224_unique": 1974,
+  "byte_exact_overlap_scan": {
+    "local_image_count": 130000,
+    "local_size_candidates_hashed": 0,
+    "matching_pairs": []
+  },
+  "colon_similarity_scan": {
+    "local_image_count": 10000,
+    "external_image_count": 1974,
+    "compared_pairs": 19740000,
+    "canonical_rgb224_matches": [],
+    "nearest_distance_histogram": {
+      "10": 1,
+      "12": 20,
+      "14": 197,
+      "16": 1029,
+      "18": 722,
+      "20": 5
+    },
+    "minimum_nearest_distance": 10,
+    "external_images_with_nearest_distance_le8": 0
+  },
+  "limitations": [
+    "Normal mucosa is a narrower nonmalignant-colon target, not all benign tissue.",
+    "No physical scale was recovered for local processed images; equal pixel sizes do not prove equal field of view.",
+    "Exact/canonical matches and a single-orientation pHash screen cannot prove absence of transformed/cropped relatives.",
+    "No patient IDs were inferred from filenames; source patient count is not a local patient-wise independence proof.",
+    "No stain normalization, label filtering by predictions, checkpoint changes or model inference occurred."
+  ],
+  "environment": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "pillow": "12.3.0"
+  },
+  "script_sha256": "b67b29be151ef1760442abd1b610991e91350333ed3eadb09ce722d0c47b985c",
+  "phash_implementation_sha256": "7b5679acb24068bbb2b793bc9f0aa8ccfc5fd363ecf8142d6fc60dbcb30c4e22"
+}

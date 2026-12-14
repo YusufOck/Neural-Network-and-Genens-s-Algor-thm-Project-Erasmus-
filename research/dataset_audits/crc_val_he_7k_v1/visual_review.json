@@ -1,0 +1,27 @@
+{
+  "status": "ai_assisted_non_expert_visual_compatibility_review",
+  "review_date": "2026-12-14",
+  "images_opened": [
+    "source_comparison_colon_aca.jpg",
+    "source_comparison_colon_bnt.jpg",
+    "closest_phash_review.jpg"
+  ],
+  "seeded_comparison_pairs_reviewed": 8,
+  "nearest_phash_pairs_reviewed": 6,
+  "reviewed_all_1974_images_visually": false,
+  "medical_relabeling_performed": false,
+  "observations": [
+    "Selected local examples are brighter blue/purple; selected external examples are darker pink/magenta.",
+    "Both sources show tissue microscopy; tissue context, contrast and apparent scale vary.",
+    "No obvious identical visual reuse was apparent in the six nearest pairs at contact-sheet resolution.",
+    "Similar overall layouts also occur across different labels; pHash does not establish a medical diagnosis."
+  ],
+  "decision": "Eligible semantic/modality subset for further fixed-model evaluation, with acquisition/context-shift caveats.",
+  "not_established": [
+    "Same physical field of view or magnification",
+    "Absence of all cropped or transformed relatives",
+    "Patient-level independence verified locally",
+    "Higher accuracy on this dataset",
+    "Expert pathological confirmation of all source labels"
+  ]
+}

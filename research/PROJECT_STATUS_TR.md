@@ -1,6 +1,6 @@
 # NNGA proje durum kaydı
 
-Son güncelleme: 2026-11-22
+Son güncelleme: 2026-12-14
 
 Bu dosya, küçük bir pilotun yanlışlıkla bütün veri setinde tamamlanmış bir denetim gibi
 anlatılmasını önlemek için projenin tek durum kontrol listesidir. Bir adım ancak aşağıdaki
@@ -256,3 +256,24 @@ Sonraki iş: bu negatif dış kaynak bulgusunu iç-test kazanımlarıyla birlikt
 DOCX ve canlı demo checkpoint'i bu audit'te değiştirilmedi; kullanıcı kapak/deliverable değişiklikleri
 korunuyor. Kanıt: `research/CONTROLLED_ROBUSTNESS_EXTERNAL_V1_RESULT_TR.md` ve
 `research/model_results/resnet18_controlled_robustness_external_v1/`.
+
+## Güncel checkpoint — 14 Aralık 2026: CRC-VAL-HE-7K girdi uygunluk denetimi
+
+Kullanıcı yalnızca öğrenilmiş alt sınıflarla anlamlı eşleşen dış görüntülerin
+değerlendirilmesini istedi. Resmî CRC-VAL-HE-7K arşivinin boyutu/MD5'i doğrulandı;
+7.180 RGB TIFF224x224 görüntünün tamamı açıldı. TUM1.233 -> colon_aca ve NORM741 ->
+colon_bnt olmak üzere1.974 görüntü aday dış-test kohortuna ayrıldı; diğer yedi doku
+kategorisindeki5.206 görüntü kapsam dışında. Seçim model tahminlerine bakılmadan yapıldı.
+
+Sabit130.000 manifest görüntüsüyle dosya-birebir örtüşme0;10.000 yerel kolon görüntüsüyle
+kanonik RGB224 eşleşmesi0. 19.740.000 kolon pHash karşılaştırmasında en küçük uzaklık10;
+eşik8 içinde komşu yok. Bu kontroller bilinmeyen crop/dönüşmüş akrabaların tamamını veya
+hasta düzeyinde bağımsızlığı kanıtlamaz. Sekiz seed42 örnek çifti ve en yakın altı pHash
+çifti görsel olarak açıldı; renk/doku alanı farklılığı görüldü, aynı fiziksel ölçek
+doğrulanmadı. Anlam/modalite açısından sınırlı kolon karşılaştırmasına aday olarak uygun.
+
+Denetim **tamamlandı**; yeni model testi, eğitim veya Colab notebook'u **başlamadı**.
+Sonraki iş, checkpoint ve preprocessing seçimini tahminlerden önce sabitleyen Colab
+değerlendirmesini hazırlamak. Bütün26 çıktı ana değerlendirmede korunacak; organ-kısıtlı
+metrik varsa ayrı koşullu görev olacak. Eski LungHist700 sonucu korunuyor.
+Kanıt ve görseller: `research/dataset_audits/crc_val_he_7k_v1/README.md`.

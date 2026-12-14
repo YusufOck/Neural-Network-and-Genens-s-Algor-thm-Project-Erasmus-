@@ -96,6 +96,11 @@ does not show a corresponding generalization gain: with five crops, native accur
 27.7858% historical, 30.9696% matched control and 18.3792% robust. All four variants and both
 the internal gains and external limitations are retained.
 
+A subsequent [CRC-VAL-HE-7K input compatibility audit](research/dataset_audits/crc_val_he_7k_v1/README.md)
+verified a 1,974-image known-label colon subset (1,233 tumor epithelium,741 normal
+mucosa) and compared its images with the local source. This is dataset screening;
+no model performance on this new cohort has been measured.
+
 ## Data audit and fixed split
 
 The audit accepted 130,000 images after excluding two `*.bak.jpg` files. All accepted images open
