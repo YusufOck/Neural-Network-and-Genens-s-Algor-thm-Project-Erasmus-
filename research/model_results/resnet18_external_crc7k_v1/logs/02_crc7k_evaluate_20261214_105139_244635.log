@@ -1,0 +1,15 @@
+Verified archive reused.
+Eligible image integrity: 500/1974
+Eligible image integrity: 1000/1974
+Eligible image integrity: 1500/1974
+CHECKPOINT: 256/1974 predictions saved
+CHECKPOINT: 512/1974 predictions saved
+CHECKPOINT: 768/1974 predictions saved
+CHECKPOINT: 1024/1974 predictions saved
+CHECKPOINT: 1280/1974 predictions saved
+CHECKPOINT: 1536/1974 predictions saved
+CHECKPOINT: 1792/1974 predictions saved
+CHECKPOINT: 1974/1974 predictions saved
+Native26: {'support': 1974, 'accuracy': 0.20567375886524822, 'macro_f1': 0.29384582987956026, 'balanced_accuracy': 0.1807940213625961, 'per_class': {'colon_aca': {'support': 1233, 'true_positive': 346, 'precision': 1.0, 'recall': 0.28061638280616386, 'f1': 0.4382520582647245}, 'colon_bnt': {'support': 741, 'true_positive': 60, 'precision': 0.967741935483871, 'recall': 0.08097165991902834, 'f1': 0.149439601494396}}}
+Conditional colon2: {'support': 1974, 'accuracy': 0.8191489361702128, 'macro_f1': 0.7788097840978748, 'balanced_accuracy': 0.759917058226701, 'per_class': {'colon_aca': {'support': 1233, 'true_positive': 1230, 'precision': 0.7765151515151515, 'recall': 0.9975669099756691, 'f1': 0.873269435569755}, 'colon_bnt': {'support': 741, 'true_positive': 387, 'precision': 0.9923076923076923, 'recall': 0.5222672064777328, 'f1': 0.6843501326259946}}}
+COMPLETE: model state unchanged; all artifacts verified.

@@ -1,0 +1,57 @@
+{
+  "status": "crc7k_review_package_verified",
+  "package_sha256": "26adb372960332551724cbca9e7ab09a186f8a4494df242ba492493f87720d17",
+  "package_member_count": 38,
+  "review_manifest_entries_verified": 37,
+  "internal_artifact_entries_verified": 29,
+  "prediction_count": 1974,
+  "native_probability_vectors_verified": 1974,
+  "conditional_probability_vectors_verified": 1974,
+  "conditional_vectors_rederived_from_native_probabilities": 1838,
+  "eight_saved_chunks_match_full_predictions": true,
+  "csv_json_and_confusion_counts_verified": true,
+  "primary_conditional_and_majority_metrics_reproduced": true,
+  "review_selection_manifest_verified": true,
+  "review_panel_source_pixels_verified_against_local_audited_images": 8,
+  "native_prediction_counts": {
+    "breast_malignant": 1418,
+    "colon_bnt": 62,
+    "breast_benign": 14,
+    "oral_scc": 117,
+    "brain_menin": 8,
+    "cervix_dyk": 4,
+    "lymph_mcl": 4,
+    "cervix_koc": 1,
+    "colon_aca": 346
+  },
+  "by_true_leaf_native_predictions": {
+    "colon_aca": {
+      "breast_malignant": 762,
+      "oral_scc": 115,
+      "colon_aca": 346,
+      "cervix_dyk": 1,
+      "brain_menin": 5,
+      "lymph_mcl": 2,
+      "colon_bnt": 2
+    },
+    "colon_bnt": {
+      "breast_malignant": 656,
+      "colon_bnt": 60,
+      "breast_benign": 14,
+      "oral_scc": 2,
+      "brain_menin": 3,
+      "cervix_dyk": 3,
+      "lymph_mcl": 2,
+      "cervix_koc": 1
+    }
+  },
+  "native_correct": 406,
+  "conditional_correct": 1617,
+  "outside_colon_count": 1566,
+  "both_correct": 406,
+  "conditional_only_correct": 1211,
+  "native_only_correct": 0,
+  "both_wrong": 357,
+  "raw_model_weights_or_source_images_reinferred_locally": false,
+  "model_state_unchanged_is_runtime_report_with_pinned_evaluator_not_local_model_reexecution": true
+}

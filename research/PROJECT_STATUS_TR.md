@@ -302,3 +302,24 @@ bir kayıt8parça olarak Drive'a yazılacak. İlk3 kod hücresi hazırlık/prefl
 Orijinal Multi Cancer ZIP gerekli değil. Gerçek T4/checkpoint preflight ve CRC tahmini
 **henüz çalışmadı**. Kullanım: `docs/EXTERNAL_CRC7K_EVALUATION.md`. Yerel hazırlık kanıtı:
 `research/experiment_preparations/external_crc7k_v1/verification.json`.
+
+### CRC gerçek değerlendirme — Colab tamamlandı, paket doğrulandı
+
+38dosyalık ZIP'in37review ve29internal hash kaydı doğrulandı. 1.974satırın26native/
+two-conditional olasılığı, argmax/confidence, CSV/JSON/8chunk eşitliği, source
+manifestleri ve iki confusion-count tablosu kontrol edildi. Üç görevin metrikleri
+scikit-learn ile bağımsız yeniden hesaplandı; gerçek model yerelde tekrar çalışmadı.
+
+Native26:406/1.974doğru, accuracy%20,5674, macro-F1%29,3846, balanced%18,0794.
+Conditionalcolon2:1.617/1.974doğru, accuracy%81,9149, macro-F1%77,8810, balanced%75,9917.
+Her zaman colon_aca baseline accuracy%62,4620. Native1.566görüntüyü kolon dışına atıyor;
+1.418breast_malignant. Conditional recall ACA1.230/1.233=%99,7567, normal387/741=%52,2267.
+İki skor farklı görevdir;81,91'i otomatik26sınıflı başarı diye kullanma. Kapsam dışı
+sınıflar giriş kohortuna eklenmedi; mevcut iki hedef kaynak değişiminde yanlış
+leaflere yönleniyor. Yeni eğitim veya checkpoint değişimi yapılmadı.
+
+Sekiz sabit örnek temas sayfasında,01/04/05/08panelleri ayrı açıldı. Bütün8panelin görüntü
+pikselleri yerel denetlenmiş TIFF'lerle birebir eşleşti. Üç ham grafik ve türetilmiş
+grafik incelendi; bütün1.974görüntü gözle tek tek incelenmedi. Görev **tamamlandı**.
+Sonraki raporlama adımı iki görevi açıkça ayırarak İngilizce rapora eklemek; DOCX bu
+audit'te değiştirilmedi. Kanıt:`research/model_results/resnet18_external_crc7k_v1/README.md`.

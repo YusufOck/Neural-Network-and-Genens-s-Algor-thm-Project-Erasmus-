@@ -14,6 +14,8 @@ research/model_results/resnet18_controlled_robustness_external_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_external_v1/*/*/*.csv binary
 research/dataset_audits/crc_val_he_7k_v1/*.csv binary
 research/dataset_audits/crc_val_he_7k_v1/*.json binary
+research/model_results/resnet18_external_crc7k_v1/*.csv binary
+research/model_results/resnet18_external_crc7k_v1/provenance/*.csv binary
 *.md text eol=lf
 *.pdf binary
 *.png binary

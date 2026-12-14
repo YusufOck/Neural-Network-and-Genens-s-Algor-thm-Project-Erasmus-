@@ -97,12 +97,13 @@ does not show a corresponding generalization gain: with five crops, native accur
 the internal gains and external limitations are retained.
 
 A subsequent [CRC-VAL-HE-7K input compatibility audit](research/dataset_audits/crc_val_he_7k_v1/README.md)
-verified a 1,974-image known-label colon subset (1,233 tumor epithelium,741 normal
-mucosa) and compared its images with the local source. This is dataset screening;
-no model performance on this new cohort has been measured.
-The [five-cell CRC Colab notebook and recovery instructions](docs/EXTERNAL_CRC7K_EVALUATION.md)
-are ready. Real-data preparation and nine focused infrastructure tests passed;
-the actual checkpoint/T4 preflight and external inference remain a Colab action.
+verified a 1,974-image known-label colon subset (1,233 tumor epithelium, 741 normal
+mucosa) and compared its images with the local source. After that screening, the
+[five-cell CRC Colab evaluation](docs/EXTERNAL_CRC7K_EVALUATION.md) completed.
+[Verified results and real prediction panels](research/model_results/resnet18_external_crc7k_v1/README.md)
+show 20.5674% native26 accuracy and 81.9149% conditional known-colon2 accuracy, with
+macro-F1 of 29.3846% and 77.8810%, respectively. These are different tasks: conditional
+organ information improves discrimination but does not establish free26-way generalization.
 
 ## Data audit and fixed split
 

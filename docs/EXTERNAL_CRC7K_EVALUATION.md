@@ -2,10 +2,12 @@
 
 Mehmet Yusuf Ocak — Erasmus, Neural Networks and Genetic Algorithms.
 
-Status: ready for Colab. Real-data preparation of all1,974 eligible images and nine
-focused infrastructure tests passed locally. No actual model predictions on this
-cohort have been produced locally. The checkpoint remains in the original Drive;
-its real runtime/T4 preflight still needs to run there. Preparation evidence:
+Status: completed in Colab/T4 and independently verified on 14 December 2026. Native26
+accuracy is 20.5674%; separately scoped conditional colon2 accuracy is 81.9149%.
+[Full results and prediction panels](../research/model_results/resnet18_external_crc7k_v1/README.md).
+No training or model selection occurred; the original checkpoint stays in Drive.
+Instructions below document the completed protocol and safe recovery, not a request
+to repeat inference. Historical preparation evidence:
 [verification.json](../research/experiment_preparations/external_crc7k_v1/verification.json).
 
 ## Open in Colab
@@ -25,7 +27,7 @@ you need to execute.
 | 5 | Verify every output and download the review ZIP | ZIP download and visual preview |
 
 The first run downloads about800MB and performs Drive/local hash checks, which may
-be quiet for several minutes. Only1,974 image predictions are required, so this
+be quiet for several minutes. Only 1,974 image predictions are required, so this
 is much smaller than the earlier full training or16-condition robustness runs.
 Wall time depends on network, Drive and the assigned runtime; no measured T4
 runtime is claimed before execution. No new model training or paid service is
@@ -34,7 +36,7 @@ required by this protocol.
 ## Inputs and exact scope
 
 The [completed input audit](../research/dataset_audits/crc_val_he_7k_v1/README.md)
-verified all7,180 source images and froze the following cohort before inference:
+verified all 7,180 source images and froze the following cohort before inference:
 
 | Source label | Existing target | Images |
 | --- | --- | ---: |
@@ -42,7 +44,7 @@ verified all7,180 source images and froze the following cohort before inference:
 | NORM: normal colon mucosa | colon_bnt | 741 |
 | Other seven tissue categories | Excluded, not assigned a model label | 5,206 |
 
-All1,974 eligible inputs are retained regardless of their predictions. NORM is a
+All 1,974 eligible inputs are retained regardless of their predictions. NORM is a
 narrow nonmalignant mucosa target, not a declaration that the patient is healthy
 or a label for every possible benign lesion. Eligibility does not establish a
 matched physical scale or staining distribution.
@@ -64,7 +66,7 @@ before and after inference, and checkpoint file bytes are rechecked.
 
 ## Two evaluations, clearly separated
 
-**Primary: native26.** The model retains its original26 choices. A colon_aca input
+**Primary: native26.** The model retains its original 26 choices. A colon_aca input
 predicted as breast_malignant is an error. Report accuracy, macro-F1 over the two
 supported true leaves, balanced accuracy and per-class precision/recall/F1. A2x26
 confusion matrix preserves predictions outside the colon outputs.
@@ -76,7 +78,7 @@ No second model or weight update is used.
 
 The cohort is imbalanced. Always choosing colon_aca yields62.4620% accuracy; its
 complete baseline metrics are saved alongside the model results. No result here
-establishes external accuracy for the other24 true classes. No patient bootstrap
+establishes external accuracy for the other 24 true classes. No patient bootstrap
 is computed because individual patient linkage was not verified from the archive.
 All existing LungHist700 outcomes remain part of the project evidence.
 
@@ -92,7 +94,7 @@ Google Drive / MyDrive /
       preflight_report.json
       chunk_manifest.json
       chunks/                             # eight hash-registered prediction chunks
-      predictions.json                    # all26 probabilities + conditional2 probabilities
+      predictions.json                    # all 26 probabilities + conditional2 probabilities
       predictions.csv                     # same rows in a convenient table
       summary.json                        # primary, conditional and baseline metrics
       native_26way_confusion_matrix.png
@@ -110,9 +112,9 @@ Google Drive / MyDrive /
     crc7k_evaluate_<timestamp>.log
 ```
 
-The8 review paths were already frozen during the input audit: four per true class.
+The 8 review paths were already frozen during the input audit: four per true class.
 Each panel shows the source image, true label, native predicted leaf, correctness,
-confidence and top3 probabilities. The full1,974-row output, rather than a favorable
+confidence and top3 probabilities. The full 1,974-row output, rather than a favorable
 panel selection, determines performance. The source224px image is enlarged only
 for display, independently of model preprocessing.
 
@@ -144,9 +146,9 @@ or change the seed/manifest to force a continuation. Send the error/log for diag
 - [Notebook builder](../scripts/build_external_crc7k_notebook.py)
 - [Focused tests](../tests/test_external_crc7k.py)
 - [Official dataset and CC BY4.0 attribution](https://zenodo.org/records/1214456):
-  Kather, Halama and Marx, DOI10.5281/zenodo.1214456.
+  Kather, Halama and Marx, DOI 10.5281/zenodo.1214456.
 
-Local commands use Python3.10; Colab records its own runtime versions without
-pretending they are Python3.10. No source-image data or model weights are pushed
+Local commands use Python 3.10; Colab records its own runtime versions without
+pretending they are Python 3.10. No source-image data or model weights are pushed
 to GitHub by the notebook. Test-only synthetic scores are infrastructure checks,
 never reported as CRC model performance.

@@ -1,0 +1,20 @@
+{
+  "status": "ai_assisted_non_expert_visual_result_review",
+  "date": "2026-12-14",
+  "contact_sheet_opened": "seeded_prediction_contact_sheet.jpg",
+  "frozen_examples_reviewed_on_contact_sheet": 8,
+  "individual_panels_opened": ["review_panels/sample_01.png", "review_panels/sample_04.png", "review_panels/sample_05.png", "review_panels/sample_08.png"],
+  "charts_opened": ["evaluation_metrics.png", "native_26way_confusion_matrix.png", "restricted_colon_2way_confusion_matrix.png", "verified_metric_comparison_labeled.png"],
+  "all_1974_images_visually_reviewed": false,
+  "medical_relabeling_performed": false,
+  "user_completion_screenshots_received": true,
+  "user_completion_status_matches_package": true,
+  "user_reported_package_sha256_matches": "26adb372960332551724cbca9e7ab09a186f8a4494df242ba492493f87720d17",
+  "user_screenshots_show_original_metric_plot_and_frozen_sample_01": true,
+  "observations": [
+    "Three of four frozen tumor examples are native-correct; the fourth is predicted breast_malignant and conditionally colon_aca.",
+    "All four frozen normal-mucosa examples are native-predicted breast_malignant; only sample08 is conditionally colon_bnt.",
+    "Wrong native examples include near-one confidence, which does not guarantee correctness.",
+    "Confusion matrices and bar plots visibly agree with recomputed counts and task separation."
+  ]
+}

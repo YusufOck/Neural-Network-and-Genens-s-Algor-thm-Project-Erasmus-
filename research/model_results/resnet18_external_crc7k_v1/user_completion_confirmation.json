@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-14",
+  "source": "User-pasted final Colab cell output and two screenshots",
+  "reported_status": "resnet18_external_crc7k_v1_complete",
+  "reported_output_package": "/content/drive/MyDrive/NNGA_OUTPUTS/resnet18_external_crc7k_v1_review_package.zip",
+  "reported_package_sha256": "26adb372960332551724cbca9e7ab09a186f8a4494df242ba492493f87720d17",
+  "reported_native_accuracy": 0.20567375886524822,
+  "reported_native_macro_f1": 0.29384582987956026,
+  "reported_native_balanced_accuracy": 0.1807940213625961,
+  "reported_metrics_and_hash_match_verified_zip": true,
+  "first_screenshot_corresponds_to": "evaluation_metrics.png",
+  "second_screenshot_corresponds_to": "review_panels/sample_01.png",
+  "sample_01_true_leaf": "colon_aca",
+  "sample_01_native_predicted_leaf": "colon_aca",
+  "sample_01_displayed_confidence": 0.994201,
+  "assistant_review_interrupted": true,
+  "colab_inference_was_complete_before_assistant_interruption": true,
+  "new_training_or_inference_started_during_recovery": false
+}

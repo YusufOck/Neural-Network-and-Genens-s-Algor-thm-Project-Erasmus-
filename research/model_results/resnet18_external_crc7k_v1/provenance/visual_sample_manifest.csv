@@ -1,0 +1,9 @@
+figure,row,local_path,external_path
+source_comparison_colon_aca.jpg,1,Lung and Colon Cancer/colon_aca/colon_aca_0913.jpg,CRC-VAL-HE-7K/TUM/TUM-TCGA-IFFKSDVE.tif
+source_comparison_colon_aca.jpg,2,Lung and Colon Cancer/colon_aca/colon_aca_0205.jpg,CRC-VAL-HE-7K/TUM/TUM-TCGA-FPAMLTAF.tif
+source_comparison_colon_aca.jpg,3,Lung and Colon Cancer/colon_aca/colon_aca_2254.jpg,CRC-VAL-HE-7K/TUM/TUM-TCGA-EANKCHDE.tif
+source_comparison_colon_aca.jpg,4,Lung and Colon Cancer/colon_aca/colon_aca_2007.jpg,CRC-VAL-HE-7K/TUM/TUM-TCGA-WANRLNWP.tif
+source_comparison_colon_bnt.jpg,1,Lung and Colon Cancer/colon_bnt/colon_bnt_0713.jpg,CRC-VAL-HE-7K/NORM/NORM-TCGA-AWYHCRHN.tif
+source_comparison_colon_bnt.jpg,2,Lung and Colon Cancer/colon_bnt/colon_bnt_4838.jpg,CRC-VAL-HE-7K/NORM/NORM-TCGA-DVFFLAIH.tif
+source_comparison_colon_bnt.jpg,3,Lung and Colon Cancer/colon_bnt/colon_bnt_3457.jpg,CRC-VAL-HE-7K/NORM/NORM-TCGA-HMEIQITL.tif
+source_comparison_colon_bnt.jpg,4,Lung and Colon Cancer/colon_bnt/colon_bnt_0261.jpg,CRC-VAL-HE-7K/NORM/NORM-TCGA-ICAGCHVP.tif

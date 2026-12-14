@@ -1,0 +1,25 @@
+{
+  "status": "resnet18_external_crc7k_v1_preflight_complete",
+  "does_not_train_or_change_weights": true,
+  "image_count": 1974,
+  "leaf_counts": {
+    "colon_bnt": 741,
+    "colon_aca": 1233
+  },
+  "excluded_image_count": 5206,
+  "review_image_count": 8,
+  "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "config_sha256": "47e97a500be5aaddc846bada5b71b9b07e33f423cdec72d918456749fca7a2e7",
+  "contract_sha256": "7799e4b354922e46611d2534abc56bfeeed99bd95e7eee4bc9810d125a0743f1",
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "device": "cuda:0",
+    "gpu": "Tesla T4"
+  },
+  "primary": "native_26_way_argmax; all 1974 eligible inputs retained, predictions outside the true leaf count as errors",
+  "inference_started_in_this_preflight": false
+}

@@ -1,0 +1,118 @@
+{
+  "chunk_manifest.json": {
+    "sha256": "5e79bbf279ac34a66e36af9e99e7b91f2b8d6293997ff7e09dd3e5beec2b1ec9",
+    "bytes": 1382
+  },
+  "chunks/predictions_00000_00256.json": {
+    "sha256": "ee3568db1470f3aabc667e66e1ae35aabb644a7faffeb282fdeb37ab989070fc",
+    "bytes": 344987
+  },
+  "chunks/predictions_00256_00512.json": {
+    "sha256": "f72ce400af0a7d42607840db267a5c91855051a7090c6cb7a587a47c4f657573",
+    "bytes": 344860
+  },
+  "chunks/predictions_00512_00768.json": {
+    "sha256": "d1f6d678cdd9778f801e59579b47c5f797083d998ad58309028fd080b0a6db06",
+    "bytes": 344828
+  },
+  "chunks/predictions_00768_01024.json": {
+    "sha256": "48fdc4207fda77446c3ee6f00c348e7c04e2f08cdac7b411381d48eba303a490",
+    "bytes": 339825
+  },
+  "chunks/predictions_01024_01280.json": {
+    "sha256": "7b4af3784cc120941aeb1cef643e50ae0ea2df5cc50337b14dd2da0d68188e7c",
+    "bytes": 339875
+  },
+  "chunks/predictions_01280_01536.json": {
+    "sha256": "b15f1606787098ba1c6682a099b3911d58b1e6d537e532c61c61ce3f161da909",
+    "bytes": 340192
+  },
+  "chunks/predictions_01536_01792.json": {
+    "sha256": "4aa6d202848954953e0afa86f9648bff0defe25fd5b4071d62b9634018beb968",
+    "bytes": 340148
+  },
+  "chunks/predictions_01792_01974.json": {
+    "sha256": "d0185af9f6feea8258f293ea336a707aedb104f0771817099afd69921c48b843",
+    "bytes": 241374
+  },
+  "evaluation_metrics.png": {
+    "sha256": "a19efe1bee2fec4d9328141cfe9e45b511b9c7eaf7ca6aa3d51696b16c998554",
+    "bytes": 46580
+  },
+  "native_26way_confusion_counts.csv": {
+    "sha256": "e71fde6af1f5b436ce3099d820c52064ca181b6d2b4c3bfdc1535823aa73b20f",
+    "bytes": 431
+  },
+  "native_26way_confusion_matrix.png": {
+    "sha256": "dd27482ce105d39f86ed63cf12cfe85fe1be1ea2a82b70734f6d0e12451abd64",
+    "bytes": 145010
+  },
+  "predictions.csv": {
+    "sha256": "7b9aff1bf39f697ba1c9f6a4da172d2ebf9435bb37113bf485aed547706c23a6",
+    "bytes": 1591150
+  },
+  "predictions.json": {
+    "sha256": "ad1c9e2fffd29ba981689e71138a3c7a18249ac10ac80d810b27dfe442e3f601",
+    "bytes": 2635792
+  },
+  "preflight_report.json": {
+    "sha256": "d7b28d0abffecc7d153a47d3551795dcb7d5b6b6cda0074e46b92c9bd795f0c1",
+    "bytes": 901
+  },
+  "restricted_colon_2way_confusion_counts.csv": {
+    "sha256": "21d0bfc997279f854186017450e8c0534207dff7d4179f4ec73bf246dc1a04ab",
+    "bytes": 68
+  },
+  "restricted_colon_2way_confusion_matrix.png": {
+    "sha256": "35a6b031964e7afee01f22286fa2d29dd1fcf80a1ae42d3a4accd74c708fa108",
+    "bytes": 43433
+  },
+  "review_panel_index.csv": {
+    "sha256": "1551f71e8939ed6179c10aa89f984d4d19998054d19aab0d74b416407a3bb21c",
+    "bytes": 868
+  },
+  "review_panels/sample_01.png": {
+    "sha256": "8d50e9d64290eb4cb7dccd336faa2e1a8c773430537a09066929ad39d502cca3",
+    "bytes": 151327
+  },
+  "review_panels/sample_02.png": {
+    "sha256": "1dd7769bebd9d9ff1e57dde8b5608110a3a00df0b2725419f9d44ff066e22db3",
+    "bytes": 164981
+  },
+  "review_panels/sample_03.png": {
+    "sha256": "b2b7faf832fe0d3ea616fa87c89fd62ac6356f249fa491ca63339ea7a3317c32",
+    "bytes": 167604
+  },
+  "review_panels/sample_04.png": {
+    "sha256": "d70d168de164ccaf520506fd17a37ddf7b66e6eaec099d4bc4c32e4dd45ae71b",
+    "bytes": 180257
+  },
+  "review_panels/sample_05.png": {
+    "sha256": "3257ab87af68a9bc9e37df545d4007f105376e857362392f9d86932126a1e080",
+    "bytes": 159066
+  },
+  "review_panels/sample_06.png": {
+    "sha256": "e3697339ac6f14d7b476d950b734a09a46bd05445a9b01711e63f72cd285e317",
+    "bytes": 166341
+  },
+  "review_panels/sample_07.png": {
+    "sha256": "9096f53f2f0844191fff1020801a06007eb02fc305959111f720384ba5a51aca",
+    "bytes": 169319
+  },
+  "review_panels/sample_08.png": {
+    "sha256": "edc065b8a263d2a77121f3150a1c40f7ce2589b40edf18066f5ba563eda0bf2c",
+    "bytes": 165600
+  },
+  "run_contract.json": {
+    "sha256": "7799e4b354922e46611d2534abc56bfeeed99bd95e7eee4bc9810d125a0743f1",
+    "bytes": 2522
+  },
+  "seeded_prediction_contact_sheet.jpg": {
+    "sha256": "ec16bd6686a1a499cc4b6708676a56f93d4366d5514fe65ce49c756ccd33a584",
+    "bytes": 243554
+  },
+  "summary.json": {
+    "sha256": "69af7d45f73e6812eb3b1a942c9ac47908da9478cc25156a0c02f887a8a1e263",
+    "bytes": 4276
+  }
+}

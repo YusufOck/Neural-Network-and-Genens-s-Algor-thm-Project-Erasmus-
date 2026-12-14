@@ -1,0 +1,22 @@
+{
+  "README.md": {
+    "sha256": "da7f5c98e14f33e854619409b15a9f1ea0ebd76633e89d045adaf1904e4d3f9d",
+    "bytes": 7907
+  },
+  "verification_summary.json": {
+    "sha256": "e834829bfcfe943694d6bbd57d80feb9626f7b3691c2937d1080924b85092ba6",
+    "bytes": 1788
+  },
+  "visual_review.json": {
+    "sha256": "444b0a45d4c316017fea779e6e1be4cf066c87ad013d8513c29b9a7ebe0209b4",
+    "bytes": 1377
+  },
+  "user_completion_confirmation.json": {
+    "sha256": "cd3567d3c06ddad6ca1d71816e6b81114f236c400a38df38b7641dd7ff9cc665",
+    "bytes": 1024
+  },
+  "verified_metric_comparison_labeled.png": {
+    "sha256": "5d54de49e64dfdc5ccfd7b96144e2f130f4f53bbcec7e438cad589cd524f1a83",
+    "bytes": 86789
+  }
+}
