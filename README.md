@@ -309,6 +309,8 @@ directories and Drive checkpoints must not be overwritten.
 - [Current Project Plan](PROJECT_PLAN.md)
 - [Research Evidence Index](research/README.md)
 - [Final English report](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus.docx)
+- [15 December results update (PDF)](deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.pdf): read alongside the original report for completed robustness and external-transfer outcomes, including the remaining generalization limits.
+- [Editable results update (Word)](deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.docx). The PDF was independently typeset and all five pages visually reviewed; native Word pagination was not verified.
 
 ## Scope and limitations
 

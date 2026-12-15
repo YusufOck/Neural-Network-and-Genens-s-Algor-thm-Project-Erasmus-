@@ -2,6 +2,17 @@
 
 Son güncelleme: 2026-12-15
 
+## Teslim için güncel sonuç eki
+
+- Yeni eğitim başlatılmadı. Beş sayfalık İngilizce sonuç eki ve PDF hazır:
+  [sonuç eki](../deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.pdf).
+- Eski ana raporu değiştirmeden takip deneyleri, olumlu dayanıklılık bulguları ve karışık/düşük
+  dış aktarım sonuçları birlikte kaydedildi. Bu ek, ana raporun güncel tartışma ve sonuçlarıdır.
+- PDF'nin beş sayfası görsel olarak kontrol edildi; bağımsız PDF dizgisi Word sayfa akışının
+  doğrulanması değildir. Word otomasyonu yanıt vermedi; DOCX düzenlenebilir çıktı olarak korundu.
+- Teslim odağı, gelecek çalışma seçenekleri ve kısa açıklama:
+  [teslim notu](SUBMISSION_FOCUS_AND_NEXT_STEPS_TR.md).
+
 ## Güncel ek çalışma — kaynak verisiyle boya çeşitlendirmesi
 
 - **Gerçek eğitim tamamlandı; paket doğrulandı.** Kontrol/stain kolları aynı orijinal
