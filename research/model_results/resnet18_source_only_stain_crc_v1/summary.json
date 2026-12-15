@@ -1,0 +1,185 @@
+{
+  "status": "source_only_stain_crc_comparison_complete",
+  "image_count": 1974,
+  "leaf_counts": {
+    "colon_bnt": 741,
+    "colon_aca": 1233
+  },
+  "excluded_image_count": 5206,
+  "primary": "unrestricted_26_way_argmax; no supplied organ; supported-ground-truth macro averages for each external cohort",
+  "results": {
+    "historical": {
+      "native_26_way": {
+        "support": 1974,
+        "accuracy": 0.20567375886524822,
+        "macro_f1": 0.29384582987956026,
+        "balanced_accuracy": 0.1807940213625961,
+        "per_class": {
+          "colon_aca": {
+            "support": 1233,
+            "true_positive": 346,
+            "precision": 1.0,
+            "recall": 0.28061638280616386,
+            "f1": 0.4382520582647245
+          },
+          "colon_bnt": {
+            "support": 741,
+            "true_positive": 60,
+            "precision": 0.967741935483871,
+            "recall": 0.08097165991902834,
+            "f1": 0.149439601494396
+          }
+        }
+      },
+      "restricted_colon_2_way_diagnostic": {
+        "support": 1974,
+        "accuracy": 0.8191489361702128,
+        "macro_f1": 0.7788097840978748,
+        "balanced_accuracy": 0.759917058226701,
+        "per_class": {
+          "colon_aca": {
+            "support": 1233,
+            "true_positive": 1230,
+            "precision": 0.7765151515151515,
+            "recall": 0.9975669099756691,
+            "f1": 0.873269435569755
+          },
+          "colon_bnt": {
+            "support": 741,
+            "true_positive": 387,
+            "precision": 0.9923076923076923,
+            "recall": 0.5222672064777328,
+            "f1": 0.6843501326259946
+          }
+        }
+      },
+      "native_predictions_outside_colon_leaves": 1566
+    },
+    "control": {
+      "native_26_way": {
+        "support": 1974,
+        "accuracy": 0.10131712259371833,
+        "macro_f1": 0.16192137320044295,
+        "balanced_accuracy": 0.08998821215494285,
+        "per_class": {
+          "colon_aca": {
+            "support": 1233,
+            "true_positive": 167,
+            "precision": 1.0,
+            "recall": 0.1354420113544201,
+            "f1": 0.23857142857142855
+          },
+          "colon_bnt": {
+            "support": 741,
+            "true_positive": 33,
+            "precision": 1.0,
+            "recall": 0.044534412955465584,
+            "f1": 0.08527131782945735
+          }
+        }
+      },
+      "restricted_colon_2_way_diagnostic": {
+        "support": 1974,
+        "accuracy": 0.8318135764944276,
+        "macro_f1": 0.7971511876241946,
+        "balanced_accuracy": 0.7770554028717687,
+        "per_class": {
+          "colon_aca": {
+            "support": 1233,
+            "true_positive": 1229,
+            "precision": 0.7893384714193963,
+            "recall": 0.9967558799675588,
+            "f1": 0.8810035842293907
+          },
+          "colon_bnt": {
+            "support": 741,
+            "true_positive": 413,
+            "precision": 0.9904076738609112,
+            "recall": 0.5573549257759784,
+            "f1": 0.7132987910189984
+          }
+        }
+      },
+      "native_predictions_outside_colon_leaves": 1774,
+      "model_state_unchanged": true
+    },
+    "stain": {
+      "native_26_way": {
+        "support": 1974,
+        "accuracy": 0.16869300911854104,
+        "macro_f1": 0.25362218747070925,
+        "balanced_accuracy": 0.15038367958075988,
+        "per_class": {
+          "colon_aca": {
+            "support": 1233,
+            "true_positive": 276,
+            "precision": 1.0,
+            "recall": 0.22384428223844283,
+            "f1": 0.3658051689860835
+          },
+          "colon_bnt": {
+            "support": 741,
+            "true_positive": 57,
+            "precision": 0.8769230769230769,
+            "recall": 0.07692307692307693,
+            "f1": 0.14143920595533502
+          }
+        }
+      },
+      "restricted_colon_2_way_diagnostic": {
+        "support": 1974,
+        "accuracy": 0.8733535967578521,
+        "macro_f1": 0.8537947592457409,
+        "balanced_accuracy": 0.8340015301213919,
+        "per_class": {
+          "colon_aca": {
+            "support": 1233,
+            "true_positive": 1223,
+            "precision": 0.8359535201640464,
+            "recall": 0.991889699918897,
+            "f1": 0.9072700296735905
+          },
+          "colon_bnt": {
+            "support": 741,
+            "true_positive": 501,
+            "precision": 0.9804305283757339,
+            "recall": 0.6761133603238867,
+            "f1": 0.8003194888178914
+          }
+        }
+      },
+      "native_predictions_outside_colon_leaves": 1633,
+      "model_state_unchanged": true
+    }
+  },
+  "paired_native_control_vs_stain": {
+    "both_correct": 175,
+    "control_only_correct": 25,
+    "stain_only_correct": 158,
+    "both_wrong": 1616
+  },
+  "checkpoints": {
+    "control": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e",
+    "stain": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e"
+  },
+  "does_not_train_or_select_a_model": true,
+  "organ_input": false,
+  "conditional_metrics_are_diagnostic_only": true,
+  "all_eligible_images_retained": true,
+  "limitations": [
+    "Designed after observing poor external results; this is exploratory follow-up, not a new blinded external validation.",
+    "Only the existing Multi Cancer training partition supplies weight updates; original validation supplies checkpoint selection.",
+    "Validation proxy contains only12 histology leaves, but inference still compares all26 logits and other predicted leaves are errors.",
+    "Fixed stain directions and intensity masks approximate color variation; they do not simulate every acquisition, tissue or scale shift.",
+    "No crop, external stain template, target statistics, organ input or external training images are used.",
+    "No external accuracy threshold is promised; the completed matched comparison must be reported regardless of outcome.",
+    "The historical model is descriptive context; the matched control/stain comparison isolates this augmentation intervention.",
+    "All selected weights are fixed by prior validation; no checkpoint, crop protocol or cohort is selected from these evaluation results.",
+    "External cohorts support only two colon/three lung ground-truth leaves; neither external test establishes coverage of all26classes.",
+    "Normal colon mucosa is a narrower nonmalignant tissue subset, not every benign lesion or a healthy-patient label.",
+    "Acquisition, stain and field-of-view differences remain despite matching organ/modality/labels.",
+    "No patient-level IDs were validated; no patient-wise confidence interval is computed.",
+    "A two-supported-leaf external cohort cannot establish performance on all26 classes.",
+    "This additional external experiment was motivated by observed source-shift failures; retain all prior LungHist700 results and do not select checkpoints or preprocessing from these new scores."
+  ]
+}

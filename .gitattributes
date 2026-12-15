@@ -11,6 +11,12 @@ research/model_results/resnet18_controlled_robustness_training_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_training_v1/*/*.csv binary
 research/model_results/resnet18_source_only_stain_training_v1/*.csv binary
 research/model_results/resnet18_source_only_stain_training_v1/*/*.csv binary
+research/model_results/resnet18_source_only_stain_crc_v1/**/*.csv binary
+research/model_results/resnet18_source_only_stain_crc_v1/*.csv binary
+research/model_results/resnet18_source_only_stain_lunghist_v1/**/*.csv binary
+research/model_results/resnet18_source_only_stain_lunghist_v1/*.csv binary
+research/model_results/resnet18_source_only_stain_internal_v1/**/*.csv binary
+research/model_results/resnet18_source_only_stain_internal_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_internal_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_external_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_external_v1/*/*/*.csv binary

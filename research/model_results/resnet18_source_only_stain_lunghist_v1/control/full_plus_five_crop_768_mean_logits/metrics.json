@@ -1,0 +1,187 @@
+{
+  "variant_id": "full_plus_five_crop_768_mean_logits",
+  "metrics": {
+    "native_26_way": {
+      "support": 691,
+      "accuracy": 0.21562952243125905,
+      "macro_f1": 0.277703952247548,
+      "balanced_accuracy": 0.2033603813405138,
+      "per_class": {
+        "lung_aca": {
+          "support": 280,
+          "true_positive": 27,
+          "precision": 0.7714285714285715,
+          "recall": 0.09642857142857143,
+          "f1": 0.17142857142857143
+        },
+        "lung_bnt": {
+          "support": 151,
+          "true_positive": 16,
+          "precision": 1.0,
+          "recall": 0.10596026490066225,
+          "f1": 0.19161676646706585
+        },
+        "lung_scc": {
+          "support": 260,
+          "true_positive": 106,
+          "precision": 0.5549738219895288,
+          "recall": 0.4076923076923077,
+          "f1": 0.4700665188470067
+        }
+      }
+    },
+    "restricted_lung_3_way": {
+      "support": 691,
+      "accuracy": 0.5412445730824892,
+      "macro_f1": 0.485730531700921,
+      "balanced_accuracy": 0.5022626931567329,
+      "per_class": {
+        "lung_aca": {
+          "support": 280,
+          "true_positive": 105,
+          "precision": 0.5023923444976076,
+          "recall": 0.375,
+          "f1": 0.42944785276073616
+        },
+        "lung_bnt": {
+          "support": 151,
+          "true_positive": 35,
+          "precision": 0.7608695652173914,
+          "recall": 0.23178807947019867,
+          "f1": 0.3553299492385787
+        },
+        "lung_scc": {
+          "support": 260,
+          "true_positive": 234,
+          "precision": 0.536697247706422,
+          "recall": 0.9,
+          "f1": 0.6724137931034482
+        }
+      }
+    }
+  },
+  "subgroups": [
+    {
+      "group": "resolution",
+      "value": "20x",
+      "support": 359,
+      "native_accuracy": 0.027855153203342618,
+      "native_macro_f1": 0.045290188147331,
+      "restricted_accuracy": 0.5153203342618384,
+      "restricted_macro_f1": 0.4515180386230276
+    },
+    {
+      "group": "resolution",
+      "value": "40x",
+      "support": 332,
+      "native_accuracy": 0.4186746987951807,
+      "native_macro_f1": 0.4447939807163594,
+      "restricted_accuracy": 0.5692771084337349,
+      "restricted_macro_f1": 0.524328420880145
+    },
+    {
+      "group": "differentiation",
+      "value": "bd",
+      "support": 202,
+      "native_accuracy": 0.2623762376237624,
+      "native_macro_f1": 0.3896261953057085,
+      "restricted_accuracy": 0.7821782178217822,
+      "restricted_macro_f1": 0.7982207526373801
+    },
+    {
+      "group": "differentiation",
+      "value": "md",
+      "support": 156,
+      "native_accuracy": 0.19230769230769232,
+      "native_macro_f1": 0.22715894868585734,
+      "restricted_accuracy": 0.4166666666666667,
+      "restricted_macro_f1": 0.3857470468608022
+    },
+    {
+      "group": "differentiation",
+      "value": "normal",
+      "support": 151,
+      "native_accuracy": 0.10596026490066225,
+      "native_macro_f1": 0.19161676646706585,
+      "restricted_accuracy": 0.23178807947019867,
+      "restricted_macro_f1": 0.3763440860215053
+    },
+    {
+      "group": "differentiation",
+      "value": "pd",
+      "support": 182,
+      "native_accuracy": 0.27472527472527475,
+      "native_macro_f1": 0.35324367088607594,
+      "restricted_accuracy": 0.6373626373626373,
+      "restricted_macro_f1": 0.582452725250278
+    }
+  ],
+  "patient_cluster_bootstrap": [
+    {
+      "evaluation_space": "native_26_way",
+      "metric": "accuracy",
+      "estimate": 0.21562952243125905,
+      "lower": 0.14284234411996843,
+      "upper": 0.3028779900144038,
+      "replicates": 1000,
+      "confidence_level": 0.95,
+      "sampling_unit": "patient_id",
+      "unique_patient_count": 45
+    },
+    {
+      "evaluation_space": "native_26_way",
+      "metric": "macro_f1",
+      "estimate": 0.277703952247548,
+      "lower": 0.1983835629266667,
+      "upper": 0.3666398719584864,
+      "replicates": 1000,
+      "confidence_level": 0.95,
+      "sampling_unit": "patient_id",
+      "unique_patient_count": 45
+    },
+    {
+      "evaluation_space": "native_26_way",
+      "metric": "balanced_accuracy",
+      "estimate": 0.2033603813405138,
+      "lower": 0.15201360771615918,
+      "upper": 0.26501269732586497,
+      "replicates": 1000,
+      "confidence_level": 0.95,
+      "sampling_unit": "patient_id",
+      "unique_patient_count": 45
+    },
+    {
+      "evaluation_space": "restricted_lung_3_way",
+      "metric": "accuracy",
+      "estimate": 0.5412445730824892,
+      "lower": 0.42849960095770157,
+      "upper": 0.6666784203102961,
+      "replicates": 1000,
+      "confidence_level": 0.95,
+      "sampling_unit": "patient_id",
+      "unique_patient_count": 45
+    },
+    {
+      "evaluation_space": "restricted_lung_3_way",
+      "metric": "macro_f1",
+      "estimate": 0.485730531700921,
+      "lower": 0.384404839764472,
+      "upper": 0.572802365313789,
+      "replicates": 1000,
+      "confidence_level": 0.95,
+      "sampling_unit": "patient_id",
+      "unique_patient_count": 45
+    },
+    {
+      "evaluation_space": "restricted_lung_3_way",
+      "metric": "balanced_accuracy",
+      "estimate": 0.5022626931567329,
+      "lower": 0.43152045819740176,
+      "upper": 0.5730670780614712,
+      "replicates": 1000,
+      "confidence_level": 0.95,
+      "sampling_unit": "patient_id",
+      "unique_patient_count": 45
+    }
+  ]
+}

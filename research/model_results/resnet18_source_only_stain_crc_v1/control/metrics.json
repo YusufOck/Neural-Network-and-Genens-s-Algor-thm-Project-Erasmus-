@@ -1,0 +1,48 @@
+{
+  "native_26_way": {
+    "support": 1974,
+    "accuracy": 0.10131712259371833,
+    "macro_f1": 0.16192137320044295,
+    "balanced_accuracy": 0.08998821215494285,
+    "per_class": {
+      "colon_aca": {
+        "support": 1233,
+        "true_positive": 167,
+        "precision": 1.0,
+        "recall": 0.1354420113544201,
+        "f1": 0.23857142857142855
+      },
+      "colon_bnt": {
+        "support": 741,
+        "true_positive": 33,
+        "precision": 1.0,
+        "recall": 0.044534412955465584,
+        "f1": 0.08527131782945735
+      }
+    }
+  },
+  "restricted_colon_2_way_diagnostic": {
+    "support": 1974,
+    "accuracy": 0.8318135764944276,
+    "macro_f1": 0.7971511876241946,
+    "balanced_accuracy": 0.7770554028717687,
+    "per_class": {
+      "colon_aca": {
+        "support": 1233,
+        "true_positive": 1229,
+        "precision": 0.7893384714193963,
+        "recall": 0.9967558799675588,
+        "f1": 0.8810035842293907
+      },
+      "colon_bnt": {
+        "support": 741,
+        "true_positive": 413,
+        "precision": 0.9904076738609112,
+        "recall": 0.5573549257759784,
+        "f1": 0.7132987910189984
+      }
+    }
+  },
+  "native_predictions_outside_colon_leaves": 1774,
+  "model_state_unchanged": true
+}

@@ -79,8 +79,9 @@ Training completed and the fixed validation stress protocol shows a small favora
 It does **not** establish better performance on CRC or LungHist700, or repair the previously
 observed unrestricted 26-class external failures. Those historical results remain unchanged.
 
-The [separate inference-only workflow](../../../docs/SOURCE_ONLY_STAIN_COMPARISON.md) is now
-prepared; actual evaluations are still pending. It compares both frozen checkpoints: all 19,500 original test
+The [separate inference-only workflow](../../../docs/SOURCE_ONLY_STAIN_COMPARISON.md) has now
+completed; its [verified outcomes](../../SOURCE_ONLY_STAIN_COMPARISON_V1_RESULT_TR.md) are available.
+It compares both frozen checkpoints: all 19,500 original test
 images under all 16 internal conditions, all 691 LungHist700 images under all four declared
 input variants, and all 1,974 eligible CRC images under the native26 protocol. Report both
 arms and all declared variants, without reselecting weights from those outcomes. These

@@ -1,0 +1,37 @@
+{
+  "contract_sha256": "54e6c328057a042fc90670909a3d29ed89e949afeac393ea4f4c0b8ab5f99457",
+  "chunks": {
+    "chunks/predictions_00000_00256.json": {
+      "sha256": "455ddc5362ad8e13d68a8f7e58adceb8404e53e6bcd155457f1f3777d1366c97",
+      "row_count": 256
+    },
+    "chunks/predictions_00256_00512.json": {
+      "sha256": "611e325cd329797401e0a108e3e27574d50f62dca5e77325b20356a2c9cb1438",
+      "row_count": 256
+    },
+    "chunks/predictions_00512_00768.json": {
+      "sha256": "dcfd9d1702637c238a89148c8695fa9ad84f8c7aa98c9ced828898e00657dd6a",
+      "row_count": 256
+    },
+    "chunks/predictions_00768_01024.json": {
+      "sha256": "43cdaf1744e7e2401749b85a69432185fd099d03a34564d02f58c66340b033d1",
+      "row_count": 256
+    },
+    "chunks/predictions_01024_01280.json": {
+      "sha256": "e1504183e5d9cddb7f8eca58ec21e87c4d0374283dd266b06d0f4c551657712f",
+      "row_count": 256
+    },
+    "chunks/predictions_01280_01536.json": {
+      "sha256": "9ec547a76b9627d14c0a63e49bb4dcfb9af78ea4f5fc3fa752bff8bc880d6a00",
+      "row_count": 256
+    },
+    "chunks/predictions_01536_01792.json": {
+      "sha256": "451727f20e72c60d9d3ce9d84c1906b44c5dc1d3964ca37504f971ee634a5195",
+      "row_count": 256
+    },
+    "chunks/predictions_01792_01974.json": {
+      "sha256": "f90929f2890f0969192a9a1d5c768400cf2d96dd6dd9787d8ba659b0d27e58d9",
+      "row_count": 182
+    }
+  }
+}

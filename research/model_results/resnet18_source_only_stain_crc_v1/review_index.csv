@@ -1,0 +1,9 @@
+relative_path,true_leaf,panel
+CRC-VAL-HE-7K/TUM/TUM-TCGA-IFFKSDVE.tif,colon_aca,review_panels/sample_01.png
+CRC-VAL-HE-7K/TUM/TUM-TCGA-FPAMLTAF.tif,colon_aca,review_panels/sample_02.png
+CRC-VAL-HE-7K/TUM/TUM-TCGA-EANKCHDE.tif,colon_aca,review_panels/sample_03.png
+CRC-VAL-HE-7K/TUM/TUM-TCGA-WANRLNWP.tif,colon_aca,review_panels/sample_04.png
+CRC-VAL-HE-7K/NORM/NORM-TCGA-AWYHCRHN.tif,colon_bnt,review_panels/sample_05.png
+CRC-VAL-HE-7K/NORM/NORM-TCGA-DVFFLAIH.tif,colon_bnt,review_panels/sample_06.png
+CRC-VAL-HE-7K/NORM/NORM-TCGA-HMEIQITL.tif,colon_bnt,review_panels/sample_07.png
+CRC-VAL-HE-7K/NORM/NORM-TCGA-ICAGCHVP.tif,colon_bnt,review_panels/sample_08.png

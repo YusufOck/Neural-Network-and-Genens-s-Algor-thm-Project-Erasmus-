@@ -1,0 +1,143 @@
+{
+  "status": "full_scope_numeric_verification_complete_visual_review_pending",
+  "package_sha256": "9435d15d31b680030b220a352141ec122e015d947aecf756b52e446dc920c3af",
+  "verified_model_variants": 8,
+  "source_artifacts_verified": 93,
+  "review_artifacts_verified": 93,
+  "new_prediction_rows_verified": 5528,
+  "unique_paths_per_variant": 691,
+  "patient_count": 45,
+  "model_variants_verified": 8,
+  "comparison_rows_verified": 12,
+  "patient_cluster_bootstrap_rows_reproduced": 48,
+  "bootstrap_replicates_per_variant": 1000,
+  "checkpoints": {
+    "control": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e",
+    "stain": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e"
+  },
+  "checkpoint_bytes_in_package": false,
+  "external_images_in_package": false,
+  "did_not_train_or_reselect": true,
+  "compact_metrics": [
+    {
+      "model": "control",
+      "variant": "direct_resize_224",
+      "native_accuracy": 0.06657018813314038,
+      "native_macro_f1": 0.1007792392031291,
+      "restricted_accuracy": 0.4602026049204052,
+      "restricted_macro_f1": 0.42727669307677796,
+      "outside_lung_count": 618,
+      "top_native_predictions": {
+        "breast_malignant": 544,
+        "colon_aca": 63,
+        "lung_scc": 58,
+        "lung_aca": 14
+      }
+    },
+    {
+      "model": "control",
+      "variant": "center_square_1200",
+      "native_accuracy": 0.15050651230101303,
+      "native_macro_f1": 0.1872497581583196,
+      "restricted_accuracy": 0.4717800289435601,
+      "restricted_macro_f1": 0.4288608383980053,
+      "outside_lung_count": 513,
+      "top_native_predictions": {
+        "breast_malignant": 414,
+        "lung_scc": 144,
+        "colon_aca": 85,
+        "lung_aca": 32
+      }
+    },
+    {
+      "model": "control",
+      "variant": "five_crop_768_mean_logits",
+      "native_accuracy": 0.24457308248914617,
+      "native_macro_f1": 0.30994668498348216,
+      "restricted_accuracy": 0.5441389290882779,
+      "restricted_macro_f1": 0.494724080558526,
+      "outside_lung_count": 420,
+      "top_native_predictions": {
+        "breast_malignant": 278,
+        "lung_scc": 214,
+        "colon_aca": 131,
+        "lung_aca": 36
+      }
+    },
+    {
+      "model": "control",
+      "variant": "full_plus_five_crop_768_mean_logits",
+      "native_accuracy": 0.21562952243125905,
+      "native_macro_f1": 0.277703952247548,
+      "restricted_accuracy": 0.5412445730824892,
+      "restricted_macro_f1": 0.485730531700921,
+      "outside_lung_count": 449,
+      "top_native_predictions": {
+        "breast_malignant": 327,
+        "lung_scc": 191,
+        "colon_aca": 113,
+        "lung_aca": 35
+      }
+    },
+    {
+      "model": "stain",
+      "variant": "direct_resize_224",
+      "native_accuracy": 0.13024602026049203,
+      "native_macro_f1": 0.17727076005761566,
+      "restricted_accuracy": 0.4515195369030391,
+      "restricted_macro_f1": 0.4010705500696261,
+      "outside_lung_count": 531,
+      "top_native_predictions": {
+        "breast_malignant": 497,
+        "lung_scc": 115,
+        "lung_aca": 41,
+        "colon_aca": 19
+      }
+    },
+    {
+      "model": "stain",
+      "variant": "center_square_1200",
+      "native_accuracy": 0.2301013024602026,
+      "native_macro_f1": 0.26054050288802244,
+      "restricted_accuracy": 0.4717800289435601,
+      "restricted_macro_f1": 0.4070928848282844,
+      "outside_lung_count": 388,
+      "top_native_predictions": {
+        "breast_malignant": 341,
+        "lung_scc": 210,
+        "lung_aca": 85,
+        "colon_aca": 28
+      }
+    },
+    {
+      "model": "stain",
+      "variant": "five_crop_768_mean_logits",
+      "native_accuracy": 0.37626628075253254,
+      "native_macro_f1": 0.4169801024549628,
+      "restricted_accuracy": 0.5615050651230101,
+      "restricted_macro_f1": 0.505168398660127,
+      "outside_lung_count": 263,
+      "top_native_predictions": {
+        "lung_scc": 260,
+        "breast_malignant": 207,
+        "lung_aca": 140,
+        "colon_aca": 51
+      }
+    },
+    {
+      "model": "stain",
+      "variant": "full_plus_five_crop_768_mean_logits",
+      "native_accuracy": 0.3458755426917511,
+      "native_macro_f1": 0.3942981220309156,
+      "restricted_accuracy": 0.5643994211287988,
+      "restricted_macro_f1": 0.5038720032526897,
+      "outside_lung_count": 300,
+      "top_native_predictions": {
+        "breast_malignant": 252,
+        "lung_scc": 247,
+        "lung_aca": 119,
+        "colon_aca": 43
+      }
+    }
+  ]
+}

@@ -1,0 +1,3250 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "name": "before_after_comparison.png",
+      "sha256": "9bce063b9499b05863955368f544ffbe71320f29abcbaeabafb53f5723668228",
+      "size_bytes": 273955
+    },
+    {
+      "name": "before_after_panels/all_benign__blur.png",
+      "sha256": "57a11a8ad7b085f61d921799494c9944b9cdc1e81adc68b2a43bfd50928ea5c1",
+      "size_bytes": 121149
+    },
+    {
+      "name": "before_after_panels/all_benign__brightness.png",
+      "sha256": "bcab9593ce09d32af6a8bed9992689529a379db46908838f7da75ff68af80b92",
+      "size_bytes": 120063
+    },
+    {
+      "name": "before_after_panels/all_benign__jpeg.png",
+      "sha256": "6e380f29420becc34d46fb257f05ee0d95fefa5851d811dd76b75fbc01f08974",
+      "size_bytes": 109321
+    },
+    {
+      "name": "before_after_panels/all_benign__resolution.png",
+      "sha256": "b1f398dad7143cc365d8913bee6d44022652980d0ed12ca08813adbd16a6d298",
+      "size_bytes": 117492
+    },
+    {
+      "name": "before_after_panels/all_benign__saturation.png",
+      "sha256": "128b377a0ef16af3f04e171062fa8585d2a03c8f25aa7813b9e586b72a354da0",
+      "size_bytes": 111378
+    },
+    {
+      "name": "before_after_panels/all_early__blur.png",
+      "sha256": "343970d3bcd0bfd975244c80e11ae126fefc8188269a0954867e4144bb02f1d3",
+      "size_bytes": 146464
+    },
+    {
+      "name": "before_after_panels/all_early__brightness.png",
+      "sha256": "7ed7a71ae359a3d208471f9de3a05375b2d74a90e3889e673dd8bdcfaa3ce5d8",
+      "size_bytes": 149427
+    },
+    {
+      "name": "before_after_panels/all_early__jpeg.png",
+      "sha256": "e109825a70232eda2aa81083ca082056f2bddde8d88fac1e9b548234f09f267a",
+      "size_bytes": 145774
+    },
+    {
+      "name": "before_after_panels/all_early__resolution.png",
+      "sha256": "2171572c3e332cf5135e50c89639b4b31f702e1ef49944e8fec6590f0ae0a7d0",
+      "size_bytes": 145039
+    },
+    {
+      "name": "before_after_panels/all_early__saturation.png",
+      "sha256": "d21e168402770e2c1c3ac5dca4ce058c68ea1b3532ce1759e70849162920e6e0",
+      "size_bytes": 139487
+    },
+    {
+      "name": "before_after_panels/all_pre__blur.png",
+      "sha256": "48044bf87d6dc92d3b193039f280aee8f5b6f6e2a393363a091ad1075232cc9b",
+      "size_bytes": 142059
+    },
+    {
+      "name": "before_after_panels/all_pre__brightness.png",
+      "sha256": "299ce1bad108ac99a2d0e7fd5ac9f6ae2c451559e66b3f263b528503e10b8feb",
+      "size_bytes": 142273
+    },
+    {
+      "name": "before_after_panels/all_pre__jpeg.png",
+      "sha256": "a95ba9fcdc4b981d5997dc96f363cbee756f37758138dc9766cb89c0ed4989b0",
+      "size_bytes": 145600
+    },
+    {
+      "name": "before_after_panels/all_pre__resolution.png",
+      "sha256": "b0e1324086f2c2f1ba1a27c570e95f6bc327fa4a44756cca788174650610d440",
+      "size_bytes": 138727
+    },
+    {
+      "name": "before_after_panels/all_pre__saturation.png",
+      "sha256": "feaf8214a1611fb4516d9eb3895234dca2991b8434b283fe35b81c719f854865",
+      "size_bytes": 132428
+    },
+    {
+      "name": "before_after_panels/all_pro__blur.png",
+      "sha256": "9089695e4b853ac914b91dc203054465ba41bfdff718642c84654a26119291cb",
+      "size_bytes": 158364
+    },
+    {
+      "name": "before_after_panels/all_pro__brightness.png",
+      "sha256": "438355c9ad014b1aab739288b1a36fe843b7c1a8d3cb769bf1ac19267619efc3",
+      "size_bytes": 157607
+    },
+    {
+      "name": "before_after_panels/all_pro__jpeg.png",
+      "sha256": "3dbdbc07dfa3eef19c276304ee09a94e28a2d7f7d1e8bf76fd0ac597b7d003fd",
+      "size_bytes": 164963
+    },
+    {
+      "name": "before_after_panels/all_pro__resolution.png",
+      "sha256": "82ec3ca8d7a77e8ad7dd1c0596d4365cb5379640559be7b82c6a80d0fbe4f8f4",
+      "size_bytes": 155784
+    },
+    {
+      "name": "before_after_panels/all_pro__saturation.png",
+      "sha256": "a923a68fcaeee506c45da770117fc4d3c2e03e67ff0246f9ef62a41cf822473f",
+      "size_bytes": 146262
+    },
+    {
+      "name": "before_after_panels/brain_glioma__blur.png",
+      "sha256": "726e0e13fff14f6093916f34ac3db2857e12dd27d145747ce8425254226bc686",
+      "size_bytes": 81233
+    },
+    {
+      "name": "before_after_panels/brain_glioma__brightness.png",
+      "sha256": "efc0bb6654ec88e8e40b0de9b36b395b18ee7add2e46117957c5a3016a156034",
+      "size_bytes": 87068
+    },
+    {
+      "name": "before_after_panels/brain_glioma__jpeg.png",
+      "sha256": "0ba991c8be02dcaee93dcf96e3117b542bd70009845d8383d69e5a37e0e2d7ba",
+      "size_bytes": 88320
+    },
+    {
+      "name": "before_after_panels/brain_glioma__resolution.png",
+      "sha256": "4e8b37ea9539d4f3748c0ac9797f25c8643b2d0848c086acbd0167f31a763550",
+      "size_bytes": 81445
+    },
+    {
+      "name": "before_after_panels/brain_glioma__saturation.png",
+      "sha256": "3ad0bc94dcd67e9ecac0e1a17959cce6a13fe9d0882497d777651f3a0133e006",
+      "size_bytes": 61137
+    },
+    {
+      "name": "before_after_panels/brain_menin__blur.png",
+      "sha256": "57b0cb6a100fe837addf2c6aa437311360ece3d5226e5dfbe86424b721affdcc",
+      "size_bytes": 79909
+    },
+    {
+      "name": "before_after_panels/brain_menin__brightness.png",
+      "sha256": "50979877bf7049def25a418ad421d5650204209f4f9eaee52108550abcd21159",
+      "size_bytes": 84824
+    },
+    {
+      "name": "before_after_panels/brain_menin__jpeg.png",
+      "sha256": "fafce1c76d0106e6944ae67e19b08f77e43217d33edc67a547ef11e48ff1c417",
+      "size_bytes": 83975
+    },
+    {
+      "name": "before_after_panels/brain_menin__resolution.png",
+      "sha256": "10dc132b8ff22f548306908b7cc3de5e129a586ac23b9f5d66cb72840fa7b934",
+      "size_bytes": 79407
+    },
+    {
+      "name": "before_after_panels/brain_menin__saturation.png",
+      "sha256": "8ad10cfe8d1b74331c3a5375257a4eadc280c6875fa3eb654a1f37bf7c566c5e",
+      "size_bytes": 59584
+    },
+    {
+      "name": "before_after_panels/brain_tumor__blur.png",
+      "sha256": "a0a719e8d07d9942c9c051f230b17314401edd56885613720e037e0b41f659f2",
+      "size_bytes": 94205
+    },
+    {
+      "name": "before_after_panels/brain_tumor__brightness.png",
+      "sha256": "6c6f1c9fcd7667f4faae6b9693059d018c1ebf9e9b5d84e09a9467836a72b504",
+      "size_bytes": 100271
+    },
+    {
+      "name": "before_after_panels/brain_tumor__jpeg.png",
+      "sha256": "bdf1076a8083b03dcc0c6f01ace1d44b13dd5aee03e98362cf0ebdf51a150ba9",
+      "size_bytes": 99725
+    },
+    {
+      "name": "before_after_panels/brain_tumor__resolution.png",
+      "sha256": "e8e7d60bb162ec7f7888a9cebb046e2682952bc7bb0028d37eb9e605f3997139",
+      "size_bytes": 94335
+    },
+    {
+      "name": "before_after_panels/brain_tumor__saturation.png",
+      "sha256": "e551ce38bacd55e532997d06a0fd1fdba8d3b0d48622aae5d8f31eaff4387cd0",
+      "size_bytes": 68899
+    },
+    {
+      "name": "before_after_panels/breast_benign__blur.png",
+      "sha256": "6e555d831800062e40fbc307257d0e5fb3779ca1b910fd6178907b5f25ae5db1",
+      "size_bytes": 198666
+    },
+    {
+      "name": "before_after_panels/breast_benign__brightness.png",
+      "sha256": "a91828b4953cb91e108afd25d87f80946a2dfb742b3279b3ea3f3aa0ce572a1a",
+      "size_bytes": 221923
+    },
+    {
+      "name": "before_after_panels/breast_benign__jpeg.png",
+      "sha256": "708474bc780cbf4b20621f4578918d8086b13d7f84c165b863062145e5c6a975",
+      "size_bytes": 221391
+    },
+    {
+      "name": "before_after_panels/breast_benign__resolution.png",
+      "sha256": "e05ee5e5cb77fa32935b609117c2d96e0759193bd7c962ceaad0c117796f8000",
+      "size_bytes": 197766
+    },
+    {
+      "name": "before_after_panels/breast_benign__saturation.png",
+      "sha256": "c7f8e818222db361391e6e82ae562a3d5d7a103fe2f5b14bae5a99a36593ca29",
+      "size_bytes": 212893
+    },
+    {
+      "name": "before_after_panels/breast_malignant__blur.png",
+      "sha256": "b73dba9e844577bdd8890505ec8861b37a5fa342a3c59f1b5b4e6c0db330b18f",
+      "size_bytes": 191575
+    },
+    {
+      "name": "before_after_panels/breast_malignant__brightness.png",
+      "sha256": "533cf873989e84a0476001d72f8d2df1a4698d7887fd0ccd8dc6c9aa56c3ab75",
+      "size_bytes": 205543
+    },
+    {
+      "name": "before_after_panels/breast_malignant__jpeg.png",
+      "sha256": "6d49d78c2d20ac038afe4072fbd8b6ef36eee562fab00f108380f6883bbd15bf",
+      "size_bytes": 217451
+    },
+    {
+      "name": "before_after_panels/breast_malignant__resolution.png",
+      "sha256": "24d11ea14e037f488a3bd522c5b3ac4818d4f9e5ba27e8023fc1fe495b9f5dc2",
+      "size_bytes": 191105
+    },
+    {
+      "name": "before_after_panels/breast_malignant__saturation.png",
+      "sha256": "e9e7b75531b5f40edaddfbaa24055811b3f5daacfd017ac8c0124e989156a3af",
+      "size_bytes": 195204
+    },
+    {
+      "name": "before_after_panels/cervix_dyk__blur.png",
+      "sha256": "fad9b2461225b266ee6b5d2b570bdeb77c2782f4c229b4da5e1ec3a11b06b8c8",
+      "size_bytes": 156745
+    },
+    {
+      "name": "before_after_panels/cervix_dyk__brightness.png",
+      "sha256": "7d8ec06e099834b86ff5e7321907c5d6413250387c1b23f084ed3b126783e0ee",
+      "size_bytes": 157572
+    },
+    {
+      "name": "before_after_panels/cervix_dyk__jpeg.png",
+      "sha256": "f5e3971a6aa429b4dc875670925789bc002f1d822c6620b4476aded83fbfbf70",
+      "size_bytes": 159839
+    },
+    {
+      "name": "before_after_panels/cervix_dyk__resolution.png",
+      "sha256": "b47e5b752fcb0d0b5ca0ec71406cd25c4a87e535dcb1e35087bde885fbb4117c",
+      "size_bytes": 154825
+    },
+    {
+      "name": "before_after_panels/cervix_dyk__saturation.png",
+      "sha256": "51f48d41559a738f894bcaaa877123a933ae6a9d9dd3b7b948a3b4b20024db2c",
+      "size_bytes": 144419
+    },
+    {
+      "name": "before_after_panels/cervix_koc__blur.png",
+      "sha256": "8602f6df4d3dd69d10bfe6d3406ff579ade6f4aed9fd50b04e4da7ebe77dc27c",
+      "size_bytes": 119645
+    },
+    {
+      "name": "before_after_panels/cervix_koc__brightness.png",
+      "sha256": "f25e4641214be7a743fe41789ea7adbfee4b0605000dde4cd2cc2eb9edc630d2",
+      "size_bytes": 128853
+    },
+    {
+      "name": "before_after_panels/cervix_koc__jpeg.png",
+      "sha256": "6a157a737051d2271643516025331a7a14e7c7dd383cdaa0fa4cc525c7bf4343",
+      "size_bytes": 102924
+    },
+    {
+      "name": "before_after_panels/cervix_koc__resolution.png",
+      "sha256": "0c3981f8418c798bb7c6c0699c3dc6c524fbf1577c93ab7258e07bb2783f811f",
+      "size_bytes": 111962
+    },
+    {
+      "name": "before_after_panels/cervix_koc__saturation.png",
+      "sha256": "34a3fa205b4ff10219957127d8936826c200b37d1f2c2dd879d30b1cfb254ad8",
+      "size_bytes": 118369
+    },
+    {
+      "name": "before_after_panels/cervix_mep__blur.png",
+      "sha256": "161a6bbc003323a4cf982bf774ef59e14bd0656b7687af2042d1f43cfa549240",
+      "size_bytes": 158626
+    },
+    {
+      "name": "before_after_panels/cervix_mep__brightness.png",
+      "sha256": "de4f76548541c11f973197b6514e2b0af706e8e32949bb7a5ccde24719e64d18",
+      "size_bytes": 160626
+    },
+    {
+      "name": "before_after_panels/cervix_mep__jpeg.png",
+      "sha256": "fcb3b896019e485e27a9907497a9a64a6413f0d0ab49722e74a264e1095f7fa4",
+      "size_bytes": 162002
+    },
+    {
+      "name": "before_after_panels/cervix_mep__resolution.png",
+      "sha256": "2a512acafa3ca3a853ec14088a7fe6b3f0311894ba691ae400d956c1bbed283e",
+      "size_bytes": 155703
+    },
+    {
+      "name": "before_after_panels/cervix_mep__saturation.png",
+      "sha256": "5bf3990bbf961d405e85a4b34c32ca97ff892090afc6242debf87ffdb5073279",
+      "size_bytes": 148646
+    },
+    {
+      "name": "before_after_panels/cervix_pab__blur.png",
+      "sha256": "76e69bb224eefe722cefec6d043afc6229b7e97febb6ae6fc8b8693c6d0bfb6c",
+      "size_bytes": 119702
+    },
+    {
+      "name": "before_after_panels/cervix_pab__brightness.png",
+      "sha256": "d96df65811bc04f7f3d35874c800697ae20d1aec2d2b36ee4ccfc8c2f62beec7",
+      "size_bytes": 124788
+    },
+    {
+      "name": "before_after_panels/cervix_pab__jpeg.png",
+      "sha256": "5503d1f62fe4c22c6c170c5327c57959dc0aca4a2549f48449bdd8c1e2f5826f",
+      "size_bytes": 103179
+    },
+    {
+      "name": "before_after_panels/cervix_pab__resolution.png",
+      "sha256": "a35db7960e4b39ced88f0baf6f860526568e65df12511729491b7df93be1a9ac",
+      "size_bytes": 115037
+    },
+    {
+      "name": "before_after_panels/cervix_pab__saturation.png",
+      "sha256": "20d62a385a94af42b790292f4515dc78b48b5277da72d6ab1878942529141d40",
+      "size_bytes": 115390
+    },
+    {
+      "name": "before_after_panels/cervix_sfi__blur.png",
+      "sha256": "e7f0e688ebc064d36cfc38a5361bd3f9c75008601e89c32f875e53b10edaef74",
+      "size_bytes": 124210
+    },
+    {
+      "name": "before_after_panels/cervix_sfi__brightness.png",
+      "sha256": "c05d8c9a561d5b7335de6035364621f8be2cb8bdcdd47c34bc031b6aac5a64ee",
+      "size_bytes": 131770
+    },
+    {
+      "name": "before_after_panels/cervix_sfi__jpeg.png",
+      "sha256": "b8aef54bd5004a89574d547271d155a95d41ddf2974edd6c36ae1fac11b15c2a",
+      "size_bytes": 110089
+    },
+    {
+      "name": "before_after_panels/cervix_sfi__resolution.png",
+      "sha256": "76db384f02bfdef6002eff7b97f9e36a644181c2313aa84e77fcaa850b049b66",
+      "size_bytes": 117343
+    },
+    {
+      "name": "before_after_panels/cervix_sfi__saturation.png",
+      "sha256": "98eb8365c1a9dc6b68a5a6b2b754582a3f9dfc7b4b0583aa1bba759b4fe8338e",
+      "size_bytes": 122489
+    },
+    {
+      "name": "before_after_panels/colon_aca__blur.png",
+      "sha256": "316d484551bda6dedaef18827cfe1a2b21767ce942551bcd529c73e94526d53b",
+      "size_bytes": 185313
+    },
+    {
+      "name": "before_after_panels/colon_aca__brightness.png",
+      "sha256": "8902f6c0a8daacec5405390e1b3aba39a90af64b2b8509f28c17d119fca382a5",
+      "size_bytes": 197768
+    },
+    {
+      "name": "before_after_panels/colon_aca__jpeg.png",
+      "sha256": "23195ea851f7de0e18e6b79c4fcf282b61c2e2170cda421f591b9a95b77b18d8",
+      "size_bytes": 204685
+    },
+    {
+      "name": "before_after_panels/colon_aca__resolution.png",
+      "sha256": "a0845710e5c494073776155281b81578ead35e04eb10756aa8582f20aa9de6de",
+      "size_bytes": 184655
+    },
+    {
+      "name": "before_after_panels/colon_aca__saturation.png",
+      "sha256": "25a0afb19758a3fe9477b0761ad463e8a4065d2ffb109b80a03fccefdde08d33",
+      "size_bytes": 188012
+    },
+    {
+      "name": "before_after_panels/colon_bnt__blur.png",
+      "sha256": "e2028e794004ac84dcb202b71ee92d1fa61bbd043e81c08a2905c1c86b292dc2",
+      "size_bytes": 192877
+    },
+    {
+      "name": "before_after_panels/colon_bnt__brightness.png",
+      "sha256": "286a35c39d7b87de1fa5b7d6ab61466178b7280bc83d8e7ff233d389e973704c",
+      "size_bytes": 204415
+    },
+    {
+      "name": "before_after_panels/colon_bnt__jpeg.png",
+      "sha256": "8d56b8e854fdb830a76b6638f82d998d747a270be52630d0f3214a7cc98f30cd",
+      "size_bytes": 214889
+    },
+    {
+      "name": "before_after_panels/colon_bnt__resolution.png",
+      "sha256": "a401530c609ea1d6f03613b42c9e2c1c0b3c07905570f28b31f0375152e414e2",
+      "size_bytes": 191292
+    },
+    {
+      "name": "before_after_panels/colon_bnt__saturation.png",
+      "sha256": "0b8be0dfd25f3aa7694e54a4c74f202fe1d94524f516abeec0592832d76cf665",
+      "size_bytes": 196169
+    },
+    {
+      "name": "before_after_panels/kidney_normal__blur.png",
+      "sha256": "7656d0628b0bbedbdd032cfdc8ad811048c07c6e0eefeb93679eebd745e00177",
+      "size_bytes": 77210
+    },
+    {
+      "name": "before_after_panels/kidney_normal__brightness.png",
+      "sha256": "b5ff79da9b86f0bb123f9743806f945269ae31ab537058ab69925ae14be3fe8f",
+      "size_bytes": 82848
+    },
+    {
+      "name": "before_after_panels/kidney_normal__jpeg.png",
+      "sha256": "1229f496cc569c3198c4234930b23786243f8a2d2c6f83c0e05fbd55a3d10ccf",
+      "size_bytes": 90513
+    },
+    {
+      "name": "before_after_panels/kidney_normal__resolution.png",
+      "sha256": "7544b59906feb8299d430a8a6015229e06a570531fc8def32b5b88f795b79d7e",
+      "size_bytes": 77776
+    },
+    {
+      "name": "before_after_panels/kidney_normal__saturation.png",
+      "sha256": "f35aeb7f194e8cac98ce5a1772199d73d374e17a523304d90494b2af8b7db2fc",
+      "size_bytes": 57615
+    },
+    {
+      "name": "before_after_panels/kidney_tumor__blur.png",
+      "sha256": "4d68526244441bc034609d9afa2b5497d74057c72e27a72eb506741a3cb057a0",
+      "size_bytes": 64963
+    },
+    {
+      "name": "before_after_panels/kidney_tumor__brightness.png",
+      "sha256": "32419189a1956b0146eb1c677dab45364a190e08308750a94b43356de859dce6",
+      "size_bytes": 69081
+    },
+    {
+      "name": "before_after_panels/kidney_tumor__jpeg.png",
+      "sha256": "2359b184dcf8b45260472ac30d98db5f826c08543677d5163928fbd6c5e4f635",
+      "size_bytes": 73483
+    },
+    {
+      "name": "before_after_panels/kidney_tumor__resolution.png",
+      "sha256": "2502239e36e5a0aa49f14b1d0475f61489e16362770589af66a3b0740854df30",
+      "size_bytes": 65269
+    },
+    {
+      "name": "before_after_panels/kidney_tumor__saturation.png",
+      "sha256": "e5d2cba3a7199e42e91d972df18e3a0dceabb6b1ad3980d113e210f17b979f38",
+      "size_bytes": 49113
+    },
+    {
+      "name": "before_after_panels/lung_aca__blur.png",
+      "sha256": "9b9ff92102cf3a5e13af2699aaddec209e0f101e1b4e02c511ec9fae4f8fd413",
+      "size_bytes": 178249
+    },
+    {
+      "name": "before_after_panels/lung_aca__brightness.png",
+      "sha256": "357d4cc1ef4cfb1f5b7a46672a2e1a395444fe52d01c4b5d5d2c4941ba7938e2",
+      "size_bytes": 182731
+    },
+    {
+      "name": "before_after_panels/lung_aca__jpeg.png",
+      "sha256": "7aa6fd98788be2d858fcaa27bc4b5f3ed1732e115214a981c83f834f7d24c6cc",
+      "size_bytes": 189497
+    },
+    {
+      "name": "before_after_panels/lung_aca__resolution.png",
+      "sha256": "5df7b33af2ce1208fdab13cfdca2b7ac41a1cfd8af9683d37fdc0603a61103ce",
+      "size_bytes": 177220
+    },
+    {
+      "name": "before_after_panels/lung_aca__saturation.png",
+      "sha256": "5a98b17c927d72643e6b9a37d5ae3219b80fc2d6d3577b89eadb805aad0d3b29",
+      "size_bytes": 172037
+    },
+    {
+      "name": "before_after_panels/lung_bnt__blur.png",
+      "sha256": "f8d2838eafd2f577dac1185abd9ee97366cc5f10cd76b2a16e81b12374c3dad1",
+      "size_bytes": 140480
+    },
+    {
+      "name": "before_after_panels/lung_bnt__brightness.png",
+      "sha256": "8dc11609ce10bee06b7ba5e5ce2f22a8a9f3fdeabd0e63d14a0eb1cedd2cd280",
+      "size_bytes": 146241
+    },
+    {
+      "name": "before_after_panels/lung_bnt__jpeg.png",
+      "sha256": "3046fa26c67dfd8ac7977df01af9e1ccd47f46a249f573664c1b862ec2cb8f1f",
+      "size_bytes": 141398
+    },
+    {
+      "name": "before_after_panels/lung_bnt__resolution.png",
+      "sha256": "6e59d301f5b1a7cccc889aac2773f27148de9c5e500240d58d2e8f1d881a16c1",
+      "size_bytes": 134148
+    },
+    {
+      "name": "before_after_panels/lung_bnt__saturation.png",
+      "sha256": "34f4edfbd141d155b5d03a490fde2d1aa654004a950daaeffe598ac4088612e6",
+      "size_bytes": 138414
+    },
+    {
+      "name": "before_after_panels/lung_scc__blur.png",
+      "sha256": "0e246d2cfd763d2ebbee8dfde33c29f8ec1b0854ddce05d4b3534b1c4ccd8a49",
+      "size_bytes": 150260
+    },
+    {
+      "name": "before_after_panels/lung_scc__brightness.png",
+      "sha256": "3778f0c92c2a173fa5f6fd8d0bbaea517805b4b429a06429bbefb625434c8b38",
+      "size_bytes": 155929
+    },
+    {
+      "name": "before_after_panels/lung_scc__jpeg.png",
+      "sha256": "5a8782add8c854b0893ca1c8944940ab23bf0d3f6cdaf7595044d13c156b3c54",
+      "size_bytes": 146183
+    },
+    {
+      "name": "before_after_panels/lung_scc__resolution.png",
+      "sha256": "b1fdf575b64f9323ecdc9d3bc0025001f8179b561999ac1c5f827bba8aee10f9",
+      "size_bytes": 147775
+    },
+    {
+      "name": "before_after_panels/lung_scc__saturation.png",
+      "sha256": "3b491a94cda1c3949aee3f43457225a361b8d73865eaa4ca422e48cfee361005",
+      "size_bytes": 147620
+    },
+    {
+      "name": "before_after_panels/lymph_cll__blur.png",
+      "sha256": "f726682decb8ca4593426ebda11e94fdec754fd68043c0e21411529f9ca8b95b",
+      "size_bytes": 197978
+    },
+    {
+      "name": "before_after_panels/lymph_cll__brightness.png",
+      "sha256": "d11734812b127340401913553fb4c2e24ad43f53fe2bb2955a64560e8eafefa4",
+      "size_bytes": 238381
+    },
+    {
+      "name": "before_after_panels/lymph_cll__jpeg.png",
+      "sha256": "510ea93135c803240f20453d9ffce033f126bcd8077865ffadc8c7cd1efbec32",
+      "size_bytes": 217379
+    },
+    {
+      "name": "before_after_panels/lymph_cll__resolution.png",
+      "sha256": "93be7145147fe522936027e63cd9b18e02b36356ac95c153fdcb6a3ec54bd88b",
+      "size_bytes": 199455
+    },
+    {
+      "name": "before_after_panels/lymph_cll__saturation.png",
+      "sha256": "e29bf6ede1dc85b578833f60a2d5751a07243361b34f078ab6020fd550322790",
+      "size_bytes": 228424
+    },
+    {
+      "name": "before_after_panels/lymph_fl__blur.png",
+      "sha256": "d5639c339da910097dba55236e63f59b0f6c2072c303d89b7a80085c29bc5af2",
+      "size_bytes": 201916
+    },
+    {
+      "name": "before_after_panels/lymph_fl__brightness.png",
+      "sha256": "ac78c56d2466447f8794fe3351b4fbe2e5f1c66570017aa970c39f25a6e93d96",
+      "size_bytes": 231628
+    },
+    {
+      "name": "before_after_panels/lymph_fl__jpeg.png",
+      "sha256": "9f09df1f5a5f332ede6d2547ce495f44c0fabbd9923b1e84ce26c8b01c9c3734",
+      "size_bytes": 221837
+    },
+    {
+      "name": "before_after_panels/lymph_fl__resolution.png",
+      "sha256": "d6883808964f8e7855c056a6bf7d54a3cc614115831d9fb41a6fda8aaa6fae8e",
+      "size_bytes": 201771
+    },
+    {
+      "name": "before_after_panels/lymph_fl__saturation.png",
+      "sha256": "cbb03676fc8852490406322b0e00ffd8a18586e7ae198c367bf26b4b7e2e4dcb",
+      "size_bytes": 223833
+    },
+    {
+      "name": "before_after_panels/lymph_mcl__blur.png",
+      "sha256": "b3c9e0faabe4fcfcaf2a3dd94b2c7c8e31e6391f90c6525d635d0048d5d4b69d",
+      "size_bytes": 195961
+    },
+    {
+      "name": "before_after_panels/lymph_mcl__brightness.png",
+      "sha256": "2abc0d5d4ccdf7341a2d7e5122473527cdc9a1806011d6566774b96a8790b1d2",
+      "size_bytes": 227038
+    },
+    {
+      "name": "before_after_panels/lymph_mcl__jpeg.png",
+      "sha256": "cf0ea0d86144687704a300879ee983e14e02c3d21f6a7d1a2ee039309800730c",
+      "size_bytes": 211295
+    },
+    {
+      "name": "before_after_panels/lymph_mcl__resolution.png",
+      "sha256": "94426790701a7ad1b87882891640b2b18e5ab6b4037c64a23a22ff5f1bc2242f",
+      "size_bytes": 195645
+    },
+    {
+      "name": "before_after_panels/lymph_mcl__saturation.png",
+      "sha256": "e4a3fa278fe720e2a44e5c3aefc507ad1758edfabf6324a6119ed96d670d3f82",
+      "size_bytes": 216162
+    },
+    {
+      "name": "before_after_panels/oral_normal__blur.png",
+      "sha256": "7a2e0d1ec20c0814cb90ee75a2c8d1c9ff4e164fc2ff5ed5093ee251d7e1364a",
+      "size_bytes": 135062
+    },
+    {
+      "name": "before_after_panels/oral_normal__brightness.png",
+      "sha256": "fb606fec4ba618747d86bb14a60fc84a69cfebd4b04f8b5f6aa9afc1de4194cc",
+      "size_bytes": 140938
+    },
+    {
+      "name": "before_after_panels/oral_normal__jpeg.png",
+      "sha256": "9265ab39f24473163df59801867967c2e24bef2e835102c9b0c4c61c4a069cd1",
+      "size_bytes": 132498
+    },
+    {
+      "name": "before_after_panels/oral_normal__resolution.png",
+      "sha256": "1886a30cd2e71b0993842bb54f30ab7fa411c6c6d5c97d5f5628a0ebcb15db27",
+      "size_bytes": 133357
+    },
+    {
+      "name": "before_after_panels/oral_normal__saturation.png",
+      "sha256": "86762571d9ab74dbaaab3e9414a52d045249157cbdce7d23924c3115330bbec4",
+      "size_bytes": 129186
+    },
+    {
+      "name": "before_after_panels/oral_scc__blur.png",
+      "sha256": "35d70a97b5f96683b857e808920fc73e93de68aebdab2c8a0969fab506818be9",
+      "size_bytes": 192038
+    },
+    {
+      "name": "before_after_panels/oral_scc__brightness.png",
+      "sha256": "c03e26cabf0a565206c840911ac3aad008d7c17066845accc69832dcf80d5c48",
+      "size_bytes": 201946
+    },
+    {
+      "name": "before_after_panels/oral_scc__jpeg.png",
+      "sha256": "346ff7de0520d0fac7817ae3a05a9c1160cc8949d60f6eabfbebbde3d8e7698d",
+      "size_bytes": 208403
+    },
+    {
+      "name": "before_after_panels/oral_scc__resolution.png",
+      "sha256": "0c8e31538d5298a20e434d2e3c919491e73e4b03791908d18529270beada3b2b",
+      "size_bytes": 190842
+    },
+    {
+      "name": "before_after_panels/oral_scc__saturation.png",
+      "sha256": "14aa21513a4e9c1c1be46a1cd13d0785ee4e3e1ddac0d029d6b7a062b0daef85",
+      "size_bytes": 191294
+    },
+    {
+      "name": "comparison_metrics.csv",
+      "sha256": "59d965965a01a0e6ba7db960ea4aecef9f4ab69c346b6c0bea77cfc81ad273d2",
+      "size_bytes": 4613
+    },
+    {
+      "name": "control/chunks/blur_0_5/000000_001500.npz",
+      "sha256": "d389e6dee33333f6de0c611aa9ad598ca48a053a5f19b6eed88bed2fc1b061d5",
+      "size_bytes": 148803
+    },
+    {
+      "name": "control/chunks/blur_0_5/001500_003000.npz",
+      "sha256": "756903622154d9fcf5872fd8fa92cbf183f685156aa3c0d92423c46ae82a87f8",
+      "size_bytes": 145779
+    },
+    {
+      "name": "control/chunks/blur_0_5/003000_004500.npz",
+      "sha256": "1d47cc9cb86e5b8a9e8126d846061e53cb7f6bb061d83725fb6f3c1a17f32ace",
+      "size_bytes": 150039
+    },
+    {
+      "name": "control/chunks/blur_0_5/004500_006000.npz",
+      "sha256": "be2ff2f9e395b263fea846b79f1ea6bf12a62fc503c2f16fb4f82d5e2dd7d281",
+      "size_bytes": 150205
+    },
+    {
+      "name": "control/chunks/blur_0_5/006000_007500.npz",
+      "sha256": "e15d2b3c317018908d01ba66431f0adbb8d782bb60ff52c774536611f0100d52",
+      "size_bytes": 146667
+    },
+    {
+      "name": "control/chunks/blur_0_5/007500_009000.npz",
+      "sha256": "73bc563f0ee45fd95d107405025b600362c0b9247543aeb57f3fce44229f538e",
+      "size_bytes": 149710
+    },
+    {
+      "name": "control/chunks/blur_0_5/009000_010500.npz",
+      "sha256": "fcacfe63278f03ad90f12d53f2819354b08e3c755a8809ba0d88350321900e26",
+      "size_bytes": 133638
+    },
+    {
+      "name": "control/chunks/blur_0_5/010500_012000.npz",
+      "sha256": "5749b2575881abb4979b23fece591b44e12a494dee170b302453c1f4323bc613",
+      "size_bytes": 148529
+    },
+    {
+      "name": "control/chunks/blur_0_5/012000_013500.npz",
+      "sha256": "b4adddee36f63d42007a2cac430313d62650dbad658bf8d2d13a8fcba3e15d25",
+      "size_bytes": 136603
+    },
+    {
+      "name": "control/chunks/blur_0_5/013500_015000.npz",
+      "sha256": "8166707f151fb3db588b48d0ff970839cd8a71aaaff90e8bcb74a2bd0b0a1b90",
+      "size_bytes": 144226
+    },
+    {
+      "name": "control/chunks/blur_0_5/015000_016500.npz",
+      "sha256": "cd020a191107a7cc717d9b39de493028444be179b2a7a0f8a68d24283c01e4d3",
+      "size_bytes": 147650
+    },
+    {
+      "name": "control/chunks/blur_0_5/016500_018000.npz",
+      "sha256": "f90350c3106b225c10f6c3d5bbd62786b9d2b0a098a2a01185f56ab06d25771e",
+      "size_bytes": 151471
+    },
+    {
+      "name": "control/chunks/blur_0_5/018000_019500.npz",
+      "sha256": "d9f83e9a1f7e70cfdb0897066abf12717792a56883a9fc95c84ad5520ec502f4",
+      "size_bytes": 151105
+    },
+    {
+      "name": "control/chunks/blur_1_0/000000_001500.npz",
+      "sha256": "d4bc72ed32c852927e647a776e56efbdc84685056292cadfdb171976465489e7",
+      "size_bytes": 149811
+    },
+    {
+      "name": "control/chunks/blur_1_0/001500_003000.npz",
+      "sha256": "a74dfebee0d2610b7f6167b645342f8030be86413f3102d66a6901c9abc7f365",
+      "size_bytes": 145965
+    },
+    {
+      "name": "control/chunks/blur_1_0/003000_004500.npz",
+      "sha256": "08f3d3340dcf50c94a6b4e416c042ce2f3aa73c7c9e07322eefff3e1a718975b",
+      "size_bytes": 151214
+    },
+    {
+      "name": "control/chunks/blur_1_0/004500_006000.npz",
+      "sha256": "f3c3a723b032a5a67b8f0a792a58a9ec1774012a38a71a038dfe52a6ff9c4a5c",
+      "size_bytes": 152327
+    },
+    {
+      "name": "control/chunks/blur_1_0/006000_007500.npz",
+      "sha256": "edea050685cc8dd3ca088ab77de6e09752dfefe3a67660f55b8848b0b88d4bae",
+      "size_bytes": 145280
+    },
+    {
+      "name": "control/chunks/blur_1_0/007500_009000.npz",
+      "sha256": "b6b3af14c17b99f0414f8864d8fcb13f93db7a0d4af038b8cb77d596b4eb3390",
+      "size_bytes": 151024
+    },
+    {
+      "name": "control/chunks/blur_1_0/009000_010500.npz",
+      "sha256": "395dd184ad712dc7fdf039e4208fce5421ce902c1909b24823a6726fcd893939",
+      "size_bytes": 137652
+    },
+    {
+      "name": "control/chunks/blur_1_0/010500_012000.npz",
+      "sha256": "20346b7132a0634e7c41ef3610ec5b19986c20815a9f4edc0df8e7dfd0a2bf43",
+      "size_bytes": 151863
+    },
+    {
+      "name": "control/chunks/blur_1_0/012000_013500.npz",
+      "sha256": "90f8cc47f512f59f3d7a567f22df91127fb000a172407a74a1ab7b38f898dc40",
+      "size_bytes": 144483
+    },
+    {
+      "name": "control/chunks/blur_1_0/013500_015000.npz",
+      "sha256": "27dc98454d40a84478eac76058cdf72d93130cb4b5f9646eff9bcde82580f751",
+      "size_bytes": 144587
+    },
+    {
+      "name": "control/chunks/blur_1_0/015000_016500.npz",
+      "sha256": "8af5ec5b82e823c52ecbd252c50c0188a09667f468dc31cc2ab3b9d4ff8a6d63",
+      "size_bytes": 148927
+    },
+    {
+      "name": "control/chunks/blur_1_0/016500_018000.npz",
+      "sha256": "6271a6a12317b4df0f0ae926dfbf536d3d1a249d37a697a033d92ecb9ad2bc6c",
+      "size_bytes": 152819
+    },
+    {
+      "name": "control/chunks/blur_1_0/018000_019500.npz",
+      "sha256": "aedf31994f48cc6a08388f205389dff53aabd277c889057790487c1fbcded0dd",
+      "size_bytes": 151968
+    },
+    {
+      "name": "control/chunks/blur_2_0/000000_001500.npz",
+      "sha256": "719c7e6bea58d78a203daefe2c456b5d299702ea5029f9449ce0e384e34a94be",
+      "size_bytes": 151801
+    },
+    {
+      "name": "control/chunks/blur_2_0/001500_003000.npz",
+      "sha256": "b806cf2d73a4cb7cb4e1680fc499a0a0435b30f198ba6386a417b57a9a2aaae4",
+      "size_bytes": 148127
+    },
+    {
+      "name": "control/chunks/blur_2_0/003000_004500.npz",
+      "sha256": "15d9dc486d41f91288541973746ce1891ef65a0ca6a36849d508d40b534232d8",
+      "size_bytes": 152101
+    },
+    {
+      "name": "control/chunks/blur_2_0/004500_006000.npz",
+      "sha256": "5552b597a28c853dbaf49ced3619555efc44daebc652e891508ae31d6c5b1f5b",
+      "size_bytes": 152674
+    },
+    {
+      "name": "control/chunks/blur_2_0/006000_007500.npz",
+      "sha256": "f672b5e242affceee87ea72790cbe8c45a8a4d023baae7b76d5fba2e3da850e5",
+      "size_bytes": 146616
+    },
+    {
+      "name": "control/chunks/blur_2_0/007500_009000.npz",
+      "sha256": "ad26e9d84a8ba3533c371eadbad1f293f2bd953b2b1839c9793952e373da57b7",
+      "size_bytes": 153365
+    },
+    {
+      "name": "control/chunks/blur_2_0/009000_010500.npz",
+      "sha256": "e0f7a6442ec1dcc5fe97d1fc57523660ec6e4719b50c53e617c90b87fc5a6af9",
+      "size_bytes": 144875
+    },
+    {
+      "name": "control/chunks/blur_2_0/010500_012000.npz",
+      "sha256": "5ba193e5861ee500f08923529fc43c340d5f53f5ae402c6a232cb1f770932caa",
+      "size_bytes": 152539
+    },
+    {
+      "name": "control/chunks/blur_2_0/012000_013500.npz",
+      "sha256": "ca70d6b4058c63575869277b82245ed3392b0dc4c158163ae915cff7a9c26fc0",
+      "size_bytes": 146910
+    },
+    {
+      "name": "control/chunks/blur_2_0/013500_015000.npz",
+      "sha256": "07f18732e0e633bae154dc08b6ced6083a94906dbfc99abd3f5e7a584fe84dc9",
+      "size_bytes": 145591
+    },
+    {
+      "name": "control/chunks/blur_2_0/015000_016500.npz",
+      "sha256": "5048db89a4272cb004cbd0a0512ffe82e3db3fd172dbd279bd34d02d1e38609f",
+      "size_bytes": 149669
+    },
+    {
+      "name": "control/chunks/blur_2_0/016500_018000.npz",
+      "sha256": "74ae7b82d165dae1b5f108e8fe0672a73c40169e93d2b7fe3361f8cffc90056a",
+      "size_bytes": 153186
+    },
+    {
+      "name": "control/chunks/blur_2_0/018000_019500.npz",
+      "sha256": "425048d7af7a7b51e2c626c15e5d6fb13a898caa724f726b3e895f57a3d48e07",
+      "size_bytes": 152672
+    },
+    {
+      "name": "control/chunks/brightness_0_45/000000_001500.npz",
+      "sha256": "e51f28649f174904b764b4454c60f1ea401c1b03dc8c08358a9241a8aa18af77",
+      "size_bytes": 152077
+    },
+    {
+      "name": "control/chunks/brightness_0_45/001500_003000.npz",
+      "sha256": "b053aeed3f8e320f9f39bf3964253ac3c2c3ab8a714083c339fa9845b8941992",
+      "size_bytes": 148219
+    },
+    {
+      "name": "control/chunks/brightness_0_45/003000_004500.npz",
+      "sha256": "4845572cad707ba001699eeaa9cf6459bfb3f44a92fd222cf49c96c2b4777e7d",
+      "size_bytes": 150932
+    },
+    {
+      "name": "control/chunks/brightness_0_45/004500_006000.npz",
+      "sha256": "2a659a1c51f9fee773e3e505ee332095db4c636548512125050f58fa05bfd5f3",
+      "size_bytes": 150978
+    },
+    {
+      "name": "control/chunks/brightness_0_45/006000_007500.npz",
+      "sha256": "5fbec4288eec702e5a87f2c5ab78f046a3506c529207eaf8eff6c792ebf06aaf",
+      "size_bytes": 148438
+    },
+    {
+      "name": "control/chunks/brightness_0_45/007500_009000.npz",
+      "sha256": "0deaa255bdbb76b56e9ff7ef7c1251686ed759bddc9c942ce898ae33620c2d47",
+      "size_bytes": 150770
+    },
+    {
+      "name": "control/chunks/brightness_0_45/009000_010500.npz",
+      "sha256": "2692ac0f674bbf78e7d5d39cfb3b54a025916d807c6efb6a1fb6a852f5307574",
+      "size_bytes": 131289
+    },
+    {
+      "name": "control/chunks/brightness_0_45/010500_012000.npz",
+      "sha256": "a18a9453de11aa653ae1cfbb7c2baa4d466ba513ec80bbf8e1d9442b53db75d9",
+      "size_bytes": 150735
+    },
+    {
+      "name": "control/chunks/brightness_0_45/012000_013500.npz",
+      "sha256": "b5ec33842c27bc9f98f71455f5a9e410ff60cff7205c5cf79078fb8dc821a36f",
+      "size_bytes": 148095
+    },
+    {
+      "name": "control/chunks/brightness_0_45/013500_015000.npz",
+      "sha256": "27c54608469ffeafda57b33cd72cb4bb74c0b5e6e31a7ff9d91ac8c0c509aec7",
+      "size_bytes": 144210
+    },
+    {
+      "name": "control/chunks/brightness_0_45/015000_016500.npz",
+      "sha256": "7028a8736352a0754021d11e625411c6cdcde9a3f84a512a2caa41fefcaed6ee",
+      "size_bytes": 148583
+    },
+    {
+      "name": "control/chunks/brightness_0_45/016500_018000.npz",
+      "sha256": "f3820ff285c474af86b1e5c87fe75b78280f29976c63a305dcf38a2a3f471b13",
+      "size_bytes": 152416
+    },
+    {
+      "name": "control/chunks/brightness_0_45/018000_019500.npz",
+      "sha256": "70f682ada077bcdb6d3a44d152f23c3d9c14fd47634d0a0f2b11058e89256c4d",
+      "size_bytes": 151649
+    },
+    {
+      "name": "control/chunks/brightness_0_65/000000_001500.npz",
+      "sha256": "d7f099953776d804ee4e5f96d98c061796c7b20bda3b8a72a8be9ea83bb2d64b",
+      "size_bytes": 150216
+    },
+    {
+      "name": "control/chunks/brightness_0_65/001500_003000.npz",
+      "sha256": "62826e142d6cd7a9c2d6ee6637e44ad517074eda0972d030110141537bd3fb6d",
+      "size_bytes": 147301
+    },
+    {
+      "name": "control/chunks/brightness_0_65/003000_004500.npz",
+      "sha256": "6d6c332c06cf94802d1918bd0e50d0f1add3d236c140fa0b00c0b77b81c715fb",
+      "size_bytes": 150276
+    },
+    {
+      "name": "control/chunks/brightness_0_65/004500_006000.npz",
+      "sha256": "26e59786668cd2fef4308ca586cd1d358c63633184f5744d68b5495dfbc87de8",
+      "size_bytes": 149169
+    },
+    {
+      "name": "control/chunks/brightness_0_65/006000_007500.npz",
+      "sha256": "5156eda92fce9d4e7ccfea0770d38113401c0172f4fbb1aa8d7596014828e917",
+      "size_bytes": 147143
+    },
+    {
+      "name": "control/chunks/brightness_0_65/007500_009000.npz",
+      "sha256": "04cff41e67bd67e84e19e63abe580cdc440f3c0fd2e25e75c290cf8155617227",
+      "size_bytes": 149824
+    },
+    {
+      "name": "control/chunks/brightness_0_65/009000_010500.npz",
+      "sha256": "56a1f41f067905af170d7bf5a5d3b204c246efc7fb65132416279005b775fadd",
+      "size_bytes": 126690
+    },
+    {
+      "name": "control/chunks/brightness_0_65/010500_012000.npz",
+      "sha256": "3c8ee326c3f79891ff6763622f52787ede21344a2f026f16140de304ba0f399e",
+      "size_bytes": 149524
+    },
+    {
+      "name": "control/chunks/brightness_0_65/012000_013500.npz",
+      "sha256": "3b566c5ce7a2dd1650ae82eacf0025f51adf8c86d782321a14d51fc2ddedc697",
+      "size_bytes": 147529
+    },
+    {
+      "name": "control/chunks/brightness_0_65/013500_015000.npz",
+      "sha256": "d46c1e43a7fa8501772f1b3b91d76c31039c3cc05b74d378d22feecd792ef73b",
+      "size_bytes": 143517
+    },
+    {
+      "name": "control/chunks/brightness_0_65/015000_016500.npz",
+      "sha256": "bf61a58523e3ab89014ec6de123e40e98aaa74741bb5557799d10a731a3922c3",
+      "size_bytes": 147459
+    },
+    {
+      "name": "control/chunks/brightness_0_65/016500_018000.npz",
+      "sha256": "4e4daf6ec30d57f609e0cb00cc693a8931ea9e98a368b60a819b7c111c34782d",
+      "size_bytes": 151392
+    },
+    {
+      "name": "control/chunks/brightness_0_65/018000_019500.npz",
+      "sha256": "9603d7ea5f4893ce7291e31260749a6ba337133961d38a4c9d6a6376c7c056b1",
+      "size_bytes": 150978
+    },
+    {
+      "name": "control/chunks/brightness_0_85/000000_001500.npz",
+      "sha256": "f1a08a1ee32780c9f13c0aaf9d4c6889380b9bfee46c3216fc0aed2abc97882b",
+      "size_bytes": 149285
+    },
+    {
+      "name": "control/chunks/brightness_0_85/001500_003000.npz",
+      "sha256": "9b428bc9c7d640fd26704b8bc5642a7b36ecca664685bb923b6e3b89730588e5",
+      "size_bytes": 147119
+    },
+    {
+      "name": "control/chunks/brightness_0_85/003000_004500.npz",
+      "sha256": "b9ff5df8004aa5b26523d868867efd8c88df16e697c09d0814390ea70e407ecb",
+      "size_bytes": 149607
+    },
+    {
+      "name": "control/chunks/brightness_0_85/004500_006000.npz",
+      "sha256": "516d2b60cfbddd720698f3d1dc7f4fdabaafdec171a8dc19ccadccd74223360e",
+      "size_bytes": 148364
+    },
+    {
+      "name": "control/chunks/brightness_0_85/006000_007500.npz",
+      "sha256": "a1eec182277ddd2926a4aeb1f7d0ddde73c93c35bf6f138be2317d8e0dbc53b9",
+      "size_bytes": 147318
+    },
+    {
+      "name": "control/chunks/brightness_0_85/007500_009000.npz",
+      "sha256": "4690beb5ed7bfe889f034d39b45cf625b18a401109f2e9fa64d2d9bdb3df865d",
+      "size_bytes": 149484
+    },
+    {
+      "name": "control/chunks/brightness_0_85/009000_010500.npz",
+      "sha256": "e229404df1577bc2ecae8dceafe4a7a3b7400036d8c399b1c5ace9d3cc4709f0",
+      "size_bytes": 128730
+    },
+    {
+      "name": "control/chunks/brightness_0_85/010500_012000.npz",
+      "sha256": "7538f3c28dec33d6d9a564be85f5f9b366ba21dfa4de4837f05fb2c4358e12c4",
+      "size_bytes": 147543
+    },
+    {
+      "name": "control/chunks/brightness_0_85/012000_013500.npz",
+      "sha256": "e786ea44bf11451ecf58864f9b0011fa40fe3d4b706db76aaeeb3e91bca187dd",
+      "size_bytes": 145419
+    },
+    {
+      "name": "control/chunks/brightness_0_85/013500_015000.npz",
+      "sha256": "afba1ef330f0130197af76726ae415e9d697c425046d449668b9c72b7ac721ac",
+      "size_bytes": 142927
+    },
+    {
+      "name": "control/chunks/brightness_0_85/015000_016500.npz",
+      "sha256": "b64b22dc7713ff93c0471310e7c5636ef5a4afe08b7cfdab667e9f38c0715b20",
+      "size_bytes": 147361
+    },
+    {
+      "name": "control/chunks/brightness_0_85/016500_018000.npz",
+      "sha256": "476475cb0a14101df7a41f5ca09d7f12aba6cfc6b3e283f696d2cc024cce9a58",
+      "size_bytes": 150678
+    },
+    {
+      "name": "control/chunks/brightness_0_85/018000_019500.npz",
+      "sha256": "916ed2213c68b2ec7d77e4bc08dff1df202f6d5f1ac5e3c2eb5beafc35734c28",
+      "size_bytes": 150864
+    },
+    {
+      "name": "control/chunks/clean/000000_001500.npz",
+      "sha256": "b0d72ebc22264f867f426048d26f9d0cae70badb5361e2e5849b86f31e0650d7",
+      "size_bytes": 148477
+    },
+    {
+      "name": "control/chunks/clean/001500_003000.npz",
+      "sha256": "7eed257111236dc14601f6add6a517504041ad642c2efa354c65a931aadad830",
+      "size_bytes": 145920
+    },
+    {
+      "name": "control/chunks/clean/003000_004500.npz",
+      "sha256": "fcb3c20307f088b41c09e9b9df840579ebd2b04fa31be8a0f702bef7fd1c4c72",
+      "size_bytes": 148981
+    },
+    {
+      "name": "control/chunks/clean/004500_006000.npz",
+      "sha256": "04eaa978b141eb6a245affcf1b91f09c8d7c906e93555889663dca723c573f08",
+      "size_bytes": 148974
+    },
+    {
+      "name": "control/chunks/clean/006000_007500.npz",
+      "sha256": "7c7ac9c11b05418a202a99da1dcec2cd2f30563b9ebfcb28d6d6110befd825a9",
+      "size_bytes": 148114
+    },
+    {
+      "name": "control/chunks/clean/007500_009000.npz",
+      "sha256": "72aa57c3f024d52bff5c070b602d44965f7a11cf62a4b3bce2b803f4311d3f9c",
+      "size_bytes": 149238
+    },
+    {
+      "name": "control/chunks/clean/009000_010500.npz",
+      "sha256": "3ba697d8cd5b090184c0f71accda7eaff8686ed6e160e2f17db2f28e9c1a788a",
+      "size_bytes": 133472
+    },
+    {
+      "name": "control/chunks/clean/010500_012000.npz",
+      "sha256": "2101948403be0d0d7d5dbf206b818ad31fbb241dea8ab9999dddbb95fb773802",
+      "size_bytes": 145889
+    },
+    {
+      "name": "control/chunks/clean/012000_013500.npz",
+      "sha256": "9d2c5aa847a887c6b026e310a52e9e0f584572c18340981557c1725094b20137",
+      "size_bytes": 131108
+    },
+    {
+      "name": "control/chunks/clean/013500_015000.npz",
+      "sha256": "fc0a31d1d8b48620283ebcecd7edeaa3a1b14fb30b6ed80888b989426f4c39c4",
+      "size_bytes": 143122
+    },
+    {
+      "name": "control/chunks/clean/015000_016500.npz",
+      "sha256": "5610675e66db2e37cdf8904c04bd269f28c20bccf0e06cac94df414761cbc94a",
+      "size_bytes": 147660
+    },
+    {
+      "name": "control/chunks/clean/016500_018000.npz",
+      "sha256": "652be3b155c49bc439894e3774622c30cd0cd6868ca31c3877d62f92612c81cd",
+      "size_bytes": 150571
+    },
+    {
+      "name": "control/chunks/clean/018000_019500.npz",
+      "sha256": "bd8934952e6e43760f7be256eaed35295c1957315071010ce878c0f6af6fa4bc",
+      "size_bytes": 150914
+    },
+    {
+      "name": "control/chunks/jpeg_15/000000_001500.npz",
+      "sha256": "c2e798d43cd4bbf88227bf4af3a58ad8e6eb5d8f1b732f0a9db91f2165001ef7",
+      "size_bytes": 148087
+    },
+    {
+      "name": "control/chunks/jpeg_15/001500_003000.npz",
+      "sha256": "b444c3078c914d4b5c9b35b57f11bba213cf948752722e0e7aa22b8e65da7ffa",
+      "size_bytes": 151474
+    },
+    {
+      "name": "control/chunks/jpeg_15/003000_004500.npz",
+      "sha256": "eec34018482552762ded894ec21b8a1c9f0bef75ede4100fb2d4a8eebeebd902",
+      "size_bytes": 151640
+    },
+    {
+      "name": "control/chunks/jpeg_15/004500_006000.npz",
+      "sha256": "302a89a059fbeb696da1abc7802db383bb7bd34d8f528e2074241e210d902151",
+      "size_bytes": 146931
+    },
+    {
+      "name": "control/chunks/jpeg_15/006000_007500.npz",
+      "sha256": "5606152366a201e22b69ed1836b4bef45c29906a23f8fd0c15968084ec47a4b2",
+      "size_bytes": 150840
+    },
+    {
+      "name": "control/chunks/jpeg_15/007500_009000.npz",
+      "sha256": "f2c844595e4688120e339d187a8f1f2ada20a28264005ea4468a9854398703ba",
+      "size_bytes": 153830
+    },
+    {
+      "name": "control/chunks/jpeg_15/009000_010500.npz",
+      "sha256": "2ade44f9c147d83467c6c44675a805e9803e59a6280727a81591e8d710f0f898",
+      "size_bytes": 152975
+    },
+    {
+      "name": "control/chunks/jpeg_15/010500_012000.npz",
+      "sha256": "328524e0acd330b7472e8de47e87d00936b3b1d9faab1afcc98f93889c896e42",
+      "size_bytes": 151681
+    },
+    {
+      "name": "control/chunks/jpeg_15/012000_013500.npz",
+      "sha256": "dfe13db67d87cf9923156bb1b5519195581f49a5ff7ad009136b53b63e26bd97",
+      "size_bytes": 145431
+    },
+    {
+      "name": "control/chunks/jpeg_15/013500_015000.npz",
+      "sha256": "209b9c67c0b48c09c280d6d2702d7318ac8e89a73c417ad3ac2e2828ac3bbe52",
+      "size_bytes": 147451
+    },
+    {
+      "name": "control/chunks/jpeg_15/015000_016500.npz",
+      "sha256": "d4ace7224a1a5e0315715a59b51fd331e5277595ca08f0bea7c9fea8ba76b80f",
+      "size_bytes": 150227
+    },
+    {
+      "name": "control/chunks/jpeg_15/016500_018000.npz",
+      "sha256": "784eeffd56ff5a0db20e30232451f69bf2e2c286927bb19f2497f79ff0e0afb7",
+      "size_bytes": 153575
+    },
+    {
+      "name": "control/chunks/jpeg_15/018000_019500.npz",
+      "sha256": "52a415c70e693899928f0b98d5ce3322e3eb677b735aeccce4f635aa6f3691dc",
+      "size_bytes": 151601
+    },
+    {
+      "name": "control/chunks/jpeg_40/000000_001500.npz",
+      "sha256": "df31212c6e15029d5e231606398df7758948565cab8dbd9e0119a628ea39a973",
+      "size_bytes": 148623
+    },
+    {
+      "name": "control/chunks/jpeg_40/001500_003000.npz",
+      "sha256": "2bfc4fdc236f81fc556c50b6ee77b7a8457c03fb7205bef85ff09a021c2e7e7d",
+      "size_bytes": 146366
+    },
+    {
+      "name": "control/chunks/jpeg_40/003000_004500.npz",
+      "sha256": "eb2bcc4ba82e1b98157bf9105b468ad19272d3ac20d8eadd248e4100997833ea",
+      "size_bytes": 147736
+    },
+    {
+      "name": "control/chunks/jpeg_40/004500_006000.npz",
+      "sha256": "87085b798d2a5cb88382b6be992f76ddf0168923327e05c478ab6a7f8327a284",
+      "size_bytes": 147045
+    },
+    {
+      "name": "control/chunks/jpeg_40/006000_007500.npz",
+      "sha256": "0e555a7c81db00db1ce4b7aad62c7381f1f07392f29b82f743be588e7d5f1ff7",
+      "size_bytes": 146902
+    },
+    {
+      "name": "control/chunks/jpeg_40/007500_009000.npz",
+      "sha256": "b1bcad185bef5db099dfdfbb8dd80d9324b4266acd284d3cf50b66200a249f4c",
+      "size_bytes": 152262
+    },
+    {
+      "name": "control/chunks/jpeg_40/009000_010500.npz",
+      "sha256": "e65812d05762bae10219d39b6486e67fbc99a8db87ed8d88c8e51c237fdce152",
+      "size_bytes": 147595
+    },
+    {
+      "name": "control/chunks/jpeg_40/010500_012000.npz",
+      "sha256": "74a006de894e204d272c9f4887f9cf81a0cd6f072fb484870ad23146ce699b77",
+      "size_bytes": 150646
+    },
+    {
+      "name": "control/chunks/jpeg_40/012000_013500.npz",
+      "sha256": "d3543589fcdad813dbeb304dc4831c7aae19780d59a6e70a63b33015f8928918",
+      "size_bytes": 141894
+    },
+    {
+      "name": "control/chunks/jpeg_40/013500_015000.npz",
+      "sha256": "f38aba7fea58bb8354009c45eff29d247b0a8a3479d180af61523db57a2d2c49",
+      "size_bytes": 146574
+    },
+    {
+      "name": "control/chunks/jpeg_40/015000_016500.npz",
+      "sha256": "28d7b2feb14f382de27179d403628dfa5d3c8b47ca72283df1aba2af3fe61506",
+      "size_bytes": 149715
+    },
+    {
+      "name": "control/chunks/jpeg_40/016500_018000.npz",
+      "sha256": "50d126a65f2a9385598429f09fc76d9ebb58914fe10707532c6a422acdd71e17",
+      "size_bytes": 152992
+    },
+    {
+      "name": "control/chunks/jpeg_40/018000_019500.npz",
+      "sha256": "ed86ae4afe9ed5bb079284e16459894957a9faef7c5b5d2a215de78b6cde36b6",
+      "size_bytes": 150251
+    },
+    {
+      "name": "control/chunks/jpeg_70/000000_001500.npz",
+      "sha256": "f6365d6f5cd7928f17f669e865b7c2d6a4f3c476330e4338af354e75a76ea737",
+      "size_bytes": 148814
+    },
+    {
+      "name": "control/chunks/jpeg_70/001500_003000.npz",
+      "sha256": "a28134d1c66aafe5482b40b8b3ec6b66ef1965bcf3ac2587c6a83c7eda7acc3f",
+      "size_bytes": 147504
+    },
+    {
+      "name": "control/chunks/jpeg_70/003000_004500.npz",
+      "sha256": "b4b5175bb8d512e1df5a2dbdd732d2c4c1903f2750756b037cbd91098c0b032e",
+      "size_bytes": 147133
+    },
+    {
+      "name": "control/chunks/jpeg_70/004500_006000.npz",
+      "sha256": "65d9b07d363ee98987504fa85ee52bb72bcf8dbb8b6e10ea210ccb96d9946560",
+      "size_bytes": 147421
+    },
+    {
+      "name": "control/chunks/jpeg_70/006000_007500.npz",
+      "sha256": "2d36aee49e6dce8ffbc8e2fc0bac3c2159086d83f5158fc318a786a8409d459b",
+      "size_bytes": 146278
+    },
+    {
+      "name": "control/chunks/jpeg_70/007500_009000.npz",
+      "sha256": "e66d124926a74e4619d04e11e1bee934d5e29b08e086fdfbe2455a6b93590fe9",
+      "size_bytes": 151201
+    },
+    {
+      "name": "control/chunks/jpeg_70/009000_010500.npz",
+      "sha256": "83cd2d7eaa22efcdfd9cd7d3c219752d084580901ec32eb8c49176271b02844d",
+      "size_bytes": 142664
+    },
+    {
+      "name": "control/chunks/jpeg_70/010500_012000.npz",
+      "sha256": "df29c058e1d52bc0c4eb048d986602042cefef188e54e727acf42ec6f5c14000",
+      "size_bytes": 149544
+    },
+    {
+      "name": "control/chunks/jpeg_70/012000_013500.npz",
+      "sha256": "ffe61750dba5f978927205cc9f421355bc4400e2e122e799c08f77941722c398",
+      "size_bytes": 139707
+    },
+    {
+      "name": "control/chunks/jpeg_70/013500_015000.npz",
+      "sha256": "7423e31c55749ee31dff3fe08264c4150d1556fd93e9896d2ee7d2f568a04c14",
+      "size_bytes": 145811
+    },
+    {
+      "name": "control/chunks/jpeg_70/015000_016500.npz",
+      "sha256": "df5a31801ad1dafaa386beafd0e3baead55443aab22c3f871b0f8761ceb73baa",
+      "size_bytes": 147654
+    },
+    {
+      "name": "control/chunks/jpeg_70/016500_018000.npz",
+      "sha256": "1bad15a6f5fcf0cece02625ef8d23a3848e2d3a1188206589e2c9c8cce636cbb",
+      "size_bytes": 152448
+    },
+    {
+      "name": "control/chunks/jpeg_70/018000_019500.npz",
+      "sha256": "95ab21f6af894ac4868e8e492e1858254fd043dfb4a9007bad19c31a6ed4f14e",
+      "size_bytes": 150412
+    },
+    {
+      "name": "control/chunks/resolution_112/000000_001500.npz",
+      "sha256": "d0c9697b0e55e7f89d1b27fefeb48980367ee08527209498b6552705fe3cc49f",
+      "size_bytes": 150483
+    },
+    {
+      "name": "control/chunks/resolution_112/001500_003000.npz",
+      "sha256": "b27c9e94ad1ff7837dbb7d4514c9f6cf47f122ac61b62ee7370d82393dde2f57",
+      "size_bytes": 145811
+    },
+    {
+      "name": "control/chunks/resolution_112/003000_004500.npz",
+      "sha256": "021c04236c40ca647d87dc1485cbe868af6fe41daf71054c89b710e9d03ab093",
+      "size_bytes": 150588
+    },
+    {
+      "name": "control/chunks/resolution_112/004500_006000.npz",
+      "sha256": "407567c0a56f4689a3e747abb5d30692feed5a78aa5774c65f16f440feb47841",
+      "size_bytes": 152653
+    },
+    {
+      "name": "control/chunks/resolution_112/006000_007500.npz",
+      "sha256": "b103b3820b8efc598574990741008a9717278038a4c7f776659f25a9fbddf436",
+      "size_bytes": 145756
+    },
+    {
+      "name": "control/chunks/resolution_112/007500_009000.npz",
+      "sha256": "7a3334130ef36e143ebe6eb9c78929f02d2c6bc7336275dfd41ef2694f635e1f",
+      "size_bytes": 151738
+    },
+    {
+      "name": "control/chunks/resolution_112/009000_010500.npz",
+      "sha256": "e4bc14dfbbddf43a0b86a98ae742109250e6cadc3e9aa870c87ff97294685644",
+      "size_bytes": 139398
+    },
+    {
+      "name": "control/chunks/resolution_112/010500_012000.npz",
+      "sha256": "b99000c482c2b01d058f36e506b400d8c2e2dd4dcd0335825f84b577f4eff888",
+      "size_bytes": 152385
+    },
+    {
+      "name": "control/chunks/resolution_112/012000_013500.npz",
+      "sha256": "2d4247cefb670ef89683818a9f0e7a55e4060dd1472aba97215ee1d7d1273fc0",
+      "size_bytes": 146116
+    },
+    {
+      "name": "control/chunks/resolution_112/013500_015000.npz",
+      "sha256": "2b54a0577e060d3500481388c931b876e7f4eacca248d37c1a96d0244f99a42b",
+      "size_bytes": 144806
+    },
+    {
+      "name": "control/chunks/resolution_112/015000_016500.npz",
+      "sha256": "0303ca1758f30b00f5a1ec2f478ad87b8d29870f4dc3b16f4ad8e8a21400979d",
+      "size_bytes": 149096
+    },
+    {
+      "name": "control/chunks/resolution_112/016500_018000.npz",
+      "sha256": "d5c432efe8de3abf6f7628e233061d8816d9ad8ce5ee2305ca951181c9b01bb2",
+      "size_bytes": 152963
+    },
+    {
+      "name": "control/chunks/resolution_112/018000_019500.npz",
+      "sha256": "4e74899a9af06ad3d959a498e55e389399a7d8c774695a6ed511efff6577da5e",
+      "size_bytes": 152232
+    },
+    {
+      "name": "control/chunks/resolution_160/000000_001500.npz",
+      "sha256": "e6861f2ada20da3f30dd5093429e474e000825ccea3b1c8b182233b1327b7547",
+      "size_bytes": 149437
+    },
+    {
+      "name": "control/chunks/resolution_160/001500_003000.npz",
+      "sha256": "d2251f78189f750a06756c9395481b0d86a8f46a47855bb2386eeb37b343a81d",
+      "size_bytes": 144985
+    },
+    {
+      "name": "control/chunks/resolution_160/003000_004500.npz",
+      "sha256": "2fab736fac4b7d694a228392d9e73a3bd794693f5fd78a2ace1fc6fcee2a67de",
+      "size_bytes": 149902
+    },
+    {
+      "name": "control/chunks/resolution_160/004500_006000.npz",
+      "sha256": "4fddec2db24a1a0baad06527f1c9aaf05f7ae6b354c6ff999c56c4c0a0308683",
+      "size_bytes": 152053
+    },
+    {
+      "name": "control/chunks/resolution_160/006000_007500.npz",
+      "sha256": "a196c629c48a62510f84e8d14a90f505dadfa58891751604ebf0f7d987bd154d",
+      "size_bytes": 145987
+    },
+    {
+      "name": "control/chunks/resolution_160/007500_009000.npz",
+      "sha256": "348f00023656cc80d7f975f14e8d38a863433d4f8dbbb0cccbfe5c644a6eaa96",
+      "size_bytes": 150772
+    },
+    {
+      "name": "control/chunks/resolution_160/009000_010500.npz",
+      "sha256": "f6a351d32714bcbe28dbf764cda5504d9e40953a1d93356db229f2f4fee9a3c9",
+      "size_bytes": 136944
+    },
+    {
+      "name": "control/chunks/resolution_160/010500_012000.npz",
+      "sha256": "58eb6da86fcc2175f9ec20cf38ff00116179744a032285c3df41d9557834b58c",
+      "size_bytes": 151442
+    },
+    {
+      "name": "control/chunks/resolution_160/012000_013500.npz",
+      "sha256": "75dc1d40fe8901458cd78365b541340ec47e9dc030fadd5fca79466b7d68abb1",
+      "size_bytes": 142849
+    },
+    {
+      "name": "control/chunks/resolution_160/013500_015000.npz",
+      "sha256": "1c361b729c372d37d66422549037cc529d933241d5c9b38f40011f56a8f79eaa",
+      "size_bytes": 144505
+    },
+    {
+      "name": "control/chunks/resolution_160/015000_016500.npz",
+      "sha256": "3d7d35b6fc6f60bc2b31e8102907bc1d9c96a4fcb96dae9ed27b3da00f7f576c",
+      "size_bytes": 148677
+    },
+    {
+      "name": "control/chunks/resolution_160/016500_018000.npz",
+      "sha256": "f16f8a24986a254a3642abb1cc1d94b8eaab44c25fee4d617e184e24a2f709ee",
+      "size_bytes": 152535
+    },
+    {
+      "name": "control/chunks/resolution_160/018000_019500.npz",
+      "sha256": "eba2dc19ba0c29eb4d79c6d67d88ac6b1a5154c5855a98793f571530d3ebb551",
+      "size_bytes": 151691
+    },
+    {
+      "name": "control/chunks/resolution_64/000000_001500.npz",
+      "sha256": "6cd6294208400cba5a6cd9becb8b6e4821dd1a0da66907db1b996142208eda17",
+      "size_bytes": 151893
+    },
+    {
+      "name": "control/chunks/resolution_64/001500_003000.npz",
+      "sha256": "23aa5eab5d6685098cbd9904dc2132ea5984774c557e39ebeb2e8a66837df923",
+      "size_bytes": 147303
+    },
+    {
+      "name": "control/chunks/resolution_64/003000_004500.npz",
+      "sha256": "d1143f6c6c045df41920a5318b0f21d3bfd9358f42d585f4ee40dd1c6e7f812d",
+      "size_bytes": 151452
+    },
+    {
+      "name": "control/chunks/resolution_64/004500_006000.npz",
+      "sha256": "52395bbf20dccf28b2db410393164ca919ea8ccd6d0b62e2e73f1eedbf4dc14f",
+      "size_bytes": 153415
+    },
+    {
+      "name": "control/chunks/resolution_64/006000_007500.npz",
+      "sha256": "dd1f5be7975d8cc8b06129d985a0925a06e58597c4a274059421d5cc867af72d",
+      "size_bytes": 147417
+    },
+    {
+      "name": "control/chunks/resolution_64/007500_009000.npz",
+      "sha256": "d3a426e41c364239e8500d587796595b819aeed58cbba6a8ac8d0de7d08f651b",
+      "size_bytes": 153189
+    },
+    {
+      "name": "control/chunks/resolution_64/009000_010500.npz",
+      "sha256": "216802c28283329a46b6dc984ddc4d201a310265931fed82abd0c5c40a93796c",
+      "size_bytes": 142680
+    },
+    {
+      "name": "control/chunks/resolution_64/010500_012000.npz",
+      "sha256": "8f1a1dcd00318c5c49de8fc15c413acb0e71ab9e638f81eeda5db4b7b4a35e5b",
+      "size_bytes": 153018
+    },
+    {
+      "name": "control/chunks/resolution_64/012000_013500.npz",
+      "sha256": "0ca2e13dfa0deab10a42c1129b94f4c0d82e20b52a4c24e093581b79d888b9e2",
+      "size_bytes": 147359
+    },
+    {
+      "name": "control/chunks/resolution_64/013500_015000.npz",
+      "sha256": "8a050e89aa917bb7674cba9f0a1f37d2a0bf2ca20f79e18949ad671bebfb407d",
+      "size_bytes": 146058
+    },
+    {
+      "name": "control/chunks/resolution_64/015000_016500.npz",
+      "sha256": "e51020af75b90d14f0310f49fa4de8f135a942fa36c61d90d40fa055a892fb1c",
+      "size_bytes": 150293
+    },
+    {
+      "name": "control/chunks/resolution_64/016500_018000.npz",
+      "sha256": "2bb897ffbf92e553b232f2fe204c50cfc8fb557637b9ae47c16f1887d631d0f4",
+      "size_bytes": 153756
+    },
+    {
+      "name": "control/chunks/resolution_64/018000_019500.npz",
+      "sha256": "008ea76662a3d4b7554b1e1e3e4108624d9a61dc2c23151852ec0bdc6792ffc8",
+      "size_bytes": 152724
+    },
+    {
+      "name": "control/chunks/saturation_0_0/000000_001500.npz",
+      "sha256": "f1f9e284a533bd30a596495baef7c17d7558c81285b77cf88e3730743fde261c",
+      "size_bytes": 153838
+    },
+    {
+      "name": "control/chunks/saturation_0_0/001500_003000.npz",
+      "sha256": "1a330c249a990e9bbbeffa0f3b2705dfda5c57a59be70a786579ae18596989cc",
+      "size_bytes": 127511
+    },
+    {
+      "name": "control/chunks/saturation_0_0/003000_004500.npz",
+      "sha256": "fcb3c20307f088b41c09e9b9df840579ebd2b04fa31be8a0f702bef7fd1c4c72",
+      "size_bytes": 148981
+    },
+    {
+      "name": "control/chunks/saturation_0_0/004500_006000.npz",
+      "sha256": "11c3d3a796be5f8b781d8d1bf0ccba7dc5a807af434f1f8b2ad37024927b841b",
+      "size_bytes": 152138
+    },
+    {
+      "name": "control/chunks/saturation_0_0/006000_007500.npz",
+      "sha256": "ac8ffdc96fd76a3d4c12a18b73c0f52e0719db8e05775b235236410747577c50",
+      "size_bytes": 140759
+    },
+    {
+      "name": "control/chunks/saturation_0_0/007500_009000.npz",
+      "sha256": "74fbe3f076ced1c89cf2261cf51ee95a860585902c65fbde0d626ba80af1e92a",
+      "size_bytes": 153325
+    },
+    {
+      "name": "control/chunks/saturation_0_0/009000_010500.npz",
+      "sha256": "b323e13bf6d462ef4142145215c0e52c7ab41be63de8f095901f83bf61407cc0",
+      "size_bytes": 126955
+    },
+    {
+      "name": "control/chunks/saturation_0_0/010500_012000.npz",
+      "sha256": "2101948403be0d0d7d5dbf206b818ad31fbb241dea8ab9999dddbb95fb773802",
+      "size_bytes": 145889
+    },
+    {
+      "name": "control/chunks/saturation_0_0/012000_013500.npz",
+      "sha256": "534a253940ede87c279c57a21231199009082f268584aa74ef2b821078ade0fe",
+      "size_bytes": 138255
+    },
+    {
+      "name": "control/chunks/saturation_0_0/013500_015000.npz",
+      "sha256": "816027bdb8cb0352069fd622a7702e188dc50a2f240151b14a58add65822c9b7",
+      "size_bytes": 148311
+    },
+    {
+      "name": "control/chunks/saturation_0_0/015000_016500.npz",
+      "sha256": "3d1392926fbf237c9ae48ecc086c0130adc087d33de9fc30035516daa756f389",
+      "size_bytes": 145919
+    },
+    {
+      "name": "control/chunks/saturation_0_0/016500_018000.npz",
+      "sha256": "99d68b3ef13bc799f5757ba4095b56a11e29076b0b0b09ee8966b5140f563dc5",
+      "size_bytes": 153659
+    },
+    {
+      "name": "control/chunks/saturation_0_0/018000_019500.npz",
+      "sha256": "ecf9cc0010e067da00dd0ba8059473bc2bee308c2909c1c2f922e9d92d613c11",
+      "size_bytes": 143667
+    },
+    {
+      "name": "control/chunks/saturation_0_4/000000_001500.npz",
+      "sha256": "97e8a0865443d9907f78c3334208d14d2c588b06e290003618d09ca8ac641fb0",
+      "size_bytes": 150698
+    },
+    {
+      "name": "control/chunks/saturation_0_4/001500_003000.npz",
+      "sha256": "834d8da561ea8bab085ec3ed0cf080cebcc181343e4529763891bd8e2c87039c",
+      "size_bytes": 136579
+    },
+    {
+      "name": "control/chunks/saturation_0_4/003000_004500.npz",
+      "sha256": "fcb3c20307f088b41c09e9b9df840579ebd2b04fa31be8a0f702bef7fd1c4c72",
+      "size_bytes": 148981
+    },
+    {
+      "name": "control/chunks/saturation_0_4/004500_006000.npz",
+      "sha256": "0381e794afb391368e88d32e7dda2623285654218c6298e791009bbcaffed606",
+      "size_bytes": 150731
+    },
+    {
+      "name": "control/chunks/saturation_0_4/006000_007500.npz",
+      "sha256": "08541f10893aa0f98121b1633d21c2db5209286e95ffe98c4714282280fd3797",
+      "size_bytes": 147521
+    },
+    {
+      "name": "control/chunks/saturation_0_4/007500_009000.npz",
+      "sha256": "5ac11cbc6d86735410138726a45381ddd5a0695d31157b71aec76295ff4cc7ce",
+      "size_bytes": 146751
+    },
+    {
+      "name": "control/chunks/saturation_0_4/009000_010500.npz",
+      "sha256": "25b13bd901acabc786570be684a27d889808fdd9d59e782b93a18a223707fc06",
+      "size_bytes": 134621
+    },
+    {
+      "name": "control/chunks/saturation_0_4/010500_012000.npz",
+      "sha256": "2101948403be0d0d7d5dbf206b818ad31fbb241dea8ab9999dddbb95fb773802",
+      "size_bytes": 145889
+    },
+    {
+      "name": "control/chunks/saturation_0_4/012000_013500.npz",
+      "sha256": "b5f8ed71e6744520a22450d308b85f4c4ff2332f9a60549a4f99c284cf7c3d0e",
+      "size_bytes": 135261
+    },
+    {
+      "name": "control/chunks/saturation_0_4/013500_015000.npz",
+      "sha256": "8b141a6e28ea48be29a3bddd83d6a3cdc5c6f151810dd7010fef65b04cd7d7cb",
+      "size_bytes": 147750
+    },
+    {
+      "name": "control/chunks/saturation_0_4/015000_016500.npz",
+      "sha256": "ed26b17dedc05a389031722f43a908d65f9155fd6e5fd4a0ea4c08a916098664",
+      "size_bytes": 148989
+    },
+    {
+      "name": "control/chunks/saturation_0_4/016500_018000.npz",
+      "sha256": "746ba6a9e097b48fe42a2fa334079cef3873bde2e27c9872c76b52567d8b5723",
+      "size_bytes": 153072
+    },
+    {
+      "name": "control/chunks/saturation_0_4/018000_019500.npz",
+      "sha256": "d6460a8f9a6df8b236d7dcad5781bdc2163290abf5ad975967cddeef0024609e",
+      "size_bytes": 147186
+    },
+    {
+      "name": "control/chunks/saturation_0_7/000000_001500.npz",
+      "sha256": "2cc74e7d414b49a5e58135259b76447ef990b266f4bf009adf6efbc2fafb516e",
+      "size_bytes": 149888
+    },
+    {
+      "name": "control/chunks/saturation_0_7/001500_003000.npz",
+      "sha256": "2d7ce152be721369aa58767b8a2cc5b2a1ee771da9a2e2fa36dc3cacc241932d",
+      "size_bytes": 141542
+    },
+    {
+      "name": "control/chunks/saturation_0_7/003000_004500.npz",
+      "sha256": "fcb3c20307f088b41c09e9b9df840579ebd2b04fa31be8a0f702bef7fd1c4c72",
+      "size_bytes": 148981
+    },
+    {
+      "name": "control/chunks/saturation_0_7/004500_006000.npz",
+      "sha256": "48161fd2592d81b64ae9730e87eb0572ce1c2b23a538d92f647e984318056070",
+      "size_bytes": 149321
+    },
+    {
+      "name": "control/chunks/saturation_0_7/006000_007500.npz",
+      "sha256": "75271f9da877a2d6411ba3cd4cdb39e28de98368ce653816facaf97d8e916746",
+      "size_bytes": 147976
+    },
+    {
+      "name": "control/chunks/saturation_0_7/007500_009000.npz",
+      "sha256": "f5c55f365bbab65c8fd94812dfe54abf3fc73b70f2bb25973cf850fd56f06c90",
+      "size_bytes": 148715
+    },
+    {
+      "name": "control/chunks/saturation_0_7/009000_010500.npz",
+      "sha256": "96798c253ee7a51571bd92de6af7ca5fe7fb81e17bd28ebb0b328d692078ecf1",
+      "size_bytes": 134166
+    },
+    {
+      "name": "control/chunks/saturation_0_7/010500_012000.npz",
+      "sha256": "2101948403be0d0d7d5dbf206b818ad31fbb241dea8ab9999dddbb95fb773802",
+      "size_bytes": 145889
+    },
+    {
+      "name": "control/chunks/saturation_0_7/012000_013500.npz",
+      "sha256": "97481fc0409e42cc0604e805ca92216c13e2b1a8e92f28a9db4584047f5bc773",
+      "size_bytes": 133466
+    },
+    {
+      "name": "control/chunks/saturation_0_7/013500_015000.npz",
+      "sha256": "7d9d26f9a3fbcbe0c32d635c65dd7c230b0664c44bed18f156e8f019d98d34a8",
+      "size_bytes": 145247
+    },
+    {
+      "name": "control/chunks/saturation_0_7/015000_016500.npz",
+      "sha256": "29646c76ae81ac8f5ab0b18fddb71bb0722fe2361f16fb0912f148026a3e9679",
+      "size_bytes": 147553
+    },
+    {
+      "name": "control/chunks/saturation_0_7/016500_018000.npz",
+      "sha256": "84104fb7cc6b06ac85e2dcaee4ecc35efcb88c03f909e5c9017607f44628a341",
+      "size_bytes": 151584
+    },
+    {
+      "name": "control/chunks/saturation_0_7/018000_019500.npz",
+      "sha256": "f47a81b4dc498051c4d8fcc26be3f136c8136a0974ff286a5efc57cefb7ff6c0",
+      "size_bytes": 149576
+    },
+    {
+      "name": "control/progress.json",
+      "sha256": "20492b22cd46803d252e8fafc93f7f84569481be8e9dba630b59c10ce567b774",
+      "size_bytes": 41792
+    },
+    {
+      "name": "control/variants/blur_0_5/leaf_confusion_matrix.png",
+      "sha256": "670874f9ae8931da3ecad70f752e2c9eb8e72c472518e7f9c80df27082435629",
+      "size_bytes": 163057
+    },
+    {
+      "name": "control/variants/blur_0_5/metrics.json",
+      "sha256": "f3d1465c4b6b5ef97b8b30980e4becea7cdc59f9f011924574f4c9210344039a",
+      "size_bytes": 12737
+    },
+    {
+      "name": "control/variants/blur_0_5/predictions.csv",
+      "sha256": "74e7fbdf1f9e39f1d07ab718c1c853727d2d4890e22602ea246a9a9aaa314570",
+      "size_bytes": 1459822
+    },
+    {
+      "name": "control/variants/blur_1_0/leaf_confusion_matrix.png",
+      "sha256": "a753c3bffbc7f3a9c8c4ca3135fa74a43eea8483f2e3f161f614f66418f91284",
+      "size_bytes": 169978
+    },
+    {
+      "name": "control/variants/blur_1_0/metrics.json",
+      "sha256": "bb2d9747f6ea78e83ba0dc05f51b6e126ef6e4c26809a0b16a2a31c7516b6e18",
+      "size_bytes": 13232
+    },
+    {
+      "name": "control/variants/blur_1_0/predictions.csv",
+      "sha256": "fde72a823d693ac63f39ecc30ad5a8e839f9b62cc223025b02b95b9b72172e9b",
+      "size_bytes": 1511841
+    },
+    {
+      "name": "control/variants/blur_2_0/leaf_confusion_matrix.png",
+      "sha256": "149fa67e6cd61971905f6d98efccdbf647246bf2ae8e10bef107c45a10266815",
+      "size_bytes": 190426
+    },
+    {
+      "name": "control/variants/blur_2_0/metrics.json",
+      "sha256": "d9cb0142db8f87fa748e4fb9d501a7af4a34161c79605205f81d259294e76318",
+      "size_bytes": 13487
+    },
+    {
+      "name": "control/variants/blur_2_0/predictions.csv",
+      "sha256": "5d28542f437de5640fcc5e8b60ef05e4dde5ba11ee4c85c3143035888a2e894b",
+      "size_bytes": 1595255
+    },
+    {
+      "name": "control/variants/brightness_0_45/leaf_confusion_matrix.png",
+      "sha256": "e48d2bee31dd3410b2611e270dd30543f3377790e76d2bbef5be1af6d9599baa",
+      "size_bytes": 185389
+    },
+    {
+      "name": "control/variants/brightness_0_45/metrics.json",
+      "sha256": "927ce09a3ca132e15976edb1e110e8317544cfeb07abe8d3df3cb09e39a4e7d6",
+      "size_bytes": 13471
+    },
+    {
+      "name": "control/variants/brightness_0_45/predictions.csv",
+      "sha256": "46e63bfd0f357a4593ddb8e2adf91400d5169c41d255d5045f2da0ecd73bfe14",
+      "size_bytes": 1552333
+    },
+    {
+      "name": "control/variants/brightness_0_65/leaf_confusion_matrix.png",
+      "sha256": "32bac3bd529031de11dbb1a68942ba2b3f2ec7a5663092cf2abc697c84c2130d",
+      "size_bytes": 173358
+    },
+    {
+      "name": "control/variants/brightness_0_65/metrics.json",
+      "sha256": "2fd8e11edac97133634a2b2f797bc78719f2114f394ef01213633edb2e647630",
+      "size_bytes": 13293
+    },
+    {
+      "name": "control/variants/brightness_0_65/predictions.csv",
+      "sha256": "9cc05fa4112dddd7b4613f70a71545ff7594590c082fb54ce23253bb1968975c",
+      "size_bytes": 1492907
+    },
+    {
+      "name": "control/variants/brightness_0_85/leaf_confusion_matrix.png",
+      "sha256": "fdfac7d324aa98ed492d7c768ace8d60e1b2c13abba02056aed1fcb5ae4185ea",
+      "size_bytes": 166175
+    },
+    {
+      "name": "control/variants/brightness_0_85/metrics.json",
+      "sha256": "562346bc0f9fbe232043462f7739584bc739a752d5424642b509735f48c2a82a",
+      "size_bytes": 12907
+    },
+    {
+      "name": "control/variants/brightness_0_85/predictions.csv",
+      "sha256": "423eea41179418494f4d86c9ec4ff17b628828d93ce7e6e7490fd6cd390dd8d3",
+      "size_bytes": 1458678
+    },
+    {
+      "name": "control/variants/clean/leaf_confusion_matrix.png",
+      "sha256": "224cc6be31636a3becef7b2097c6946f6be708b65664478fd3b5d54400a9ee0c",
+      "size_bytes": 161533
+    },
+    {
+      "name": "control/variants/clean/metrics.json",
+      "sha256": "c1a2460862ff77ddd1016d7182efc04edf9acf7333c1e0cb093ee32aee38e2b5",
+      "size_bytes": 12582
+    },
+    {
+      "name": "control/variants/clean/predictions.csv",
+      "sha256": "9070197ce938be010de3122633d89da3e23d3b56259b80da1c8bbc96e84500ab",
+      "size_bytes": 1446260
+    },
+    {
+      "name": "control/variants/jpeg_15/leaf_confusion_matrix.png",
+      "sha256": "8a71308575ffc70b955ecc04fb7e36f36f2137b5daca9ccd722ce4d1eeb1e5cc",
+      "size_bytes": 188411
+    },
+    {
+      "name": "control/variants/jpeg_15/metrics.json",
+      "sha256": "7a754f9c5151e92d854f4d76483fc5e167d83f0f341d88f8cc27df4a49aebf1d",
+      "size_bytes": 13522
+    },
+    {
+      "name": "control/variants/jpeg_15/predictions.csv",
+      "sha256": "2210e65b1d9db47c7507d565d18c26d101aa4e8b74771123ed127d4630dd6e42",
+      "size_bytes": 1610376
+    },
+    {
+      "name": "control/variants/jpeg_40/leaf_confusion_matrix.png",
+      "sha256": "6fb006675341dc7d1a2b92e25d4c6091dca7d940278f53e6fdb15b62f51b5c17",
+      "size_bytes": 174704
+    },
+    {
+      "name": "control/variants/jpeg_40/metrics.json",
+      "sha256": "9e9e30d5709920677cae6466b016b79af27644da27ac9059a208fd8dcbdb0610",
+      "size_bytes": 13281
+    },
+    {
+      "name": "control/variants/jpeg_40/predictions.csv",
+      "sha256": "f4800a1c218a89e4003dd8c097df0ecb9d84c53a90383d47da5a7a0dec78102b",
+      "size_bytes": 1537106
+    },
+    {
+      "name": "control/variants/jpeg_70/leaf_confusion_matrix.png",
+      "sha256": "176b3fbab317f6984a00b69b47838b7c94bfe9791ad61be27af31b6f25f78a78",
+      "size_bytes": 168101
+    },
+    {
+      "name": "control/variants/jpeg_70/metrics.json",
+      "sha256": "6e7edab00ee24ce9e6a6651d3950d5c7bed6cdd2e1af5e03ff1e1395e43a002d",
+      "size_bytes": 13128
+    },
+    {
+      "name": "control/variants/jpeg_70/predictions.csv",
+      "sha256": "e76a34f7de0d99f745e89e5450cfb9a61f374ddfe53a2c7343cd0bf06338e05c",
+      "size_bytes": 1495711
+    },
+    {
+      "name": "control/variants/resolution_112/leaf_confusion_matrix.png",
+      "sha256": "e82a33edfee4286cf56bdcdce4a8edfcfbd83169747d0a5251de329e7bb767a3",
+      "size_bytes": 175271
+    },
+    {
+      "name": "control/variants/resolution_112/metrics.json",
+      "sha256": "115480db509e61eed3f24df8eb913ab66213b86da2d7c8638d3ba05dab2f2377",
+      "size_bytes": 13279
+    },
+    {
+      "name": "control/variants/resolution_112/predictions.csv",
+      "sha256": "2197c5723061c5015fb8c09c20ba2e74c33a86f670aeb820359f5ac70b0bc1c2",
+      "size_bytes": 1534899
+    },
+    {
+      "name": "control/variants/resolution_160/leaf_confusion_matrix.png",
+      "sha256": "2329ac64379a7f5c2409ea39d15df011b12c33e28fbbe6f6559c200b5b442d67",
+      "size_bytes": 169662
+    },
+    {
+      "name": "control/variants/resolution_160/metrics.json",
+      "sha256": "88f60baffd16a43d09f85e51e62747ce8f92ca873c1c5685d06b2b3e0abd7269",
+      "size_bytes": 13105
+    },
+    {
+      "name": "control/variants/resolution_160/predictions.csv",
+      "sha256": "9579aa8eb0ce4761faee47e5d6271f81c7a9e6e8842b9da92e6dae441429f205",
+      "size_bytes": 1497785
+    },
+    {
+      "name": "control/variants/resolution_64/leaf_confusion_matrix.png",
+      "sha256": "9505349079f4c4b1f060a5cce55f437c0571a5c500caffa1892d4bb1bda61458",
+      "size_bytes": 193977
+    },
+    {
+      "name": "control/variants/resolution_64/metrics.json",
+      "sha256": "f0bd5c06fe1b2dde2a55b70c52252be076b3bba30bd4dc44b3e3bebafe60e4a2",
+      "size_bytes": 13540
+    },
+    {
+      "name": "control/variants/resolution_64/predictions.csv",
+      "sha256": "45a731c4458a77a9c22af618e5147697aea9dc391e1072ec5327ebe4674f1e58",
+      "size_bytes": 1602241
+    },
+    {
+      "name": "control/variants/saturation_0_0/leaf_confusion_matrix.png",
+      "sha256": "63d5742d67052071c0182ea8faebea766dac6a68536da1d68863aa8033ceb1d7",
+      "size_bytes": 201423
+    },
+    {
+      "name": "control/variants/saturation_0_0/metrics.json",
+      "sha256": "b55f4a7cf9355a1a1c752e03bc84f2868e63c7a91159d074f1756b045cb3f299",
+      "size_bytes": 13510
+    },
+    {
+      "name": "control/variants/saturation_0_0/predictions.csv",
+      "sha256": "789169edccafe428cabd7ae75547d0d6a3564e89c41bbbb7c5745c5c3337d164",
+      "size_bytes": 1596065
+    },
+    {
+      "name": "control/variants/saturation_0_4/leaf_confusion_matrix.png",
+      "sha256": "e93d07ec70643c70ee2529c273a4b2d10b306817d5de38e676938f674394f09f",
+      "size_bytes": 178763
+    },
+    {
+      "name": "control/variants/saturation_0_4/metrics.json",
+      "sha256": "87f7b3ad580673fcafdb698c59d3e86eb5103ebb17c152363c5e05400244f331",
+      "size_bytes": 13373
+    },
+    {
+      "name": "control/variants/saturation_0_4/predictions.csv",
+      "sha256": "52c282b2cf1127ce1c750e805709e8f9a223ead53de9ec9646693f0eed6e4a5c",
+      "size_bytes": 1516702
+    },
+    {
+      "name": "control/variants/saturation_0_7/leaf_confusion_matrix.png",
+      "sha256": "9dddd4455ef2394f1798aaae3873abe9ba14b5eddc5e719435b2ad0f4193a7b0",
+      "size_bytes": 165383
+    },
+    {
+      "name": "control/variants/saturation_0_7/metrics.json",
+      "sha256": "555d36f6179916e777a590e31d158d600f91ef327cf223d0a4b3e741116c79fa",
+      "size_bytes": 13008
+    },
+    {
+      "name": "control/variants/saturation_0_7/predictions.csv",
+      "sha256": "c09939bb2040aec3549f67d9991931a2582e944553cb22f1a1ad8147b2c81e7d",
+      "size_bytes": 1459784
+    },
+    {
+      "name": "review_index.csv",
+      "sha256": "ddcf2d4629ee66b3fc4cdbe439d722f7fcc394d335637477213acc8746fecc8b",
+      "size_bytes": 14759
+    },
+    {
+      "name": "run_contract.json",
+      "sha256": "9df114e20a60a2aa1e27435e9ef0486887cbb577a518f4cd3f290173d96b03f7",
+      "size_bytes": 4630
+    },
+    {
+      "name": "stain/chunks/blur_0_5/000000_001500.npz",
+      "sha256": "8996c0b487e8e79b6caa441b26711652d2ed43936f04aa1c8c272ed11faf439e",
+      "size_bytes": 146917
+    },
+    {
+      "name": "stain/chunks/blur_0_5/001500_003000.npz",
+      "sha256": "a4098471f0311bdc76085c3d2b1368164a554aedf7719e21edfcf6eace448d44",
+      "size_bytes": 143200
+    },
+    {
+      "name": "stain/chunks/blur_0_5/003000_004500.npz",
+      "sha256": "7b280ddc30c8e2ee87954b67068f4b38f5de4f6b16e40fe946ad1c346ca70f06",
+      "size_bytes": 150176
+    },
+    {
+      "name": "stain/chunks/blur_0_5/004500_006000.npz",
+      "sha256": "523b111397d9215cc08411121aa6a672c911a5dfc77df6905897722a6372e96e",
+      "size_bytes": 150192
+    },
+    {
+      "name": "stain/chunks/blur_0_5/006000_007500.npz",
+      "sha256": "b35245a98809854e412a459bc13197bae7bd6a46e07b1a0909763aa47f3905ca",
+      "size_bytes": 148138
+    },
+    {
+      "name": "stain/chunks/blur_0_5/007500_009000.npz",
+      "sha256": "525a4e8e2218c6887358b66a3447ca16dd47e263cd2d6de6b1b629f0112f6e8f",
+      "size_bytes": 150567
+    },
+    {
+      "name": "stain/chunks/blur_0_5/009000_010500.npz",
+      "sha256": "cd92664a829a4e9b4dc83e335110e8aebf750d2c8a96ee6a68e905a137c949df",
+      "size_bytes": 136165
+    },
+    {
+      "name": "stain/chunks/blur_0_5/010500_012000.npz",
+      "sha256": "d3f184bca4b4e4d6815131c91a28cb299a1fbf3ca6e275836c888aef86a1212c",
+      "size_bytes": 145331
+    },
+    {
+      "name": "stain/chunks/blur_0_5/012000_013500.npz",
+      "sha256": "4f55dfd67a5b85ab650d91d7f664e531cfbc204c1bb47078b5aaa87b4378ed78",
+      "size_bytes": 138988
+    },
+    {
+      "name": "stain/chunks/blur_0_5/013500_015000.npz",
+      "sha256": "ea2b26d8e21b8a39245e2f13f1057df5700f33ef626633b155ad5ce5699a845a",
+      "size_bytes": 141832
+    },
+    {
+      "name": "stain/chunks/blur_0_5/015000_016500.npz",
+      "sha256": "42b4241b57d8fe90cff38a0c974556bb4bbabbc1275f44a0250dd8f3e0a57a77",
+      "size_bytes": 147607
+    },
+    {
+      "name": "stain/chunks/blur_0_5/016500_018000.npz",
+      "sha256": "3d365e0ede1ec4dea3d4142c5db51bf8aec486aa04df894caceccdbea8bfa5c1",
+      "size_bytes": 151530
+    },
+    {
+      "name": "stain/chunks/blur_0_5/018000_019500.npz",
+      "sha256": "a639420ce232143f28e3f65625bf468610bec39607a91d44e877c2367c04e06c",
+      "size_bytes": 151161
+    },
+    {
+      "name": "stain/chunks/blur_1_0/000000_001500.npz",
+      "sha256": "76139b7dca3c789c5d2b7388c8894bbd3465d661a8a28ddf33c71c908dc9ac74",
+      "size_bytes": 149157
+    },
+    {
+      "name": "stain/chunks/blur_1_0/001500_003000.npz",
+      "sha256": "f10956412d5d22eef565cc2851f9e069da1c7e1088c3a484e07f954ac0aef41f",
+      "size_bytes": 142688
+    },
+    {
+      "name": "stain/chunks/blur_1_0/003000_004500.npz",
+      "sha256": "c53f7dde153dd2440c3902331e39ea278286a0f3814a66a6a8db08b4691b13b2",
+      "size_bytes": 151189
+    },
+    {
+      "name": "stain/chunks/blur_1_0/004500_006000.npz",
+      "sha256": "bc9ee4da16fc673b9442d45f0243fbb1ca4e7e01459371bb1dd84799b3dc41a0",
+      "size_bytes": 151990
+    },
+    {
+      "name": "stain/chunks/blur_1_0/006000_007500.npz",
+      "sha256": "f7cdca12191b5deae0913b31f75a4a19cac9439cae3f6da8f6e4bc1525d6f6a5",
+      "size_bytes": 147338
+    },
+    {
+      "name": "stain/chunks/blur_1_0/007500_009000.npz",
+      "sha256": "3b893f0cca38a64d98576c07efe50b0bc56d7cb13db694b3d17de41cb11a15f5",
+      "size_bytes": 151739
+    },
+    {
+      "name": "stain/chunks/blur_1_0/009000_010500.npz",
+      "sha256": "309893082751c49b69116bc93ed5e1a4d25b99a5d922cc94fcbc3e261d381249",
+      "size_bytes": 139960
+    },
+    {
+      "name": "stain/chunks/blur_1_0/010500_012000.npz",
+      "sha256": "224079fec7cd57a5c08b24a9464129ad64529951d11ba1ca564a1594c53dbf70",
+      "size_bytes": 151576
+    },
+    {
+      "name": "stain/chunks/blur_1_0/012000_013500.npz",
+      "sha256": "2293850cb1abab75e891a246b00838c6dfbc36b7e79818e7c7ad91349d47b2e1",
+      "size_bytes": 145108
+    },
+    {
+      "name": "stain/chunks/blur_1_0/013500_015000.npz",
+      "sha256": "9efc9700f9c756dbe510d498e750d8ccdfa1e64faf5c24b6b547809986a1e3ef",
+      "size_bytes": 143771
+    },
+    {
+      "name": "stain/chunks/blur_1_0/015000_016500.npz",
+      "sha256": "a1a5f2bf5c04cc4a8806729e10538daed9b30a3e95bbcd39ac28c66da930f3b1",
+      "size_bytes": 148543
+    },
+    {
+      "name": "stain/chunks/blur_1_0/016500_018000.npz",
+      "sha256": "003ea7696b582ef8b73d08bbf74b5c4f7a050eef086a1da74fcb37fa66a0d5d6",
+      "size_bytes": 152626
+    },
+    {
+      "name": "stain/chunks/blur_1_0/018000_019500.npz",
+      "sha256": "9ca4dd39bd0a08be0cc711e50cc3740d7f4d8887856e46c95b7f47c9c62a9f6b",
+      "size_bytes": 151936
+    },
+    {
+      "name": "stain/chunks/blur_2_0/000000_001500.npz",
+      "sha256": "d359cda058c21f9a08116e51c0211037a9793486bf26f103b4b64aa226d45e2d",
+      "size_bytes": 151777
+    },
+    {
+      "name": "stain/chunks/blur_2_0/001500_003000.npz",
+      "sha256": "1fa525b2664c31af07202755167d029bf97cb77429ec37d04b4861cf6c038607",
+      "size_bytes": 145465
+    },
+    {
+      "name": "stain/chunks/blur_2_0/003000_004500.npz",
+      "sha256": "e7133abd0664786596f22f8d3ff3ec66ee9fec1b4ebf4b64e56fa0375fb6d04b",
+      "size_bytes": 152091
+    },
+    {
+      "name": "stain/chunks/blur_2_0/004500_006000.npz",
+      "sha256": "c970868930cdfc779a6ee2c7c16df2fc03d903b3a0ad4f9c083100cae5de0063",
+      "size_bytes": 152450
+    },
+    {
+      "name": "stain/chunks/blur_2_0/006000_007500.npz",
+      "sha256": "b340b2811b9e4881ff54bee9a8abac875853e40640cc28b504b24f5d03c18808",
+      "size_bytes": 148922
+    },
+    {
+      "name": "stain/chunks/blur_2_0/007500_009000.npz",
+      "sha256": "840da390f023ba2aa8f0fe2f10057dbec2f68a78e4c0cb04327b7637f8581890",
+      "size_bytes": 153551
+    },
+    {
+      "name": "stain/chunks/blur_2_0/009000_010500.npz",
+      "sha256": "3fcde5e5452ab61db486b1ca19781fada18452a4f0ac3e17f6538d221ebec933",
+      "size_bytes": 146255
+    },
+    {
+      "name": "stain/chunks/blur_2_0/010500_012000.npz",
+      "sha256": "d8cd687306a971db25102d12b697e32d55c783e7459f7f093f77ac32084c022c",
+      "size_bytes": 152755
+    },
+    {
+      "name": "stain/chunks/blur_2_0/012000_013500.npz",
+      "sha256": "1317b0c522550a5749009f7e6f13f3729932e20108bd9c5e83f1dc766beeceb8",
+      "size_bytes": 146840
+    },
+    {
+      "name": "stain/chunks/blur_2_0/013500_015000.npz",
+      "sha256": "4e02a8b53c479e2278df2f5255323fe8a73d95ea4b7953037635705d5119fd41",
+      "size_bytes": 145681
+    },
+    {
+      "name": "stain/chunks/blur_2_0/015000_016500.npz",
+      "sha256": "f7cb6dd0fec61ca3ed990e9a634e7da52ceb436464a2318f40c1a0e68d22c2d3",
+      "size_bytes": 149672
+    },
+    {
+      "name": "stain/chunks/blur_2_0/016500_018000.npz",
+      "sha256": "e946ab187ea2b11ee860cb03def1b641c671c5cfa287b9937e7071b76f91b98b",
+      "size_bytes": 153168
+    },
+    {
+      "name": "stain/chunks/blur_2_0/018000_019500.npz",
+      "sha256": "a56eea81ad49cf6940c000de4ed3de96671e629b526e269c12e5d6c19c2e041d",
+      "size_bytes": 152710
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/000000_001500.npz",
+      "sha256": "fa322b2e5f51926aede9e03fc68682f77403ebbe500fbebcd56e636dfa3aa823",
+      "size_bytes": 151871
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/001500_003000.npz",
+      "sha256": "cab0592694faf3354ab27addc3099e3f93bb7f505eafa4d5c84d8b652a8f5808",
+      "size_bytes": 146693
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/003000_004500.npz",
+      "sha256": "5b2e9885c7c8f10f48390bae6cff184ae43e8531fd7f9a0ffe063f3336a86e7e",
+      "size_bytes": 150932
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/004500_006000.npz",
+      "sha256": "7088a72989717ed6ccb9d0160448bd30c594582e0eb99c99c7ebd99b0872e781",
+      "size_bytes": 151895
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/006000_007500.npz",
+      "sha256": "2394a8e17c429007d4672f12027f5dd382fd1a03cb6e2a2cd2a18b906ca72267",
+      "size_bytes": 149700
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/007500_009000.npz",
+      "sha256": "1950d1917be786ee0d6f2dcde3f85130218d1f1372a35f8a00dfae49a82ae348",
+      "size_bytes": 152490
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/009000_010500.npz",
+      "sha256": "b9610b6f940e0fae0c76e2b93f740307a765269f5cf03f28191e6c471d62f148",
+      "size_bytes": 130713
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/010500_012000.npz",
+      "sha256": "0bba56cf068e77a9f8d4d5bfa0931119d3afc58513592bb019d47e8b4fb7daa9",
+      "size_bytes": 150306
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/012000_013500.npz",
+      "sha256": "2f5364cebeb3adb00b33f9822a5e3b009011c648a0e2a31d62eebff36bbfa006",
+      "size_bytes": 147941
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/013500_015000.npz",
+      "sha256": "bea586dca4fc75d8e78310508e51c4383eb3e1abe44e05c5c4ef164d7d99985d",
+      "size_bytes": 140452
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/015000_016500.npz",
+      "sha256": "f0b6bdd0a0d8a7d7551d9768701ec99d041a4d918984beda6d424ef121a9143e",
+      "size_bytes": 149169
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/016500_018000.npz",
+      "sha256": "e5d3fcbbeff3f1b67c020870d99d86d9a0fd6ed4fb5e31f9d728b86f6d44f3ad",
+      "size_bytes": 152740
+    },
+    {
+      "name": "stain/chunks/brightness_0_45/018000_019500.npz",
+      "sha256": "8aa8072358a8d82b85dbe7a7b0a76b93e109b005a5d8d5d3d627fe58ebc18e88",
+      "size_bytes": 151959
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/000000_001500.npz",
+      "sha256": "414430bd267c8be093e183c96ac721a9ab2b7b9aa17d13172aebfd0959e90240",
+      "size_bytes": 149398
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/001500_003000.npz",
+      "sha256": "29a3eed7c89db4e26a38bf16c55061fbd3e0cb37c31d420998a8396522c6b2e2",
+      "size_bytes": 143017
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/003000_004500.npz",
+      "sha256": "4eae8c3011f98419430502b2530543c1fb2e9c77ec9fcfda3bdcb223bbf0510f",
+      "size_bytes": 150485
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/004500_006000.npz",
+      "sha256": "7a85a12f488144bbfa5432558076121595845edcd7a45e5716be550c262c6f44",
+      "size_bytes": 151010
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/006000_007500.npz",
+      "sha256": "abcbe7d83ec0d0437f48ac9e6326341a403efe64a8408038676d1e48c3ed8130",
+      "size_bytes": 148545
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/007500_009000.npz",
+      "sha256": "ac944bb16f2e399b2f0971fd818d84b351ef714ffc7acb918c2a0109e3300128",
+      "size_bytes": 151736
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/009000_010500.npz",
+      "sha256": "f70b3870f86da53c2f44792757914bfe41cef16ba2814e184b75cb39a2f6bb3a",
+      "size_bytes": 127912
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/010500_012000.npz",
+      "sha256": "1f88b36f3820447c9b6a9ec2fd0135036f75c10221dd8c59b776db32e11e24a8",
+      "size_bytes": 147794
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/012000_013500.npz",
+      "sha256": "0f580d6400e77ba6858ef0c60a966ba2b6af7d1fa18d9fd60f2c10c5fff8cdef",
+      "size_bytes": 147243
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/013500_015000.npz",
+      "sha256": "971e938707a1204c3a709452ca1c20671124eb5e929d27f246960157f232845b",
+      "size_bytes": 138831
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/015000_016500.npz",
+      "sha256": "b273522f155b2ffebd9486e75b9be2fb01aa555493ceda8e086766fdca6b3b1d",
+      "size_bytes": 148170
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/016500_018000.npz",
+      "sha256": "0e0609d8e1c2ea638ab2a2d871faf174873889bf407990e8ca9fde742aa5a8f8",
+      "size_bytes": 151905
+    },
+    {
+      "name": "stain/chunks/brightness_0_65/018000_019500.npz",
+      "sha256": "449575f0479553172a930ee1181574a82e67372c99cfcd2f6e75fad240a7f633",
+      "size_bytes": 151298
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/000000_001500.npz",
+      "sha256": "0cb5d338c0980fa11b4d86993da87cd3604bfaa38a5607af8130a0a2ffaea9ba",
+      "size_bytes": 147811
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/001500_003000.npz",
+      "sha256": "48eac654b4f9fff2f7983b3507984f29cfd1ac3c428f08ab4900d4656eba939b",
+      "size_bytes": 141730
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/003000_004500.npz",
+      "sha256": "919bfa96bbfed3e3dd96989f5789bf3139a9e5ab21f8e5785dca33e5e8c547b1",
+      "size_bytes": 150004
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/004500_006000.npz",
+      "sha256": "06950388547b66c222e5ea80a102d194f70adef7f9379e4d406982c52db3dbd3",
+      "size_bytes": 150261
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/006000_007500.npz",
+      "sha256": "3729e8ce4383b1b23707f03a0babf2ab40c00ca53152defd1f2fc65cd41b24d0",
+      "size_bytes": 148615
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/007500_009000.npz",
+      "sha256": "351a5c0160fd393893e813ca32caf81832c1a68225974f0e0cda2649abdfa7a5",
+      "size_bytes": 151100
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/009000_010500.npz",
+      "sha256": "79f07380111f7dc59df53a1f4c1e933a1203e9fa1b03640f99ac2c6110931410",
+      "size_bytes": 130830
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/010500_012000.npz",
+      "sha256": "8d96e3e4403367d279ab18899cbabe3d2166c419b10a20609f8ecce93f89fa80",
+      "size_bytes": 144229
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/012000_013500.npz",
+      "sha256": "4aaabbfe6675fbf4f8a740e8d50e8cd7b3cb165f6433862ddf61b937fbecc6cd",
+      "size_bytes": 145453
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/013500_015000.npz",
+      "sha256": "57fda0bbb9eed553f73786bcea944cd65b7f4c1159b47189607310a06e912711",
+      "size_bytes": 138526
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/015000_016500.npz",
+      "sha256": "96ee531a56b8562a18c59c14991ef9abf62ef69650aceaeb01353b5dafd5e8a0",
+      "size_bytes": 147902
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/016500_018000.npz",
+      "sha256": "9adf8e6d7d604e552db85afb615e6958634dabdd6c61542862c4d7537cf28059",
+      "size_bytes": 151095
+    },
+    {
+      "name": "stain/chunks/brightness_0_85/018000_019500.npz",
+      "sha256": "1e5f4bf0e167170c4ed0799d74913515b904613a92b8bab8a50ea9d5b7dd2440",
+      "size_bytes": 151148
+    },
+    {
+      "name": "stain/chunks/clean/000000_001500.npz",
+      "sha256": "25fce122171a7e144c5c98013a524b6bd1f28003cf7cc97e07dcdf1a67a23bfc",
+      "size_bytes": 146458
+    },
+    {
+      "name": "stain/chunks/clean/001500_003000.npz",
+      "sha256": "c1e63a049c83ac4215b93fe17e31ba53b892d20724fba1fd1d37a5ca504d5c53",
+      "size_bytes": 143501
+    },
+    {
+      "name": "stain/chunks/clean/003000_004500.npz",
+      "sha256": "4d9edcc0e4b2754869812f154044de4ce1322224fbc729fce6b6e3ddc5ecd9e5",
+      "size_bytes": 149331
+    },
+    {
+      "name": "stain/chunks/clean/004500_006000.npz",
+      "sha256": "3726959e45f5a7e9072bb70119cf83d008b67c61866b1aba6efdf15fb5b7c77d",
+      "size_bytes": 149812
+    },
+    {
+      "name": "stain/chunks/clean/006000_007500.npz",
+      "sha256": "3953a47c47b31d490d17ca6a4e6df145ba078e2acb09473aefaa8993b81f14fd",
+      "size_bytes": 149047
+    },
+    {
+      "name": "stain/chunks/clean/007500_009000.npz",
+      "sha256": "e761daf6219bf8cd745ccf1094d0c38aebac6b54f5c7883d8b3b6bdf5cfabf1a",
+      "size_bytes": 150302
+    },
+    {
+      "name": "stain/chunks/clean/009000_010500.npz",
+      "sha256": "0be53caba6860c1cacefde16f00310d3b059ca6bce3cdc374b077c25fb205a02",
+      "size_bytes": 135807
+    },
+    {
+      "name": "stain/chunks/clean/010500_012000.npz",
+      "sha256": "f1f22be9dd0759550d92d378d979be2afeee9017627e4e9c191b46a0c2198964",
+      "size_bytes": 141026
+    },
+    {
+      "name": "stain/chunks/clean/012000_013500.npz",
+      "sha256": "c9f2aacaa94d0bd93f85b890931987e3d6fa72bffd127e4700677c48c6fe7a32",
+      "size_bytes": 134316
+    },
+    {
+      "name": "stain/chunks/clean/013500_015000.npz",
+      "sha256": "ed0357cceef353a64246611609215458382afb13007e0b74bc92017b64f7d01a",
+      "size_bytes": 139505
+    },
+    {
+      "name": "stain/chunks/clean/015000_016500.npz",
+      "sha256": "cc862c98b8bf1407b91767b34dee9a26bb0e9aec9349a35bf58ed6f284ccdc7d",
+      "size_bytes": 147870
+    },
+    {
+      "name": "stain/chunks/clean/016500_018000.npz",
+      "sha256": "d27c56f191fa18bdb2f024f8b4193c570724a8ca2b0f762589b5e968442e116f",
+      "size_bytes": 150704
+    },
+    {
+      "name": "stain/chunks/clean/018000_019500.npz",
+      "sha256": "fa3a10a34cae83d5b59e9774445be177963827bc45880fabdd82e293f34db3aa",
+      "size_bytes": 151121
+    },
+    {
+      "name": "stain/chunks/jpeg_15/000000_001500.npz",
+      "sha256": "56d90fb3af8082eef695de95cfccb31dae44c2e773437eba2178e85cdbd231b6",
+      "size_bytes": 146530
+    },
+    {
+      "name": "stain/chunks/jpeg_15/001500_003000.npz",
+      "sha256": "6d0e739a14ed37bfaed9695f5d4783a016275daf59d5cdb0a9dc64d16462562c",
+      "size_bytes": 150559
+    },
+    {
+      "name": "stain/chunks/jpeg_15/003000_004500.npz",
+      "sha256": "4c679cc40a89e7c7534ecc342f4589affa66fc509b55cba439e173fae49f5dc9",
+      "size_bytes": 151535
+    },
+    {
+      "name": "stain/chunks/jpeg_15/004500_006000.npz",
+      "sha256": "20baa4c97e5b3d4bced93632f5d3f617d13d43fe1263d8c61158db9bf9251bad",
+      "size_bytes": 150874
+    },
+    {
+      "name": "stain/chunks/jpeg_15/006000_007500.npz",
+      "sha256": "05e80f6025d1fb1167a8dc6cd27d8db795abe3d645795836b1a5c6fa03bd8b8b",
+      "size_bytes": 151760
+    },
+    {
+      "name": "stain/chunks/jpeg_15/007500_009000.npz",
+      "sha256": "a711fc6c9baa017472f7df7fc722bd652fa17c00f4d7d4ac603632e36ce22eed",
+      "size_bytes": 154050
+    },
+    {
+      "name": "stain/chunks/jpeg_15/009000_010500.npz",
+      "sha256": "bc8ee490d1f0c1b5d4c71ac97d0534947fd0c70d47b86cb1a52c1e143818bcf3",
+      "size_bytes": 153174
+    },
+    {
+      "name": "stain/chunks/jpeg_15/010500_012000.npz",
+      "sha256": "4c3ee80cc4700ad9c05a61b3ae64d5ced392fbf7cadf04dcab118c67c0e40478",
+      "size_bytes": 150336
+    },
+    {
+      "name": "stain/chunks/jpeg_15/012000_013500.npz",
+      "sha256": "bd5143126ad342da2a4134bb07890e56f183bec8d941ec788775e6c38a5f04d3",
+      "size_bytes": 146141
+    },
+    {
+      "name": "stain/chunks/jpeg_15/013500_015000.npz",
+      "sha256": "1a7fa07e814d9a0536540c09e4a2b483b0c226785fb89cfeb43b900483142b2e",
+      "size_bytes": 147395
+    },
+    {
+      "name": "stain/chunks/jpeg_15/015000_016500.npz",
+      "sha256": "f4cc86a4dd9e05cef1a5e7d91ab3d0dc728178db6dec171c1ec4a609da72788e",
+      "size_bytes": 149862
+    },
+    {
+      "name": "stain/chunks/jpeg_15/016500_018000.npz",
+      "sha256": "b077777a09af77719cb2ef8b11faa1dd03d38e22e51661d20ca54997d1b09f2c",
+      "size_bytes": 153373
+    },
+    {
+      "name": "stain/chunks/jpeg_15/018000_019500.npz",
+      "sha256": "4fb19917d84ae91c62ddab12a0ec7714290093adffd0517bbe1866907ec3a401",
+      "size_bytes": 152042
+    },
+    {
+      "name": "stain/chunks/jpeg_40/000000_001500.npz",
+      "sha256": "7533d78cd1941bdd54c8005f7a2dc7dd27d8a667451ff96b64fb1e924b30a246",
+      "size_bytes": 147104
+    },
+    {
+      "name": "stain/chunks/jpeg_40/001500_003000.npz",
+      "sha256": "5584932f6dcad6985538b256d480ee9f689c28a38712b94903647b76423d96fd",
+      "size_bytes": 144609
+    },
+    {
+      "name": "stain/chunks/jpeg_40/003000_004500.npz",
+      "sha256": "0449928764b163185754410dfc8ffe14aafbd91ef353ada22ab6dd9087e15249",
+      "size_bytes": 147995
+    },
+    {
+      "name": "stain/chunks/jpeg_40/004500_006000.npz",
+      "sha256": "3cd53aa4df8df4b611186127e5029925f20d9e1e24e5eb5ddea5216e5e78fbce",
+      "size_bytes": 150860
+    },
+    {
+      "name": "stain/chunks/jpeg_40/006000_007500.npz",
+      "sha256": "440ec03986ed855faed1dee3c9450902b8b493c7b8dd9fc59bccf5b5bbac3a19",
+      "size_bytes": 148396
+    },
+    {
+      "name": "stain/chunks/jpeg_40/007500_009000.npz",
+      "sha256": "7fbb0a5a5c08e114f6aaece6e5da21174886f583991d65d2e6b3a4d8eafa469e",
+      "size_bytes": 152802
+    },
+    {
+      "name": "stain/chunks/jpeg_40/009000_010500.npz",
+      "sha256": "e3c8f234b317ebb89b4733eb8f793fdc406b3771d0caff71c0bdca80fb50cf5a",
+      "size_bytes": 148689
+    },
+    {
+      "name": "stain/chunks/jpeg_40/010500_012000.npz",
+      "sha256": "a0f1fbbe775b8a77dc3606098669dd51de8951e87611e47f02c4912aa813b594",
+      "size_bytes": 148670
+    },
+    {
+      "name": "stain/chunks/jpeg_40/012000_013500.npz",
+      "sha256": "c2f7c8e7525b0cbf811ee97bac49a712540182bedd93f7e3a06ba1e3dfcc9024",
+      "size_bytes": 142679
+    },
+    {
+      "name": "stain/chunks/jpeg_40/013500_015000.npz",
+      "sha256": "814ab3469665a3fd8563fe00288f322ee662008c99fd255cc2d841976436c31e",
+      "size_bytes": 145994
+    },
+    {
+      "name": "stain/chunks/jpeg_40/015000_016500.npz",
+      "sha256": "912a4a7096c0d7ef9bc4698fd736f825bf5465bad6eae6804f863b5f2edf5e15",
+      "size_bytes": 149107
+    },
+    {
+      "name": "stain/chunks/jpeg_40/016500_018000.npz",
+      "sha256": "d4425862ed7401b8101d6cce736a3d182ddad86ef3a2900520b7d77cfa479fd6",
+      "size_bytes": 153366
+    },
+    {
+      "name": "stain/chunks/jpeg_40/018000_019500.npz",
+      "sha256": "8763919ef1a297cbe4d43efaf3f7a5ccc0a53a2547634a26668f604d1aebb1b9",
+      "size_bytes": 150807
+    },
+    {
+      "name": "stain/chunks/jpeg_70/000000_001500.npz",
+      "sha256": "6f0d163c6fb97a077c52372cd875522f5854f64e0244d9a020ddf17f18a5e94e",
+      "size_bytes": 147479
+    },
+    {
+      "name": "stain/chunks/jpeg_70/001500_003000.npz",
+      "sha256": "ff602eca6958b50b6dc67bf48e1ec8e843afb576f503a75853e1d8892105f293",
+      "size_bytes": 145986
+    },
+    {
+      "name": "stain/chunks/jpeg_70/003000_004500.npz",
+      "sha256": "18fd72d1a3457eb33f2725fac636f0e615c7690f8656cc7d1e4ea3000effe15e",
+      "size_bytes": 147836
+    },
+    {
+      "name": "stain/chunks/jpeg_70/004500_006000.npz",
+      "sha256": "db62c76c77fdece1add701918931007ad29058e4d6c5596b6ffeac07c54e9007",
+      "size_bytes": 150480
+    },
+    {
+      "name": "stain/chunks/jpeg_70/006000_007500.npz",
+      "sha256": "94f37aeb4a67e888c0fbee2d94da60b06f3d89e94edc93677d8df8cd83ff97c3",
+      "size_bytes": 147829
+    },
+    {
+      "name": "stain/chunks/jpeg_70/007500_009000.npz",
+      "sha256": "04b0f03c588595e650b3d7ea5beb3d4732109c13bef27462f59be6c4ee1cb585",
+      "size_bytes": 151776
+    },
+    {
+      "name": "stain/chunks/jpeg_70/009000_010500.npz",
+      "sha256": "4997f0ed5f49c458c66a5fcaf8ab0208a5067bc34220899076166a75ee4dafd6",
+      "size_bytes": 144844
+    },
+    {
+      "name": "stain/chunks/jpeg_70/010500_012000.npz",
+      "sha256": "2e5750907065734c49fb7fdb9822db691ad9a641fe513a8a4e0a728fe5ddf7b2",
+      "size_bytes": 146835
+    },
+    {
+      "name": "stain/chunks/jpeg_70/012000_013500.npz",
+      "sha256": "c53bbae70110efef06408c2bb28fbd86a8011c388e6f92cc6c1b632ced9a29e1",
+      "size_bytes": 140476
+    },
+    {
+      "name": "stain/chunks/jpeg_70/013500_015000.npz",
+      "sha256": "6381fb37199d17a59bee3a0ec9c5808695fe48145761a513fe109747d196a25e",
+      "size_bytes": 145092
+    },
+    {
+      "name": "stain/chunks/jpeg_70/015000_016500.npz",
+      "sha256": "6595c3cf37ad1114cea89acd02ab8ee7a6252f127c17cafe69a9b36af9263000",
+      "size_bytes": 147484
+    },
+    {
+      "name": "stain/chunks/jpeg_70/016500_018000.npz",
+      "sha256": "44f2a7458950766d0084555492d71aebda94547f46aa5036913b04660b7926df",
+      "size_bytes": 152789
+    },
+    {
+      "name": "stain/chunks/jpeg_70/018000_019500.npz",
+      "sha256": "f8a20c77cedaf80c3ae55a90e2b3232c4aba0ac6e02383f360bebcde4208fc89",
+      "size_bytes": 150795
+    },
+    {
+      "name": "stain/chunks/resolution_112/000000_001500.npz",
+      "sha256": "cb8a6efa17d1369ef9a04a1828bd1b459623581cf881b739656f5c0a5960e9eb",
+      "size_bytes": 150241
+    },
+    {
+      "name": "stain/chunks/resolution_112/001500_003000.npz",
+      "sha256": "1558ed2a991a16c87bbc99b3e6ba90ea27f97dd834ed2fc1f7be5ca71fe043fc",
+      "size_bytes": 141862
+    },
+    {
+      "name": "stain/chunks/resolution_112/003000_004500.npz",
+      "sha256": "e851661f33de0b6a267a5b2b28bef930903d977c17586129c342df561d0875d8",
+      "size_bytes": 150751
+    },
+    {
+      "name": "stain/chunks/resolution_112/004500_006000.npz",
+      "sha256": "0a1eac6b62a472d3f926654d6fd22802fda54b154ddd09dc3951dd2ec4baa4db",
+      "size_bytes": 152571
+    },
+    {
+      "name": "stain/chunks/resolution_112/006000_007500.npz",
+      "sha256": "ecaa8322e97f3e59eba553678aee39eac11e5a59704e4d61e6927ad14a756922",
+      "size_bytes": 147808
+    },
+    {
+      "name": "stain/chunks/resolution_112/007500_009000.npz",
+      "sha256": "da83d191c923574bfd4e3a21b9750467958b7de3a3bb6498fc459c2b757a35a8",
+      "size_bytes": 152285
+    },
+    {
+      "name": "stain/chunks/resolution_112/009000_010500.npz",
+      "sha256": "b70b430d60990fef3332e770fcf2c9589576a005924f6acb471c272d4cb1279e",
+      "size_bytes": 142733
+    },
+    {
+      "name": "stain/chunks/resolution_112/010500_012000.npz",
+      "sha256": "dc7a0ecd6bb1d883ef28f6c9f27f3430f92e6f0bb57e5806035dccfc5fa5c4ff",
+      "size_bytes": 152516
+    },
+    {
+      "name": "stain/chunks/resolution_112/012000_013500.npz",
+      "sha256": "b7f0b18ec346df595f69d3ef3899d4f6a3a4927f55e50d3e5c5b9810f85c8a92",
+      "size_bytes": 146378
+    },
+    {
+      "name": "stain/chunks/resolution_112/013500_015000.npz",
+      "sha256": "a52a917b6789fbf645055f184c6dc72f8388cc181f78551a292df62828ddaa87",
+      "size_bytes": 144683
+    },
+    {
+      "name": "stain/chunks/resolution_112/015000_016500.npz",
+      "sha256": "779d60dd6a3b1c9cdbca865d62a712f961e40e26bce7edcc94fc7cb93159766a",
+      "size_bytes": 148784
+    },
+    {
+      "name": "stain/chunks/resolution_112/016500_018000.npz",
+      "sha256": "e637d6871953aa2d8bb523928d9d9c9e99330c68cce2656c6758ebadd03c4173",
+      "size_bytes": 152605
+    },
+    {
+      "name": "stain/chunks/resolution_112/018000_019500.npz",
+      "sha256": "0f41df8301bd08bf2578405fe10a8824ba1054c3192a993ceba3ca2d4d210c5e",
+      "size_bytes": 152200
+    },
+    {
+      "name": "stain/chunks/resolution_160/000000_001500.npz",
+      "sha256": "1b0bb4ffca83a2a6978bd3613e0d351143ab06944df6c3239dd1d2d62af3540a",
+      "size_bytes": 148576
+    },
+    {
+      "name": "stain/chunks/resolution_160/001500_003000.npz",
+      "sha256": "0aef61341c245bf488ddf5a23d33be8158242703c3b8fa0ae0e4ad0c4d22050b",
+      "size_bytes": 141572
+    },
+    {
+      "name": "stain/chunks/resolution_160/003000_004500.npz",
+      "sha256": "c300f5e7c47963e0ef8e542106825861b1893dedbb67265b7218c9f0138c8acc",
+      "size_bytes": 150151
+    },
+    {
+      "name": "stain/chunks/resolution_160/004500_006000.npz",
+      "sha256": "986a280231a4a791d0c8669a41eaaeb9f797cd9968c502e0e66a502e222b3642",
+      "size_bytes": 152153
+    },
+    {
+      "name": "stain/chunks/resolution_160/006000_007500.npz",
+      "sha256": "4c3ecbb4ddb75c88b66778273650e779d9029e8e171447e1d17b0a629b26977e",
+      "size_bytes": 147708
+    },
+    {
+      "name": "stain/chunks/resolution_160/007500_009000.npz",
+      "sha256": "607df3c63f3b3abffcfe30be0e349e667df131cc653d70b4ea45d658e498c2e0",
+      "size_bytes": 151319
+    },
+    {
+      "name": "stain/chunks/resolution_160/009000_010500.npz",
+      "sha256": "cc8618bcac5d7586678fce1324c0875f6f2bf90b839a5d79b40ac353cb3e0b91",
+      "size_bytes": 140321
+    },
+    {
+      "name": "stain/chunks/resolution_160/010500_012000.npz",
+      "sha256": "145b00327dcd24cdf19ade70c0d713093b9b59beb4f3a7321cf3c962baf50568",
+      "size_bytes": 150544
+    },
+    {
+      "name": "stain/chunks/resolution_160/012000_013500.npz",
+      "sha256": "1f011459398b0e058818838b47df0e928c4fbe29505ecffac45f7d36af0a1ff9",
+      "size_bytes": 144101
+    },
+    {
+      "name": "stain/chunks/resolution_160/013500_015000.npz",
+      "sha256": "dca3fc4d77599797c640c7c01049a42ce895103146a3631413320d38c9ebd0dd",
+      "size_bytes": 143427
+    },
+    {
+      "name": "stain/chunks/resolution_160/015000_016500.npz",
+      "sha256": "e20a61ddd03fe5b1966963af49435cbd95a2df3a236e6c2b691bec9532f28ce4",
+      "size_bytes": 148261
+    },
+    {
+      "name": "stain/chunks/resolution_160/016500_018000.npz",
+      "sha256": "7856e9901d3d801ba229937ed62c3544d152d5a62daec96be0216ea0bd2ccf79",
+      "size_bytes": 152412
+    },
+    {
+      "name": "stain/chunks/resolution_160/018000_019500.npz",
+      "sha256": "dfa82f714822ed83bf1745bf936bbdc10a223a57f547964aa4339b9c243374cd",
+      "size_bytes": 151699
+    },
+    {
+      "name": "stain/chunks/resolution_64/000000_001500.npz",
+      "sha256": "3470861019976f860d8968af6567bbcebe3f5c5118c80d7b37f834f18056addd",
+      "size_bytes": 152090
+    },
+    {
+      "name": "stain/chunks/resolution_64/001500_003000.npz",
+      "sha256": "e99c382546e371e378018dd8ebd5a0760bdf0476e627040877d474e735fe6f1d",
+      "size_bytes": 143128
+    },
+    {
+      "name": "stain/chunks/resolution_64/003000_004500.npz",
+      "sha256": "d4ed37b814d8d99059f64fa5bf7e8c0df3175df7fe2a40506b3e122adc588747",
+      "size_bytes": 151270
+    },
+    {
+      "name": "stain/chunks/resolution_64/004500_006000.npz",
+      "sha256": "09b6587c1b1e971990496b60cdf122d37feb8c21a7052d5a3bef9699f149aae4",
+      "size_bytes": 153263
+    },
+    {
+      "name": "stain/chunks/resolution_64/006000_007500.npz",
+      "sha256": "d035480fa021aef06795934a63c946b28803578fc6711a91d8335cd276d7ac5c",
+      "size_bytes": 149236
+    },
+    {
+      "name": "stain/chunks/resolution_64/007500_009000.npz",
+      "sha256": "7ac6879f89161efc41a2b6631c4117de562c9c44a07804624f9297beb2ad59e1",
+      "size_bytes": 153749
+    },
+    {
+      "name": "stain/chunks/resolution_64/009000_010500.npz",
+      "sha256": "e2cea4b8b421fcfa0176f751e2f04564e6e32acc7729a9985c699fd4049c7f22",
+      "size_bytes": 145391
+    },
+    {
+      "name": "stain/chunks/resolution_64/010500_012000.npz",
+      "sha256": "a21c88540a4236cd3e309ad5fe9b8522e95b5d71472f927fc77729d8139b662d",
+      "size_bytes": 153020
+    },
+    {
+      "name": "stain/chunks/resolution_64/012000_013500.npz",
+      "sha256": "183c56f29dd62f9844dc75abe8c6acf16e0c9fe8a325df30eb3a5d043a363154",
+      "size_bytes": 147174
+    },
+    {
+      "name": "stain/chunks/resolution_64/013500_015000.npz",
+      "sha256": "277fdbbf62cce672a2b911b109d791826c027153323c46dcd9fbcf56d4e44ec8",
+      "size_bytes": 145794
+    },
+    {
+      "name": "stain/chunks/resolution_64/015000_016500.npz",
+      "sha256": "a315466b812659afd1675918be6fd7168730a78969833f8c04870f0902ea2cbb",
+      "size_bytes": 150130
+    },
+    {
+      "name": "stain/chunks/resolution_64/016500_018000.npz",
+      "sha256": "ff6ea2db4986ba238661df59ba5e8781ecfcaa7fa5a24aa67cdadeaf4783bb43",
+      "size_bytes": 153684
+    },
+    {
+      "name": "stain/chunks/resolution_64/018000_019500.npz",
+      "sha256": "e662b66199974f019486e9e71a494b012e0e76fa1b94b4a3c0c7d791e6f64a3a",
+      "size_bytes": 152818
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/000000_001500.npz",
+      "sha256": "97d685a42c28ced37ff8bb9f2ae3022ea0898eb6a8de51ef54dcefd51b5cc3ca",
+      "size_bytes": 153022
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/001500_003000.npz",
+      "sha256": "c94ed685dad0bba6826840a6bf296b874c2767f91acd648700177cdc87e66489",
+      "size_bytes": 130677
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/003000_004500.npz",
+      "sha256": "4d9edcc0e4b2754869812f154044de4ce1322224fbc729fce6b6e3ddc5ecd9e5",
+      "size_bytes": 149331
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/004500_006000.npz",
+      "sha256": "b10c06df0a95527ad939f65399b1f6f9afc888413df411a77dcd0fd9007390bf",
+      "size_bytes": 151166
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/006000_007500.npz",
+      "sha256": "aecfbfc22c5e47d874f974ccec5bfa96b32ddc56a90147d14166911cc794edfa",
+      "size_bytes": 139462
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/007500_009000.npz",
+      "sha256": "3d9365c434a993919dd400335952836fae09d8a4db6aed1c911564e46f53c65f",
+      "size_bytes": 152818
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/009000_010500.npz",
+      "sha256": "7419817280a7afcea54f523037f9aa50449b008a67a9c70db5b260c54a967853",
+      "size_bytes": 122200
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/010500_012000.npz",
+      "sha256": "f1f22be9dd0759550d92d378d979be2afeee9017627e4e9c191b46a0c2198964",
+      "size_bytes": 141026
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/012000_013500.npz",
+      "sha256": "f7056f26dbbd46df1a84d2997ef2a17ab10bacc26a4a130ce12b5774876ed4fa",
+      "size_bytes": 137578
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/013500_015000.npz",
+      "sha256": "8b26915e48b51192913b7f79e2a4f69771ca73afdb423634f4115f2352e546e7",
+      "size_bytes": 147825
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/015000_016500.npz",
+      "sha256": "1f41ab0e4aab9ea7d98380dd3864881b0ec0758a0071e2cc11c90e899162d259",
+      "size_bytes": 147000
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/016500_018000.npz",
+      "sha256": "d137b89d20226ddd530905a63ab46febab428fdb1c727f716c07e53fdd165546",
+      "size_bytes": 153624
+    },
+    {
+      "name": "stain/chunks/saturation_0_0/018000_019500.npz",
+      "sha256": "61ad410bfadc3c61f60f58ea041cd3353590658a8d3a4c1c1ed16f31488f1b14",
+      "size_bytes": 145226
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/000000_001500.npz",
+      "sha256": "5fec6562326155fb2c3a614c50497b978e10cff15a57a5f3e0b61ae3f4a6c7e8",
+      "size_bytes": 150259
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/001500_003000.npz",
+      "sha256": "23f93c184648682c9448d3d999c61acb0fb5235da4feb0e23d8d64a1e7a89bc6",
+      "size_bytes": 136400
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/003000_004500.npz",
+      "sha256": "4d9edcc0e4b2754869812f154044de4ce1322224fbc729fce6b6e3ddc5ecd9e5",
+      "size_bytes": 149331
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/004500_006000.npz",
+      "sha256": "c94d017178d62836257fad56e0da9e594159c46a734d2e4d2ff0d9ca7cd718de",
+      "size_bytes": 150422
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/006000_007500.npz",
+      "sha256": "2862d8b120ec0e9f17ba8abe40275f32d7c3731ed49c419c42cc02cfbe360bff",
+      "size_bytes": 147733
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/007500_009000.npz",
+      "sha256": "bf8e4aa973837075ae7ecf3737c0103e2380c5b4329e78f7ff6a6b55369a41a0",
+      "size_bytes": 145656
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/009000_010500.npz",
+      "sha256": "4e7a6bcb2fde7eb66897748f34bf2c508a0c4ec861ce9d75c69f157def1a549c",
+      "size_bytes": 135904
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/010500_012000.npz",
+      "sha256": "f1f22be9dd0759550d92d378d979be2afeee9017627e4e9c191b46a0c2198964",
+      "size_bytes": 141026
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/012000_013500.npz",
+      "sha256": "30c80df6432118e4ee5f4f613aa19893df9b16c669e044b6c297c415c5e6dd6f",
+      "size_bytes": 135472
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/013500_015000.npz",
+      "sha256": "e0a9b4438b9a92f8ae8b0951071d47abe3e93277cc6b87ca7f5c184574e676f6",
+      "size_bytes": 147278
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/015000_016500.npz",
+      "sha256": "f4674a04294ac2a2fd5df214ec8ae46643312db5c56e61058121f953844d4b42",
+      "size_bytes": 149506
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/016500_018000.npz",
+      "sha256": "41e93d570182a8ab0351157d90446dfedc61f07f27c85cba9cda678b30b671bc",
+      "size_bytes": 153110
+    },
+    {
+      "name": "stain/chunks/saturation_0_4/018000_019500.npz",
+      "sha256": "59eaefd3a72688bd366b19094c6cedc36b890ba6705a73ace99fad8114e00fad",
+      "size_bytes": 148162
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/000000_001500.npz",
+      "sha256": "48faa5d46f9c3385f7a31c48980cfc968be14a7fddb7d88bb2a87e7322d14359",
+      "size_bytes": 149187
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/001500_003000.npz",
+      "sha256": "023003cccb6f57b6b28c655651fbefe28687d6d5770e2451caa0e065f6b74205",
+      "size_bytes": 140332
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/003000_004500.npz",
+      "sha256": "4d9edcc0e4b2754869812f154044de4ce1322224fbc729fce6b6e3ddc5ecd9e5",
+      "size_bytes": 149331
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/004500_006000.npz",
+      "sha256": "433565c74dd79267a2824239d269a9e458a60e54a5c5c9fc00ce7a2c8bcd1fa0",
+      "size_bytes": 149928
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/006000_007500.npz",
+      "sha256": "c018d36034610a4bcc1b9348cf11018968037615d856f657409c2a72716864ab",
+      "size_bytes": 148663
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/007500_009000.npz",
+      "sha256": "9cdce93fc587b7043c1760f956ca6684d0996830e313aff506cd065290d2a16b",
+      "size_bytes": 149189
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/009000_010500.npz",
+      "sha256": "64e49b794519462492029732b0fef66aa074f471c68b10caebfd88ce7bdd5e7e",
+      "size_bytes": 136449
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/010500_012000.npz",
+      "sha256": "f1f22be9dd0759550d92d378d979be2afeee9017627e4e9c191b46a0c2198964",
+      "size_bytes": 141026
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/012000_013500.npz",
+      "sha256": "cefa9b98e492375f6eb933f5c37ff5f58161fda40c83e100086d09b35003f7ce",
+      "size_bytes": 135076
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/013500_015000.npz",
+      "sha256": "c5e0a0e47089a57b509294edd717971026f871cd443103be43a8ce882e221136",
+      "size_bytes": 144266
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/015000_016500.npz",
+      "sha256": "dfab1b822cac592bd2db83498e582a7a19991235de3cd39ba9777ba9e8f7c7ba",
+      "size_bytes": 147833
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/016500_018000.npz",
+      "sha256": "441f07c2697f4e106f316b22da750540c03d92ac3b52986f5f9dd87ec2feab8e",
+      "size_bytes": 151775
+    },
+    {
+      "name": "stain/chunks/saturation_0_7/018000_019500.npz",
+      "sha256": "0c0b97d64e54fc33ad302a31a45eeb60765abe73e1ab65ba2f2c22257fd536e8",
+      "size_bytes": 150065
+    },
+    {
+      "name": "stain/progress.json",
+      "sha256": "90214865004a763909336bf42ac5b62350aa0d79664e7cbb8f2da5928b99a266",
+      "size_bytes": 41809
+    },
+    {
+      "name": "stain/variants/blur_0_5/leaf_confusion_matrix.png",
+      "sha256": "0c965b7ac19d081cc282e04e23768431078290bd6ebd854e084148e5ba1fa174",
+      "size_bytes": 162640
+    },
+    {
+      "name": "stain/variants/blur_0_5/metrics.json",
+      "sha256": "aa5d69a99d937912ef527643add062af0c26b49a2047eb61d451f87d382720b9",
+      "size_bytes": 12742
+    },
+    {
+      "name": "stain/variants/blur_0_5/predictions.csv",
+      "sha256": "30aa25cec0baea15db92cd846b54ee144f97338e685ed9490a1206637f37f694",
+      "size_bytes": 1461466
+    },
+    {
+      "name": "stain/variants/blur_1_0/leaf_confusion_matrix.png",
+      "sha256": "a032d5787024c9f54fa202d364a02cf3b327cfa09c9ec9f6fd77bfefb172217f",
+      "size_bytes": 170336
+    },
+    {
+      "name": "stain/variants/blur_1_0/metrics.json",
+      "sha256": "7be21774f840cb9ec2249a550d89a1a6d3a6f0b56550658d79bbcd855eab4b7c",
+      "size_bytes": 13324
+    },
+    {
+      "name": "stain/variants/blur_1_0/predictions.csv",
+      "sha256": "992dc550a83cef4fa251b7b31b7da7da27376885e2ba51a06189c05db3d4c9aa",
+      "size_bytes": 1513991
+    },
+    {
+      "name": "stain/variants/blur_2_0/leaf_confusion_matrix.png",
+      "sha256": "b42b1e4dafb4adcf016d965f6587df88c6d67e5e5e6cdbc6202c4a116a3afda9",
+      "size_bytes": 192420
+    },
+    {
+      "name": "stain/variants/blur_2_0/metrics.json",
+      "sha256": "620ab2c5891d394470a18cc059b3e07fcdf916ad1a3f70f595a7e84a41486715",
+      "size_bytes": 13573
+    },
+    {
+      "name": "stain/variants/blur_2_0/predictions.csv",
+      "sha256": "85d1c2abd8826d455a0cbb1be28e4bb3fb041c4c4f91b68c716eb42483b7cb6d",
+      "size_bytes": 1589551
+    },
+    {
+      "name": "stain/variants/brightness_0_45/leaf_confusion_matrix.png",
+      "sha256": "88d2073735cceb4aa267865dd2f450a9b2e6686cadd10432acdf84661b29210b",
+      "size_bytes": 186256
+    },
+    {
+      "name": "stain/variants/brightness_0_45/metrics.json",
+      "sha256": "143c1be5ebb317e28c026b01fff724d96a16c22818e83da5728b28b5e0b437e0",
+      "size_bytes": 13469
+    },
+    {
+      "name": "stain/variants/brightness_0_45/predictions.csv",
+      "sha256": "05b5030ee91481b935e6ad4d54abf7ab2964d8c4bee2a103eccae1dfc5fa31a0",
+      "size_bytes": 1558781
+    },
+    {
+      "name": "stain/variants/brightness_0_65/leaf_confusion_matrix.png",
+      "sha256": "403e282837507a966a40b20727070cb30eeb74335ece7fd555c38b463c78b3a9",
+      "size_bytes": 172742
+    },
+    {
+      "name": "stain/variants/brightness_0_65/metrics.json",
+      "sha256": "909c798cf25378386bd0fcf091bcfb5f7258adc450e03fb9d5f214f583b39d48",
+      "size_bytes": 13282
+    },
+    {
+      "name": "stain/variants/brightness_0_65/predictions.csv",
+      "sha256": "9de7a198b6c3f4acd493b9ae85488151c334f730f1595e54f6c197653008eacf",
+      "size_bytes": 1495907
+    },
+    {
+      "name": "stain/variants/brightness_0_85/leaf_confusion_matrix.png",
+      "sha256": "e50a348ff65138eb2a4056aae6eceea4b3d532103c7d350c31723c2c91ff64ba",
+      "size_bytes": 166598
+    },
+    {
+      "name": "stain/variants/brightness_0_85/metrics.json",
+      "sha256": "0c2f01317a94b15d341380709609f531fcab01340bcd493f5fa5046e733ba258",
+      "size_bytes": 13057
+    },
+    {
+      "name": "stain/variants/brightness_0_85/predictions.csv",
+      "sha256": "58817bf9e812453e2ca155331adcaf3d7b2e38df5e0708c001ae0b932c654d36",
+      "size_bytes": 1464240
+    },
+    {
+      "name": "stain/variants/clean/leaf_confusion_matrix.png",
+      "sha256": "20f7c2cd8bdf1d7c2dfa44bfcb49c835d6964ea2a92614f2c5a90058cef62cfa",
+      "size_bytes": 161595
+    },
+    {
+      "name": "stain/variants/clean/metrics.json",
+      "sha256": "a8fe3cef0a01eb3eadeae07254d9a9a20d3db13467b4da9a2b4e2a8c9ca9fa78",
+      "size_bytes": 12538
+    },
+    {
+      "name": "stain/variants/clean/predictions.csv",
+      "sha256": "8348c2ed5b2564fabb789119ab3c22b4ab344e73b96c976ad5a3761e3091d909",
+      "size_bytes": 1449767
+    },
+    {
+      "name": "stain/variants/jpeg_15/leaf_confusion_matrix.png",
+      "sha256": "e388934d907ae502507c3aabb880328909222433fa622c8834741140bc74d40e",
+      "size_bytes": 188468
+    },
+    {
+      "name": "stain/variants/jpeg_15/metrics.json",
+      "sha256": "0158cd150721a42a23d86348e9b2e1abdad38d85ae3c1aa77ea9f67395564aef",
+      "size_bytes": 13486
+    },
+    {
+      "name": "stain/variants/jpeg_15/predictions.csv",
+      "sha256": "6614ff1e23c5abcdf02617f207f5e713f64647e6871f128941675ec85b70f985",
+      "size_bytes": 1608913
+    },
+    {
+      "name": "stain/variants/jpeg_40/leaf_confusion_matrix.png",
+      "sha256": "2e1730fe1a1d31c40fbfa0dff484895244c6e1e3d5c5f12a25aff56a8c93e54a",
+      "size_bytes": 171121
+    },
+    {
+      "name": "stain/variants/jpeg_40/metrics.json",
+      "sha256": "2a52a32d4255e63b2927702ea0b4662a65505fdbce2007980b7cb9cdcede79aa",
+      "size_bytes": 13273
+    },
+    {
+      "name": "stain/variants/jpeg_40/predictions.csv",
+      "sha256": "8cdbb03b239ca85a052f47e8db5d62b8795149b6c88fe8e875ef66bdecab68f5",
+      "size_bytes": 1528175
+    },
+    {
+      "name": "stain/variants/jpeg_70/leaf_confusion_matrix.png",
+      "sha256": "963627e4627ff61a6a61fe893194d2c9e6b9267e35f3fe81c32d85b9fdb94be8",
+      "size_bytes": 165162
+    },
+    {
+      "name": "stain/variants/jpeg_70/metrics.json",
+      "sha256": "424948570ef4dbe788405eb615e1eaa4c85c93ba35ff63c4a141fdbf679d9101",
+      "size_bytes": 12960
+    },
+    {
+      "name": "stain/variants/jpeg_70/predictions.csv",
+      "sha256": "f8a62ec4351305fd56987279d685f0ae48feb5dc06760d0dd3ffc640221ed4ad",
+      "size_bytes": 1486633
+    },
+    {
+      "name": "stain/variants/resolution_112/leaf_confusion_matrix.png",
+      "sha256": "23a6c88ab01f4ca5fe627a407dacd7ce56c233be188c1967bad67a1d15d5e5ac",
+      "size_bytes": 176399
+    },
+    {
+      "name": "stain/variants/resolution_112/metrics.json",
+      "sha256": "5190075f0a0ddb460cf253f190c82c0040771bb760560be6cbe015202983a764",
+      "size_bytes": 13298
+    },
+    {
+      "name": "stain/variants/resolution_112/predictions.csv",
+      "sha256": "f7269c36ff5fb6c1b892cd73f2724816236b316f7c20ecab16ad7ea4ccf9cad9",
+      "size_bytes": 1534984
+    },
+    {
+      "name": "stain/variants/resolution_160/leaf_confusion_matrix.png",
+      "sha256": "3ea85f18a40942a588c29f30d58ed93983552eb090822ec2198224226bdc5ec1",
+      "size_bytes": 169008
+    },
+    {
+      "name": "stain/variants/resolution_160/metrics.json",
+      "sha256": "671a74ef033f647752d7ae51cdda9be2d67c35c892b63ac0a7a43ffc41d300b3",
+      "size_bytes": 13231
+    },
+    {
+      "name": "stain/variants/resolution_160/predictions.csv",
+      "sha256": "7b3b464d4ea435c0c346b60acaaef0330d9c3eb00dc1aa7c6734368c5ec0668a",
+      "size_bytes": 1496209
+    },
+    {
+      "name": "stain/variants/resolution_64/leaf_confusion_matrix.png",
+      "sha256": "f0147ee2a74002379db961e8594a39f2ae019fe4a4f88def7f0275b48fac2702",
+      "size_bytes": 195653
+    },
+    {
+      "name": "stain/variants/resolution_64/metrics.json",
+      "sha256": "4f94c9a30a8d9174d38de5eebb060fa29ad163569620c0def71e27462fb8bcd6",
+      "size_bytes": 13577
+    },
+    {
+      "name": "stain/variants/resolution_64/predictions.csv",
+      "sha256": "59840367995a144dd0496c6c4ad0765ba3b19b9aaa78ec46f1d078ff5c7ca71b",
+      "size_bytes": 1597858
+    },
+    {
+      "name": "stain/variants/saturation_0_0/leaf_confusion_matrix.png",
+      "sha256": "b3bed706785fbc9cf96ac59b7cb009e583b3787236235165fd8b0724d0f368f9",
+      "size_bytes": 197256
+    },
+    {
+      "name": "stain/variants/saturation_0_0/metrics.json",
+      "sha256": "ef780aae3b607a3ca9658a9ab3755c399af247f4c4f9369c1f4195a7bae3e7dc",
+      "size_bytes": 13498
+    },
+    {
+      "name": "stain/variants/saturation_0_0/predictions.csv",
+      "sha256": "efd24e3ace6bba0c6fd1a82a61867d9087c20ffc0fa07f426c55ca52a1d8f9ca",
+      "size_bytes": 1596269
+    },
+    {
+      "name": "stain/variants/saturation_0_4/leaf_confusion_matrix.png",
+      "sha256": "49cc5cd99a3fb475cdc15f628668ac3b5405b577623cabcd2f8534184d9d1d86",
+      "size_bytes": 176897
+    },
+    {
+      "name": "stain/variants/saturation_0_4/metrics.json",
+      "sha256": "a58e4bd0d3b4bb83d4635c9f81b20f77314fc0f0c4652f9c1d5422822a079529",
+      "size_bytes": 13438
+    },
+    {
+      "name": "stain/variants/saturation_0_4/predictions.csv",
+      "sha256": "8ba0a4e66c5c9393783bcaa32716edaced21da65c1759b280f8dbb753f63a715",
+      "size_bytes": 1510619
+    },
+    {
+      "name": "stain/variants/saturation_0_7/leaf_confusion_matrix.png",
+      "sha256": "d065d184c69b96276fb59be751e7feb2ff849dae08e0272e21192741196b74cf",
+      "size_bytes": 164848
+    },
+    {
+      "name": "stain/variants/saturation_0_7/metrics.json",
+      "sha256": "47e3f14d764cb6b49ed6032266f486752e3926c4c02e7a37793914234caf8ef5",
+      "size_bytes": 12932
+    },
+    {
+      "name": "stain/variants/saturation_0_7/predictions.csv",
+      "sha256": "cea5c8aa8759e8498301cde6e29658468eddd74b998ceb00c46bbef8aa389be8",
+      "size_bytes": 1458570
+    },
+    {
+      "name": "summary.json",
+      "sha256": "0c177bb26d9896637bf591c118e2d08a75fc3973f293891edaea1f7a83dd2d24",
+      "size_bytes": 949772
+    }
+  ]
+}

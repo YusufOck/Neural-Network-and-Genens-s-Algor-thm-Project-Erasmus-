@@ -22,9 +22,11 @@ random-search comparison.
 epochs. The [verified training evidence](research/model_results/resnet18_source_only_stain_training_v1/README.md)
 shows mean stain-proxy validation macro-F1 of 99.1457% versus 98.8336% for the matched control,
 with a small clean-validation tradeoff. All 26 prediction choices remain active, without external
-training data or supplied organ. New test/external comparisons remain pending; their
-[inference-only Colab workflow](docs/SOURCE_ONLY_STAIN_COMPARISON.md) is prepared, with separate
-CRC, LungHist700 and complete internal stages.
+training data or supplied organ. **All three comparison stages are now complete and verified**:
+clean test accuracy is 99.8051% for stain versus 99.8000% for control, while external native26
+accuracy remains limited. Stain improves all four LungHist700 input protocols (13.02–37.63%),
+but its CRC accuracy of 16.87% remains below the original model's 20.57%.
+[Full outcomes and verification](research/SOURCE_ONLY_STAIN_COMPARISON_V1_RESULT_TR.md).
 
 | Item | Verified value |
 |---|---:|
@@ -33,10 +35,10 @@ CRC, LungHist700 and complete internal stages.
 | Detailed leaf classes | 26 |
 | Images per leaf | 5,000 |
 | Fixed train / validation / test | 91,000 / 19,500 / 19,500 |
-| Best test leaf accuracy | **99.6462%** |
-| Best test leaf macro-F1 | **99.6462%** |
-| Best derived-parent accuracy | **99.9897%** |
-| Best-model leaf errors | 69 / 19,500 |
+| Original last-block test leaf accuracy | **99.6462%** |
+| Original last-block test leaf macro-F1 | **99.6462%** |
+| Original last-block derived-parent accuracy | **99.9897%** |
+| Original last-block leaf errors | 69 / 19,500 |
 | Exact duplicate groups | 1,318 |
 | Cross-split known-family components | 0 |
 

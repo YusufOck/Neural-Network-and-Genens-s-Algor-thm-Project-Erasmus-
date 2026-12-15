@@ -14,12 +14,17 @@ Son güncelleme: 2026-12-15
   temiz validation accuracy %99,7641 → %99,7385 (46 → 51 hata).
 - Paket 24 dosya hash'iyle doğrulandı; iki modelin bildirilen checkpoint hash'leri sabitlendi.
   Ağırlıklar Drive'da; sonraki Colab gerçek dosyaları yeniden hash ile doğrulamalı.
-- Sonraki işlem, iki sabit checkpoint için eğitim yapmayan test/dış veri karşılaştırmasını
-  hazırlamak. Yeni dış başarı henüz bilinmiyor; eski sonuçlar ve split korunuyor.
+- İki sabit checkpoint'in üç gerçek karşılaştırması tamamlandı ve paketler doğrulandı.
+  Temiz test accuracy kontrol/stain %99,8000/%99,8051; CRC %10,1317/%16,8693
+  (eski model %20,5674). LungHist'in dört yönteminde de boya kolu ilerledi;
+  accuracy %13,0246–%37,6266 aralığında. Dış genelleme bütünüyle çözülmedi.
 - Kanıt: [eğitim sonucu](SOURCE_ONLY_STAIN_TRAINING_V1_RESULT_TR.md).
 - Karşılaştırma uygulaması hazır: [ayrı değerlendirme Colab'ı](../docs/SOURCE_ONLY_STAIN_COMPARISON.md).
   İlk 3 kod hücresi model/kanıt doğrular; 4–5 CRC, 6–7 LungHist700, 8–9 bütün iç test.
-  Gerçek Drive ağırlıklarıyla preflight ve yeni test/dış veri tahminleri henüz çalıştırılmadı.
+  CRC 1.974, LungHist 691 × 4, iç test 19.500 × 16 görüntü/koşul tam işlendi.
+  779 kaynak dosya hash'i; 633.476 yeni tahmin/olasılık vektörü ve 312.000 eski vektör
+  doğrulandı. Oturum kesintisi eksik sonuç bırakmadı; yeniden çalıştırma gerekmiyor.
+- Sonuçlar: [tam karşılaştırma](SOURCE_ONLY_STAIN_COMPARISON_V1_RESULT_TR.md).
 - Tasarım ve kullanım: [Source-only stain training](../docs/SOURCE_ONLY_STAIN_TRAINING.md).
 
 Bu dosya, küçük bir pilotun yanlışlıkla bütün veri setinde tamamlanmış bir denetim gibi

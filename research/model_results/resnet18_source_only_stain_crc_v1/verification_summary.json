@@ -1,0 +1,50 @@
+{
+  "status": "full_scope_numeric_verification_complete_visual_review_pending",
+  "package_sha256": "eacc0bb61301c70853b722be606a8a94e68559df4555e3dd51daeae640e64d01",
+  "source_artifacts_verified": 37,
+  "new_native26_probability_vectors_verified": 3948,
+  "new_prediction_rows_verified": 3948,
+  "chunks_verified": 16,
+  "review_paths_verified": 8,
+  "organ_input": false,
+  "all_eligible_images_retained": true,
+  "checkpoints": {
+    "control": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e",
+    "stain": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e"
+  },
+  "native_and_diagnostic_metrics_recomputed_separately": true,
+  "paired_counts_verified": true,
+  "checkpoint_bytes_in_package": false,
+  "source_image_bytes_rehashed_locally": false,
+  "no_local_model_inference_or_training": true,
+  "compact_metrics": {
+    "control": {
+      "native_accuracy": 0.10131712259371833,
+      "native_macro_f1": 0.16192137320044295,
+      "native_balanced_accuracy": 0.08998821215494285,
+      "native_correct": 200,
+      "outside_colon_count": 1774,
+      "top_native_predictions": {
+        "breast_malignant": 1254,
+        "oral_scc": 347,
+        "colon_aca": 167,
+        "breast_benign": 114,
+        "colon_bnt": 33
+      }
+    },
+    "stain": {
+      "native_accuracy": 0.16869300911854104,
+      "native_macro_f1": 0.25362218747070925,
+      "native_balanced_accuracy": 0.15038367958075988,
+      "native_correct": 333,
+      "outside_colon_count": 1633,
+      "top_native_predictions": {
+        "breast_malignant": 1468,
+        "colon_aca": 276,
+        "oral_scc": 74,
+        "colon_bnt": 65,
+        "breast_benign": 60
+      }
+    }
+  }
+}

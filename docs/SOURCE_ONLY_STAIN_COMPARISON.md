@@ -1,7 +1,8 @@
 # Frozen source-only stain models: comparison workflow
 
-Prepared 15 December 2026. **Infrastructure only: actual checkpoint/model evaluations remain
-pending in Colab. No new test or external score is reported here.**
+Prepared 15 December 2026. **All three actual Colab comparisons are now complete and their
+returned packages were numerically verified.** See the [complete outcome record](../research/SOURCE_ONLY_STAIN_COMPARISON_V1_RESULT_TR.md).
+The instructions below document the completed workflow; no repeat run is needed.
 
 [Open the comparison notebook in Colab](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_source_only_stain_comparison_colab.ipynb).
 
@@ -98,8 +99,9 @@ receive bounded retries without altering cached predictions or the frozen histor
 Local verification: **9 focused comparison tests and 7 source-only training regression tests
 passed under Python 3.10**. These exercise tiny synthetic cohorts, checkpoint/cache guards,
 interruption recovery, all four lung variants, all 16 internal conditions, and notebook compilation.
-They are software checks, not reportable scores from the real trained models. The actual Drive
-checkpoint preflight and all three real evaluation stages remain pending.
+They are software checks, not model scores. The subsequently returned real packages now provide
+the actual evaluation evidence, checked separately for artifact integrity, cohort membership,
+recorded 26-way probabilities and recomputed metrics. Local auditing did not re-execute weights.
 
 Training-evidence ZIP generation now excludes the comparison directory so later evaluation
 files cannot change the original training-evidence boundary. The trainer itself and the verified
