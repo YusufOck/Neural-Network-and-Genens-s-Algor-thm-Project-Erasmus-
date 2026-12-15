@@ -1,15 +1,17 @@
 # NNGA proje durum kaydı
 
-Son güncelleme: 2026-12-15
+Son güncelleme: 2026-12-16
 
-## Teslim için güncel sonuç eki
+## Tek güncel rapor ve savunma açıklamaları
 
-- Yeni eğitim başlatılmadı. Beş sayfalık İngilizce sonuç eki ve PDF hazır:
-  [sonuç eki](../deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.pdf).
-- Eski ana raporu değiştirmeden takip deneyleri, olumlu dayanıklılık bulguları ve karışık/düşük
-  dış aktarım sonuçları birlikte kaydedildi. Bu ek, ana raporun güncel tartışma ve sonuçlarıdır.
-- PDF'nin beş sayfası görsel olarak kontrol edildi; bağımsız PDF dizgisi Word sayfa akışının
-  doğrulanması değildir. Word otomasyonu yanıt vermedi; DOCX düzenlenebilir çıktı olarak korundu.
+- Yeni eğitim başlatılmadı. Takip deneyleri tek tam İngilizce raporda birleştirildi:
+  [43 sayfalık güncel rapor](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf).
+- Önceki ayrı beş sayfalık sonuç eki artık teslim belgesi değil. Kaynak Word dosyası kilitli
+  olduğundan bütünleşik tam sürüm `Updated` adıyla kaydedildi; açık dosyaya müdahale edilmedi.
+- 26 şeklin yorum ve olası hoca soruları, 6/10/12. epoch validation-loss artışları ve 12 noktalı
+  ham eğrinin yakın görünümü Appendix D'de. Türkçe: [savunma rehberi](DEFENSE_GUIDE_TR.md).
+- Bu son güncellemede GUI kullanılmadı. Değişen PDF sayfaları görsel kontrol edildi; yeni DOCX
+  ek bölümünün Word'deki sayfa akışı yeniden render edilmedi. Ayrıntı: [doğrulama notu](../docs/RESULTS_UPDATE.md).
 - Teslim odağı, gelecek çalışma seçenekleri ve kısa açıklama:
   [teslim notu](SUBMISSION_FOCUS_AND_NEXT_STEPS_TR.md).
 

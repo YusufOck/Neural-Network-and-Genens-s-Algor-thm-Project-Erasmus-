@@ -1,11 +1,13 @@
-# Results update — 15 December 2026
+# Current integrated final report — 16 December 2026
 
-Read the [five-page PDF companion](../deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.pdf)
-alongside the original final report. An [editable Word companion](../deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.docx)
-contains the same material. The original report was not rewritten by this update.
+Use the **single complete report**: [editable Word](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
+or [43-page PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf).
+These supersede the earlier separate five-page companion. The source Word file was locked
+during publication, so the complete revision uses `Updated`; the open file and any unsaved
+user edits were preserved.
 
-The companion updates the discussion, limitations and conclusion with completed follow-up
-experiments. It separates source-benchmark classification, controlled synthetic-corruption
+The complete report incorporates the original dataset/duplicate/split study, baselines,
+GA/random comparison, explainability and completed follow-ups. It separates source-benchmark classification, controlled synthetic-corruption
 robustness and independent-source transfer. All measured external failures remain in the
 record. Conditional organ-restricted scores do not replace unrestricted 26-class results.
 
@@ -14,15 +16,24 @@ conditions. The later stain-training model improved LungHist700 results under al
 protocols, but remained weak in absolute terms and below the original CRC accuracy. These
 are different interventions; their results are not merged into a hypothetical best model.
 
-Rebuild with `scripts/build_results_update_docx.py` in a document-authoring Python runtime
-containing python-docx, matplotlib, NumPy, Pillow and ReportLab. It reads recorded JSON;
-it does not train a model or execute image inference. The project's local model-code target
-remains Python 3.10; document authoring used the separate bundled Python 3.12 runtime.
+Section 7.2 explains train/evaluation mode differences and actual epoch records. Section 10
+reports completed robustness/transfer comparisons; Section 11 explains the source versus
+external gap. Appendix D adds raw validation-loss checks, an explicitly labelled zoom and
+examiner questions/answers for all26 figures. Validation loss rises at6/10/12 in the recorded
+12-epoch history. No smoothing, artificial curve noise or new model run was used.
 
-The PDF was independently typeset with ReportLab from the same structured document body.
-All five PDF pages were visually inspected. Native Word automation was unresponsive, so
-Word pagination is not claimed to match the PDF. Use the fixed PDF for the meeting.
+The latest revision used file processing only. The first38 PDF body pages derive from an
+earlier native Word export. Contents pages were rebuilt and the shared new appendix content
+was independently typeset with ReportLab. Changed PDF pages were visually inspected;
+the latest DOCX appendix's native Word pagination was not rendered or claimed identical.
+Use the fixed PDF for a predictable page layout.
 
-The rebuild writes a recovery checkpoint under `artifacts/results_update_20261215/`.
+Authoring/recovery scripts are `scripts/integrate_final_report.py` and
+`scripts/add_report_interpretation.py`. Rebuilding needs the recorded native base files in
+`artifacts/final_report_integration_20261215/`; source/output hashes and recovery state are
+saved there. These are local document inputs, not model checkpoints. Use the separate
+bundled document runtime; the project's local model-code target remains Python3.10.
+The [Turkish defense guide](../research/DEFENSE_GUIDE_TR.md) is a personal study aid;
+preparing it does not establish that its contents have been learned.
 No additional training has been started. Future source-only improvements are hypotheses,
 not completed experiments or guaranteed accuracy gains.

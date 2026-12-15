@@ -1,0 +1,184 @@
+[
+  {
+    "figure": 1,
+    "title": "Experimental workflow",
+    "interpretation": "The diagram records the order of dataset audit, split, training, explanation and search. Duplicate checks precede splitting to reduce known-family overlap.",
+    "question": "Why audit first?",
+    "answer": "Related images crossing partitions can inflate evaluation. The workflow describes safeguards; it does not measure exhaustive leakage removal."
+  },
+  {
+    "figure": 2,
+    "title": "Modalities and representative inputs",
+    "interpretation": "The montage spans MRI, CT and several microscopy sources. Visible acquisition differences can make source/parent recognition easier.",
+    "question": "Does visual diversity prove disease recognition?",
+    "answer": "No. Modality/source cues can support classification without transfer across laboratories. The primary task therefore retains the 26 leaf labels."
+  },
+  {
+    "figure": 3,
+    "title": "Image counts by parent",
+    "interpretation": "Each leaf contains 5,000 images, while parents contain different numbers of leaves. Parent totals therefore differ.",
+    "question": "Is the dataset balanced?",
+    "answer": "At the leaf level, yes; at the parent level, no. State the level when describing balance and interpret raw matrix counts with their support."
+  },
+  {
+    "figure": 4,
+    "title": "Perceptual-hash construction",
+    "interpretation": "pHash compresses low-frequency appearance into bits; Hamming distance compares those bits. The diagram explains candidate retrieval.",
+    "question": "Does a small distance prove a duplicate?",
+    "answer": "No. Similar anatomy can yield close hashes. Exact identity and same-source evidence require the separate byte/geometric audit."
+  },
+  {
+    "figure": 5,
+    "title": "Duplicate image examples",
+    "interpretation": "The panels distinguish byte-identical copies from visually related, non-identical images. Shared rare local structure and coherent geometry support a relation.",
+    "question": "Are these confirmed same-patient images?",
+    "answer": "Image-family evidence is not patient identification. Natural-pair review was AI-assisted and is not an expert patient-identity gold standard."
+  },
+  {
+    "figure": 6,
+    "title": "Candidate workload",
+    "interpretation": "The bars compare candidate-pair counts under alternative retrieval rules. MRI/CT pHash generated especially large workloads.",
+    "question": "Does fewer candidates mean higher accuracy?",
+    "answer": "No. Lower workload can also omit relevant pairs; recall references and operational capacity were checked separately. This is not a classifier-accuracy chart."
+  },
+  {
+    "figure": 7,
+    "title": "Split and connected components",
+    "interpretation": "Known related images were grouped transitively and assigned together. Each leaf has 3,500 train, 750 validation and 750 test images.",
+    "question": "Why is patient independence not guaranteed?",
+    "answer": "The graph contains discoverable file relations, while complete patient/slide IDs are absent. A frozen manifest verifies assignment, not missing biological identity."
+  },
+  {
+    "figure": 8,
+    "title": "SmallCNN architecture",
+    "interpretation": "The diagram shows a small randomly initialized convolutional baseline. Its 97,050 parameters provide a from-scratch comparison.",
+    "question": "Why include a small network?",
+    "answer": "It tests how much the source task can be learned without ImageNet features. Its 95.5846% accuracy describes this benchmark, not external adequacy."
+  },
+  {
+    "figure": 9,
+    "title": "Three-model benchmark",
+    "interpretation": "All three baselines use the same test split. Last-block fine-tuning has the highest original baseline score; the displayed axis is truncated.",
+    "question": "Is the visual difference exaggerated?",
+    "answer": "Read the stated percentages and axis range. The strategies also differ in initialization/training budgets, so this is not a single-factor causal ablation."
+  },
+  {
+    "figure": 10,
+    "title": "Learning curves",
+    "interpretation": "The 12 raw epoch records show falling training loss and validation-loss increases at epochs 6, 10 and 12. Training/evaluation conditions differ.",
+    "question": "Why no large validation zigzags?",
+    "answer": "Jaggedness is not a correctness requirement. Twelve points, full-cohort averaging and axis scale affect appearance; Figure 26 exposes the recorded fluctuations without smoothing."
+  },
+  {
+    "figure": 11,
+    "title": "Leaf confusion matrix",
+    "interpretation": "The strong diagonal represents 19,431 correct predictions; 69 off-diagonal errors remain. Each row has 750 test images.",
+    "question": "Why are errors hard to see?",
+    "answer": "Large diagonal counts dominate the colour scale. The error-pair chart makes small off-diagonal counts readable; a dark diagonal is not zero error."
+  },
+  {
+    "figure": 12,
+    "title": "Parent confusion matrix",
+    "interpretation": "Mapping leaf predictions to parents absorbs 67 within-parent leaf errors. Only two original errors cross parent groups.",
+    "question": "Why is parent accuracy higher?",
+    "answer": "It is a coarser target with unequal row support. Correct parent recognition does not correct a wrong leaf or establish cancer presence."
+  },
+  {
+    "figure": 13,
+    "title": "Directed error pairs",
+    "interpretation": "Bars count true-to-predicted error directions. Oral normal to SCC contributes 18 errors and the reverse direction 16.",
+    "question": "Why are oral errors dominant?",
+    "answer": "That is the observed error concentration. Morphological similarity is plausible, but its causal role was not established by expert review."
+  },
+  {
+    "figure": 14,
+    "title": "Frozen error examples",
+    "interpretation": "Six selected error-audit images illustrate confidence and cross-parent failures. Confidence can remain high for an incorrect output.",
+    "question": "Can these panels estimate overall error?",
+    "answer": "No. They illustrate mechanisms; full test predictions determine error rates. Softmax confidence is not a correctness guarantee."
+  },
+  {
+    "figure": 15,
+    "title": "Correct and incorrect image predictions",
+    "interpretation": "Panels combine the image, true label, predicted label and confidence, making the classification output inspectable.",
+    "question": "Were successful examples cherry-picked?",
+    "answer": "The panels are illustrative, not the metric denominator. Cohort-wide CSVs and confusion matrices retain every test prediction, including failures."
+  },
+  {
+    "figure": 16,
+    "title": "Reliability diagram",
+    "interpretation": "Binned mean confidence is compared with empirical accuracy; bubble size represents support. Low source-cohort ECE summarizes that cohort.",
+    "question": "Why can externally wrong outputs still be confident?",
+    "answer": "Calibration is distribution-dependent. Small bins and subgroup errors can be concealed by an aggregate score; external calibration was not established by source ECE."
+  },
+  {
+    "figure": 17,
+    "title": "Grad-CAM",
+    "interpretation": "The panels visualize coarse, image-normalized influence for a selected score at layer4.1.conv2. The 37-image sample was frozen before heatmaps.",
+    "question": "Does a red region identify a tumour?",
+    "answer": "No. It is not a medical mask or causal proof. Border/background influence motivates further shortcut analysis rather than a medical localization claim."
+  },
+  {
+    "figure": 18,
+    "title": "GA and random-search design",
+    "interpretation": "Three hyperparameters are searched: learning rate, weight decay and dropout. Each candidate is still trained by the neural-network optimizer.",
+    "question": "Did GA evolve all network weights?",
+    "answer": "No. It proposed hyperparameters. Equal trial and epoch budgets make the random-search control relevant to the specific search comparison."
+  },
+  {
+    "figure": 19,
+    "title": "Proxy validation search",
+    "interpretation": "Twelve GA and twelve random candidates received four proxy epochs each. The GA winner was already found in generation one.",
+    "question": "Should every generation improve?",
+    "answer": "There is no such guarantee under this finite budget. Proxy fitness is validation macro-F1, not final test accuracy or a measure of population-wide superiority."
+  },
+  {
+    "figure": 20,
+    "title": "Shared-test search comparison",
+    "interpretation": "GA made 82 errors and random 83. Discordant outcomes favoured GA in 52 images and random in 51.",
+    "question": "Does one image establish GA superiority?",
+    "answer": "No. The difference is 0.0051 percentage points and exact McNemar p=1.0. This run establishes neither broad superiority nor universal equivalence."
+  },
+  {
+    "figure": 21,
+    "title": "Matched corruption-training curves",
+    "interpretation": "The robust arm learns from harder, corrupted inputs; its online training score and clean/stress validation scores answer different questions.",
+    "question": "Why can lower training fitness coexist with robustness?",
+    "answer": "Training difficulty differs by intervention. Checkpoint selection uses the same clean/stress validation rule and floor; test results do not supply the fitness."
+  },
+  {
+    "figure": 22,
+    "title": "All 16 corruption conditions",
+    "interpretation": "Robust exceeds its matched control in accuracy and macro-F1 under all conditions. Original clean accuracy remains slightly higher than robust clean accuracy.",
+    "question": "Why not claim improvement everywhere?",
+    "answer": "The matched control is the intervention comparator; the historical model has a different selection rule. Internal-corruption improvement did not solve lung transfer."
+  },
+  {
+    "figure": 23,
+    "title": "Stain-training curves",
+    "interpretation": "The source-validation stain proxy improves, but clean validation does not improve on every endpoint. Control epoch 2 and stain epoch 5 were selected.",
+    "question": "Why did proxy gains not solve external transfer?",
+    "answer": "The proxy covers four approximate colour changes, not all external tissue/context/acquisition changes. It is a selection aid whose transfer must be measured."
+  },
+  {
+    "figure": 24,
+    "title": "External lung protocols",
+    "interpretation": "Four inference protocols use all 691 images. The generic robust arm underperforms its control; stain training improves all four lung protocols but stays limited.",
+    "question": "Can the best crop score replace all outcomes?",
+    "answer": "No. All protocols remain reported, and the two panels have different controls. Selecting an observed maximum is not a new independent confirmation."
+  },
+  {
+    "figure": 25,
+    "title": "Internal stain comparison",
+    "interpretation": "Clean stain accuracy exceeds its control by one image, while stress accuracy improves in seven conditions and worsens in nine.",
+    "question": "Why not call the highest clean score the best model?",
+    "answer": "Clean accuracy alone does not establish broader robustness. The stain and generic-corruption checkpoints are distinct interventions with different strengths and failures."
+  },
+  {
+    "figure": 26,
+    "title": "Raw validation fluctuations",
+    "interpretation": "Full and zoomed plots reuse the same 12 CSV rows; markers identify loss increases at 6, 10 and 12.",
+    "question": "Was noise added to resemble an expected curve?",
+    "answer": "No. There is no smoothing, interpolation-based new measurement or artificial noise. The zoomed y-range is explicitly labelled."
+  }
+]

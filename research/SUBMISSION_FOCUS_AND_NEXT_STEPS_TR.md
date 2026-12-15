@@ -1,18 +1,17 @@
 # Teslim odağı ve sonraki adımlar
 
-15 Aralık 2026. Amaç, mevcut ders projesini ölçtüğümüz sonuçlara uygun anlatmak ve teslimi
+16 Aralık 2026. Amaç, mevcut ders projesini ölçtüğümüz sonuçlara uygun anlatmak ve teslimi
 yetiştirmek. Notlandırma ölçütlerini bilmiyoruz; belirli bir not garantisi verilemez.
 
 ## Şimdi yapılacak iş
 
-Yeni uzun eğitim başlatmıyoruz. İlk raporu, veri denetimi ve NN/GA deneylerinin ayrıntılı
-kaydı olarak koruyoruz. Tamamlanmış takip deneyleri için beş sayfalık İngilizce sonuç eki hazır:
-`deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.docx`.
-Bu belge eski raporun discussion, limitations ve conclusion bölümlerini güncelleyen bir
-tamamlayıcıdır; eski dosyanın kapağını veya içeriğini sessizce değiştirmez.
-Aynı içerikli PDF de aynı klasörde hazır. PDF'nin beş sayfası görsel olarak kontrol edildi.
-PDF, ReportLab ile bağımsız dizildi; Word otomasyonu yanıt vermediği için DOCX'in Word'deki
-sayfa akışı ayrıca doğrulanamadı. Görüşmede sabit düzenli PDF kullanılabilir.
+Yeni uzun eğitim başlatmıyoruz. Takip deneyleri ve açıklamalar tek ana raporda birleştirildi:
+`deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx` ve aynı adlı PDF.
+Önceki ayrı sonuç ekini teslim etme. `Updated` dosyası bütün raporun güncel tam sürümüdür.
+Ana eski Word dosyası kilitli olduğu için açık dosyaya müdahale edilmedi.
+PDF'nin değiştirilen içindekiler ve beş Appendix D sayfası kontrol edildi. Native Word
+gövdesi korunup yeni bölüm dosya üzerinden dizildi; son DOCX bölümünün Word sayfa akışı
+yeniden doğrulanmadı. Bu son güncellemede arayüz kullanılmadı.
 
 Sunum/görüşmede üç farklı soruyu ayır:
 

@@ -308,9 +308,10 @@ directories and Drive checkpoints must not be overwritten.
 - [Model Evaluation and Graphics Catalogue](docs/MODEL_EVALUATION_GRAPHICS.md)
 - [Current Project Plan](PROJECT_PLAN.md)
 - [Research Evidence Index](research/README.md)
-- [Final English report](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus.docx)
-- [15 December results update (PDF)](deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.pdf): read alongside the original report for completed robustness and external-transfer outcomes, including the remaining generalization limits.
-- [Editable results update (Word)](deliverables/NNGA_Results_Update_Mehmet_Yusuf_Ocak_Erasmus.docx). The PDF was independently typeset and all five pages visually reviewed; native Word pagination was not verified.
+- [Current complete English report (Word)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
+- [Current complete English report (43-page PDF)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf): includes all completed follow-ups, external-transfer limitations, empirical validation-curve checks and interpretation/questions for all 26 figures. This supersedes the earlier separate results companion.
+- [Report contents and verification notes](docs/RESULTS_UPDATE.md)
+- [Turkish defense study guide](research/DEFENSE_GUIDE_TR.md)
 
 ## Scope and limitations
 
