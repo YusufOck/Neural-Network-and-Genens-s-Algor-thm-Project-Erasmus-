@@ -20,9 +20,9 @@ def build(destination=DESTINATION):
         config["selected_checkpoints"], config["training_config"], config["internal_audit_config"],
         config["external_audit_config"], config["crc_config"], config["split_manifest"],
         config["historical_internal_manifest"], config["historical_external_summary"], config["historical_crc_summary"],
-        str(Path(config["historical_crc_summary"]).with_name("predictions.json")),
-        str(Path(config["training_evidence_dir"]) / "training_summary.json"),
-        str(Path(config["training_evidence_dir"]) / "evidence_hash_manifest.json"),
+        Path(config["historical_crc_summary"]).with_name("predictions.json").as_posix(),
+        (Path(config["training_evidence_dir"]) / "training_summary.json").as_posix(),
+        (Path(config["training_evidence_dir"]) / "evidence_hash_manifest.json").as_posix(),
     }
     pins = {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in sorted(paths)}
     cells = []

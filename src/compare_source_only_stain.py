@@ -128,7 +128,7 @@ def freeze(args, stage: str):
                     config["internal_audit_config"], config["external_audit_config"], config["crc_config"],
                     config["historical_internal_manifest"], config["historical_external_summary"],
                     config["historical_crc_summary"],
-                    str(Path(config["historical_crc_summary"]).with_name("predictions.json"))]
+                    Path(config["historical_crc_summary"]).with_name("predictions.json").as_posix()]
     crc_config = read_json(resolve_project_path(config["crc_config"]))
     dependencies.extend(crc_config["dependencies"])
     frozen = {"training_summary_sha256": sha256_file(training / "training_summary.json"),
@@ -491,7 +491,7 @@ def crc(args):
     results = {"historical": {"native_26_way": historical["native_26_way_metrics"],
                                "restricted_colon_2_way_diagnostic": historical["restricted_colon_2_way_metrics"],
                                "native_predictions_outside_colon_leaves": historical["native_predictions_outside_colon_leaves"]}}
-    historical_rows = read_json(resolve_project_path(str(Path(config["historical_crc_summary"]).with_name("predictions.json"))))["rows"]
+    historical_rows = read_json(resolve_project_path(Path(config["historical_crc_summary"]).with_name("predictions.json").as_posix()))["rows"]
     probabilities = {"historical": historical_rows}
     for arm in config["arms"]:
         folder = output / arm

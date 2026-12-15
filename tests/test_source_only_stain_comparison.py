@@ -325,6 +325,7 @@ class SourceOnlyComparisonTests(unittest.TestCase):
             self.assertEqual(len(report["results"]["stain"]), 16)
 
     def test_notebook_compiles_and_primary_stages_do_not_train(self):
+        import ast
         sys.path.insert(0, str(ROOT / "scripts"))
         from build_source_only_stain_comparison_notebook import build
         with tempfile.TemporaryDirectory() as temp:
@@ -339,6 +340,10 @@ class SourceOnlyComparisonTests(unittest.TestCase):
         self.assertIn("--stage', 'preflight'", code[2])
         self.assertNotIn("'--stage', 'train'", "\n".join(code))
         self.assertIn(sha256_file(ROOT / "src/compare_source_only_stain.py"), code[1])
+        tree = ast.parse(code[1])
+        pins = next(ast.literal_eval(node.value) for node in tree.body if isinstance(node, ast.Assign)
+                    and any(isinstance(target, ast.Name) and target.id == "PINNED" for target in node.targets))
+        self.assertTrue(all("\\" not in name for name in pins), "Colab dependency paths must use forward slashes")
 
     def test_transient_pointer_lock_is_retried_without_changing_content(self):
         with tempfile.TemporaryDirectory() as temp:
