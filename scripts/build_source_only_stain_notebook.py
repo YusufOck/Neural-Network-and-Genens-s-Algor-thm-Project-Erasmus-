@@ -179,7 +179,8 @@ for arm in CONFIG['arms']:
         assert file_hash(OUTPUT_DIR / arm / 'best_model.pth') == result['checkpoint_sha256']
     print(arm, '| epochs:', result['epochs_completed'], '| eligible:', result['eligible_checkpoint'], '| best:', result['best'])
 evidence = sorted(p for p in OUTPUT_DIR.rglob('*') if p.is_file()
-                  and p.suffix.lower() not in ('.pth', '.tmp') and p.name != 'evidence_hash_manifest.json')
+                  and p.suffix.lower() not in ('.pth', '.tmp') and p.name != 'evidence_hash_manifest.json'
+                  and 'comparison' not in p.relative_to(OUTPUT_DIR).parts)
 manifest = {'status': 'source_only_stain_training_evidence', 'test_evaluated': False, 'external_evaluated': False,
             'artifacts': [{'name': p.relative_to(OUTPUT_DIR).as_posix(), 'sha256': file_hash(p), 'size_bytes': p.stat().st_size} for p in evidence]}
 manifest_path = OUTPUT_DIR / 'evidence_hash_manifest.json'

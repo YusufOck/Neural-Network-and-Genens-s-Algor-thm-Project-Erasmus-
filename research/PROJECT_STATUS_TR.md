@@ -17,6 +17,9 @@ Son güncelleme: 2026-12-15
 - Sonraki işlem, iki sabit checkpoint için eğitim yapmayan test/dış veri karşılaştırmasını
   hazırlamak. Yeni dış başarı henüz bilinmiyor; eski sonuçlar ve split korunuyor.
 - Kanıt: [eğitim sonucu](SOURCE_ONLY_STAIN_TRAINING_V1_RESULT_TR.md).
+- Karşılaştırma uygulaması hazır: [ayrı değerlendirme Colab'ı](../docs/SOURCE_ONLY_STAIN_COMPARISON.md).
+  İlk 3 kod hücresi model/kanıt doğrular; 4–5 CRC, 6–7 LungHist700, 8–9 bütün iç test.
+  Gerçek Drive ağırlıklarıyla preflight ve yeni test/dış veri tahminleri henüz çalıştırılmadı.
 - Tasarım ve kullanım: [Source-only stain training](../docs/SOURCE_ONLY_STAIN_TRAINING.md).
 
 Bu dosya, küçük bir pilotun yanlışlıkla bütün veri setinde tamamlanmış bir denetim gibi

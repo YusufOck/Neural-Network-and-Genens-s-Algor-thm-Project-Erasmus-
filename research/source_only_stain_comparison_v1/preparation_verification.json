@@ -1,0 +1,28 @@
+{
+  "status": "source_only_stain_comparison_prepared_real_inference_pending",
+  "date": "2026-12-15",
+  "local_python": "3.10",
+  "focused_comparison_tests_passed": 9,
+  "source_only_training_regression_tests_passed": 7,
+  "notebook_code_cell_count": 9,
+  "checks": [
+    "Frozen checkpoint substitution rejected before model inference",
+    "Preflight loads both models without any forward pass",
+    "CRC inference resumes after a committed chunk and matches fresh fixture predictions",
+    "Completed-stage integrity checked without repeating model inference",
+    "Lung chunk identity,26-way native probabilities and corrupt-cache rejection checked",
+    "All four LungHist input variants exercised on synthetic fixtures",
+    "All16 internal conditions exercised on four-image synthetic fixtures",
+    "Transient Windows atomic-pointer lock retried without changing data",
+    "Nine notebook code cells compile, stage flags startFalse and current dependency pins match"
+  ],
+  "inference_choices": 26,
+  "supplied_organ": false,
+  "real_model_training_started_by_this_preparation": false,
+  "actual_drive_checkpoint_preflight_completed": false,
+  "real_crc_inference_completed": false,
+  "real_lunghist_inference_completed": false,
+  "real_internal_comparison_completed": false,
+  "fixture_scores_are_not_model_performance": true,
+  "next_step": "Open the comparison Colab onT4; run code cells1-3, then CRCcell4 after successful preflight, and download the CRCevidence withcell5."
+}

@@ -22,7 +22,9 @@ random-search comparison.
 epochs. The [verified training evidence](research/model_results/resnet18_source_only_stain_training_v1/README.md)
 shows mean stain-proxy validation macro-F1 of 99.1457% versus 98.8336% for the matched control,
 with a small clean-validation tradeoff. All 26 prediction choices remain active, without external
-training data or supplied organ. New test/external comparisons remain pending.
+training data or supplied organ. New test/external comparisons remain pending; their
+[inference-only Colab workflow](docs/SOURCE_ONLY_STAIN_COMPARISON.md) is prepared, with separate
+CRC, LungHist700 and complete internal stages.
 
 | Item | Verified value |
 |---|---:|

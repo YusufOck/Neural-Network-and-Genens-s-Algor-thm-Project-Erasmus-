@@ -5,6 +5,9 @@ Both arms completed six epochs. The [training result and frozen checkpoint refer
 are available. Test/external comparisons for these new weights remain pending. The instructions
 below document the completed training workflow; do not start a duplicate run.
 
+Use the [separate comparison workflow](SOURCE_ONLY_STAIN_COMPARISON.md) for the next step;
+its preflight does not train or require the original dataset ZIP.
+
 [Open the training notebook in Colab](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_source_only_stain_colab.ipynb).
 
 ## Question and scope
