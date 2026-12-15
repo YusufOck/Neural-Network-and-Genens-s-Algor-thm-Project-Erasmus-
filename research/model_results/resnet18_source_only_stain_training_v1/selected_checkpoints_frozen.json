@@ -1,0 +1,62 @@
+{
+  "status": "validation_selected_checkpoints_frozen_for_comparison",
+  "experiment_id": "resnet18_source_only_stain_training_v1",
+  "package_sha256": "4639edd1b72541bd4f4e0e9a06c3eed0d1b87f2fb3ad40975a61ed67d7624274",
+  "training_contract_sha256": "c507a52c58d9265d6c80b3a04c24db43a3724307b00648758151e754232df882",
+  "config_sha256": "6e46847d2ed60a24397aed548167e05c086f5234df561f26a15c0a599dd44bb3",
+  "split_sha256": "999bf7a9bd1bba9f2957a9db0e13ae72adb3ecb8fdbc1f33cce40b083c1cf171",
+  "init_checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "class_names": [
+    "all_benign",
+    "all_early",
+    "all_pre",
+    "all_pro",
+    "brain_glioma",
+    "brain_menin",
+    "brain_tumor",
+    "breast_benign",
+    "breast_malignant",
+    "cervix_dyk",
+    "cervix_koc",
+    "cervix_mep",
+    "cervix_pab",
+    "cervix_sfi",
+    "colon_aca",
+    "colon_bnt",
+    "kidney_normal",
+    "kidney_tumor",
+    "lung_aca",
+    "lung_bnt",
+    "lung_scc",
+    "lymph_cll",
+    "lymph_fl",
+    "lymph_mcl",
+    "oral_normal",
+    "oral_scc"
+  ],
+  "prediction_choices": 26,
+  "organ_input": false,
+  "arms": {
+    "control": {
+      "selected_epoch": 2,
+      "drive_relative_path": "NNGA_OUTPUTS/resnet18_source_only_stain_training_v1/control/best_model.pth",
+      "checkpoint_sha256": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e"
+    },
+    "stain": {
+      "selected_epoch": 5,
+      "drive_relative_path": "NNGA_OUTPUTS/resnet18_source_only_stain_training_v1/stain/best_model.pth",
+      "checkpoint_sha256": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e"
+    }
+  },
+  "test_evaluated": false,
+  "external_evaluated": false,
+  "checkpoint_bytes_reverified_locally": false,
+  "next_stage_must_verify_drive_weights_against_these_hashes": true,
+  "evaluation_scope": [
+    "original19500_test_clean",
+    "all16_existing_internal_robustness_conditions",
+    "LungHist700_all691_all4_existing_variants",
+    "CRC7K_all1974_eligible_native26"
+  ],
+  "reselection_from_test_or_external": false
+}

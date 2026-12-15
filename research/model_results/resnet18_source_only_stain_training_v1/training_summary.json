@@ -1,0 +1,59 @@
+{
+  "status": "source_only_stain_training_complete",
+  "arms": {
+    "control": {
+      "status": "source_only_stain_arm_training_complete",
+      "arm": "control",
+      "training_contract_sha256": "c507a52c58d9265d6c80b3a04c24db43a3724307b00648758151e754232df882",
+      "epochs_completed": 6,
+      "eligible_checkpoint": true,
+      "best": {
+        "epoch": 2,
+        "train_loss": 0.0037998113755977857,
+        "train_accuracy": 0.9987032967032967,
+        "train_macro_f1": 0.9987031970457496,
+        "clean_validation_macro_f1": 0.9976405272629927,
+        "clean_validation_loss": 0.007536484525408604,
+        "clean_validation_accuracy": 0.9976410256410256,
+        "corrupted_validation_macro_f1": 0.9883363100948563,
+        "selection_score": 0.9929884186789245,
+        "eligible": true,
+        "learning_rate": 3e-05,
+        "checkpoint_file": "selected_epoch_02.pth",
+        "checkpoint_sha256": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e"
+      },
+      "checkpoint_sha256": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e",
+      "test_evaluated": false,
+      "external_evaluated": false
+    },
+    "stain": {
+      "status": "source_only_stain_arm_training_complete",
+      "arm": "stain",
+      "training_contract_sha256": "c507a52c58d9265d6c80b3a04c24db43a3724307b00648758151e754232df882",
+      "epochs_completed": 6,
+      "eligible_checkpoint": true,
+      "best": {
+        "epoch": 5,
+        "train_loss": 0.004532205743326296,
+        "train_accuracy": 0.9983736263736264,
+        "train_macro_f1": 0.9983735629502406,
+        "clean_validation_macro_f1": 0.9973840540677921,
+        "clean_validation_loss": 0.00814106184217991,
+        "clean_validation_accuracy": 0.9973846153846154,
+        "corrupted_validation_macro_f1": 0.9914574008808275,
+        "selection_score": 0.9944207274743098,
+        "eligible": true,
+        "learning_rate": 3e-05,
+        "checkpoint_file": "selected_epoch_05.pth",
+        "checkpoint_sha256": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e"
+      },
+      "checkpoint_sha256": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e",
+      "test_evaluated": false,
+      "external_evaluated": false
+    }
+  },
+  "training_contract_sha256": "c507a52c58d9265d6c80b3a04c24db43a3724307b00648758151e754232df882",
+  "test_evaluated": false,
+  "external_evaluated": false,
+  "ready_for_comparison": true
+}

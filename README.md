@@ -18,10 +18,11 @@ random-search comparison.
 
 ## Project at a glance
 
-**Current follow-up —14 December2026:** a bounded source-only H&E augmentation experiment
-is [prepared for Colab](docs/SOURCE_ONLY_STAIN_TRAINING.md). It retains all26 prediction choices
-and uses no external training data or supplied organ. Training and follow-up evaluations have
-not run; no new accuracy result is claimed.
+**Current follow-up — 15 December 2026:** both source-only H&E training arms completed six
+epochs. The [verified training evidence](research/model_results/resnet18_source_only_stain_training_v1/README.md)
+shows mean stain-proxy validation macro-F1 of 99.1457% versus 98.8336% for the matched control,
+with a small clean-validation tradeoff. All 26 prediction choices remain active, without external
+training data or supplied organ. New test/external comparisons remain pending.
 
 | Item | Verified value |
 |---|---:|

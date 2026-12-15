@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "experiment_id": "resnet18_source_only_stain_training_v1",
+  "experiment_type": "exploratory_source_only_matched_stain_augmentation",
+  "seed": 42,
+  "model": "resnet18",
+  "dropout": 0.3,
+  "trainable_scope": "layer4_and_fc_only",
+  "trainable_parameter_count": 8407066,
+  "image_size": 224,
+  "batch_size": 32,
+  "workers": 2,
+  "epochs": 6,
+  "checkpoint_every_batches": 250,
+  "learning_rate": 3e-05,
+  "weight_decay": 0.0001,
+  "scheduler": {
+    "factor": 0.5,
+    "patience": 2
+  },
+  "arms": [
+    "control",
+    "stain"
+  ],
+  "init_checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "initialization_note": "Both arms start from the already trained original last-block checkpoint, not from either prior robustness arm.",
+  "split_manifest": "research/splits/practical_leakage_reduced_split_v1.csv",
+  "split_sha256": "999bf7a9bd1bba9f2957a9db0e13ae72adb3ecb8fdbc1f33cce40b083c1cf171",
+  "live_config": "config/live_demo_resnet18_lastblock_v1.json",
+  "train_count": 91000,
+  "validation_count": 19500,
+  "train_per_leaf": 3500,
+  "validation_per_leaf": 750,
+  "histology_leaves": [
+    "breast_benign",
+    "breast_malignant",
+    "colon_aca",
+    "colon_bnt",
+    "lung_aca",
+    "lung_bnt",
+    "lung_scc",
+    "lymph_cll",
+    "lymph_fl",
+    "lymph_mcl",
+    "oral_normal",
+    "oral_scc"
+  ],
+  "validation_proxy_per_leaf": 100,
+  "clean_validation_macro_f1_floor": 0.985,
+  "selection_score": "0.5_full_clean_26class_macro_f1_plus_0.5_mean_four_stain_proxy_supported12_macro_f1",
+  "tie_rule": "earliest_epoch",
+  "stain_policy": {
+    "probability": 0.75,
+    "gain_range": [
+      0.8,
+      1.2
+    ],
+    "bias_range": [
+      -0.02,
+      0.02
+    ],
+    "basis": "fixed_approximate_HE_residual_OD",
+    "templates_or_target_statistics": false
+  },
+  "validation_variants": [
+    {
+      "id": "he_h_low",
+      "gains": [
+        0.8,
+        1.0
+      ],
+      "biases": [
+        -0.02,
+        0.0
+      ]
+    },
+    {
+      "id": "he_h_high",
+      "gains": [
+        1.2,
+        1.0
+      ],
+      "biases": [
+        0.02,
+        0.0
+      ]
+    },
+    {
+      "id": "he_e_low",
+      "gains": [
+        1.0,
+        0.8
+      ],
+      "biases": [
+        0.0,
+        -0.02
+      ]
+    },
+    {
+      "id": "he_e_high",
+      "gains": [
+        1.0,
+        1.2
+      ],
+      "biases": [
+        0.0,
+        0.02
+      ]
+    }
+  ],
+  "evaluation_contract": {
+    "inference": "Identical RGB224 bilinear/ImageNet preprocessing and unrestricted26-way argmax for every input; no supplied organ.",
+    "after_freeze_only": [
+      "original19500_test_clean",
+      "all16_existing_internal_robustness_conditions",
+      "LungHist700_all691_all4_existing_variants",
+      "CRC7K_all1974_eligible_native26"
+    ],
+    "external_training_or_selection": false,
+    "repeat_until_target_accuracy": false,
+    "preserve_all_results": true
+  },
+  "limitations": [
+    "Designed after observing poor external results; this is exploratory follow-up, not a new blinded external validation.",
+    "Only the existing Multi Cancer training partition supplies weight updates; original validation supplies checkpoint selection.",
+    "Validation proxy contains only12 histology leaves, but inference still compares all26 logits and other predicted leaves are errors.",
+    "Fixed stain directions and intensity masks approximate color variation; they do not simulate every acquisition, tissue or scale shift.",
+    "No crop, external stain template, target statistics, organ input or external training images are used.",
+    "No external accuracy threshold is promised; the completed matched comparison must be reported regardless of outcome."
+  ],
+  "references": [
+    "https://doi.org/10.1016/j.media.2019.101544",
+    "https://arxiv.org/abs/1902.06543"
+  ]
+}

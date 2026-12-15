@@ -1,0 +1,926 @@
+{
+  "clean": {
+    "accuracy": 0.9973846153846154,
+    "macro_f1": 0.9973840540677921,
+    "balanced_accuracy": 0.9973846153846153,
+    "per_class": {
+      "all_benign": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "all_early": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "all_pre": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "all_pro": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "brain_glioma": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "brain_menin": {
+        "support": 750,
+        "precision": 0.9973297730307076,
+        "recall": 0.996,
+        "f1": 0.9966644429619747
+      },
+      "brain_tumor": {
+        "support": 750,
+        "precision": 0.996005326231691,
+        "recall": 0.9973333333333333,
+        "f1": 0.9966688874083943
+      },
+      "breast_benign": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 0.984,
+        "f1": 0.9919354838709677
+      },
+      "breast_malignant": {
+        "support": 750,
+        "precision": 0.985545335085414,
+        "recall": 1.0,
+        "f1": 0.9927200529450695
+      },
+      "cervix_dyk": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "cervix_koc": {
+        "support": 750,
+        "precision": 0.9986684420772304,
+        "recall": 1.0,
+        "f1": 0.999333777481679
+      },
+      "cervix_mep": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "cervix_pab": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "cervix_sfi": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "colon_aca": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "colon_bnt": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "kidney_normal": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "kidney_tumor": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lung_aca": {
+        "support": 750,
+        "precision": 0.9986684420772304,
+        "recall": 1.0,
+        "f1": 0.999333777481679
+      },
+      "lung_bnt": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lung_scc": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 0.9986666666666667,
+        "f1": 0.9993328885923949
+      },
+      "lymph_cll": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 0.9946666666666667,
+        "f1": 0.9973262032085561
+      },
+      "lymph_fl": {
+        "support": 750,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "lymph_mcl": {
+        "support": 750,
+        "precision": 0.9946949602122016,
+        "recall": 1.0,
+        "f1": 0.9973404255319148
+      },
+      "oral_normal": {
+        "support": 750,
+        "precision": 0.9712418300653595,
+        "recall": 0.9906666666666667,
+        "f1": 0.9808580858085809
+      },
+      "oral_scc": {
+        "support": 750,
+        "precision": 0.9904761904761905,
+        "recall": 0.9706666666666667,
+        "f1": 0.9804713804713805
+      }
+    },
+    "macro_average_over": [
+      "all_benign",
+      "all_early",
+      "all_pre",
+      "all_pro",
+      "brain_glioma",
+      "brain_menin",
+      "brain_tumor",
+      "breast_benign",
+      "breast_malignant",
+      "cervix_dyk",
+      "cervix_koc",
+      "cervix_mep",
+      "cervix_pab",
+      "cervix_sfi",
+      "colon_aca",
+      "colon_bnt",
+      "kidney_normal",
+      "kidney_tumor",
+      "lung_aca",
+      "lung_bnt",
+      "lung_scc",
+      "lymph_cll",
+      "lymph_fl",
+      "lymph_mcl",
+      "oral_normal",
+      "oral_scc"
+    ],
+    "prediction_choices": 26,
+    "loss": 0.00814106184217991
+  },
+  "corrupted": {
+    "he_h_low": {
+      "accuracy": 0.99,
+      "macro_f1": 0.9899983746968131,
+      "balanced_accuracy": 0.9899999999999999,
+      "per_class": {
+        "all_benign": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_early": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pre": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pro": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_glioma": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_menin": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "breast_benign": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 0.97,
+          "f1": 0.9847715736040609
+        },
+        "breast_malignant": {
+          "support": 100,
+          "precision": 0.970873786407767,
+          "recall": 1.0,
+          "f1": 0.9852216748768473
+        },
+        "cervix_dyk": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_koc": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_mep": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_pab": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_sfi": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "colon_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "colon_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "kidney_normal": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "kidney_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "lung_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_scc": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_cll": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 0.97,
+          "f1": 0.9847715736040609
+        },
+        "lymph_fl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_mcl": {
+          "support": 100,
+          "precision": 0.970873786407767,
+          "recall": 1.0,
+          "f1": 0.9852216748768473
+        },
+        "oral_normal": {
+          "support": 100,
+          "precision": 0.9607843137254902,
+          "recall": 0.98,
+          "f1": 0.9702970297029702
+        },
+        "oral_scc": {
+          "support": 100,
+          "precision": 0.9795918367346939,
+          "recall": 0.96,
+          "f1": 0.9696969696969697
+        }
+      },
+      "macro_average_over": [
+        "breast_benign",
+        "breast_malignant",
+        "colon_aca",
+        "colon_bnt",
+        "lung_aca",
+        "lung_bnt",
+        "lung_scc",
+        "lymph_cll",
+        "lymph_fl",
+        "lymph_mcl",
+        "oral_normal",
+        "oral_scc"
+      ],
+      "prediction_choices": 26,
+      "loss": 0.039401502399573095
+    },
+    "he_h_high": {
+      "accuracy": 0.9908333333333333,
+      "macro_f1": 0.990832854129684,
+      "balanced_accuracy": 0.9908333333333333,
+      "per_class": {
+        "all_benign": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_early": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pre": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pro": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_glioma": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_menin": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "breast_benign": {
+          "support": 100,
+          "precision": 0.9897959183673469,
+          "recall": 0.97,
+          "f1": 0.9797979797979798
+        },
+        "breast_malignant": {
+          "support": 100,
+          "precision": 0.9705882352941176,
+          "recall": 0.99,
+          "f1": 0.9801980198019802
+        },
+        "cervix_dyk": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_koc": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_mep": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_pab": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_sfi": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "colon_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "colon_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "kidney_normal": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "kidney_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "lung_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_scc": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_cll": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_fl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_mcl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "oral_normal": {
+          "support": 100,
+          "precision": 0.9603960396039604,
+          "recall": 0.97,
+          "f1": 0.9651741293532338
+        },
+        "oral_scc": {
+          "support": 100,
+          "precision": 0.9696969696969697,
+          "recall": 0.96,
+          "f1": 0.964824120603015
+        }
+      },
+      "macro_average_over": [
+        "breast_benign",
+        "breast_malignant",
+        "colon_aca",
+        "colon_bnt",
+        "lung_aca",
+        "lung_bnt",
+        "lung_scc",
+        "lymph_cll",
+        "lymph_fl",
+        "lymph_mcl",
+        "oral_normal",
+        "oral_scc"
+      ],
+      "prediction_choices": 26,
+      "loss": 0.03196774643949861
+    },
+    "he_e_low": {
+      "accuracy": 0.9925,
+      "macro_f1": 0.9924989373234038,
+      "balanced_accuracy": 0.9925,
+      "per_class": {
+        "all_benign": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_early": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pre": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pro": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_glioma": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_menin": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "breast_benign": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 0.97,
+          "f1": 0.9847715736040609
+        },
+        "breast_malignant": {
+          "support": 100,
+          "precision": 0.970873786407767,
+          "recall": 1.0,
+          "f1": 0.9852216748768473
+        },
+        "cervix_dyk": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_koc": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_mep": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_pab": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_sfi": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "colon_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "colon_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "kidney_normal": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "kidney_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "lung_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_scc": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_cll": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_fl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_mcl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "oral_normal": {
+          "support": 100,
+          "precision": 0.9607843137254902,
+          "recall": 0.98,
+          "f1": 0.9702970297029702
+        },
+        "oral_scc": {
+          "support": 100,
+          "precision": 0.9795918367346939,
+          "recall": 0.96,
+          "f1": 0.9696969696969697
+        }
+      },
+      "macro_average_over": [
+        "breast_benign",
+        "breast_malignant",
+        "colon_aca",
+        "colon_bnt",
+        "lung_aca",
+        "lung_bnt",
+        "lung_scc",
+        "lymph_cll",
+        "lymph_fl",
+        "lymph_mcl",
+        "oral_normal",
+        "oral_scc"
+      ],
+      "prediction_choices": 26,
+      "loss": 0.030750623626827008
+    },
+    "he_e_high": {
+      "accuracy": 0.9925,
+      "macro_f1": 0.9924994373734091,
+      "balanced_accuracy": 0.9925,
+      "per_class": {
+        "all_benign": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_early": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pre": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "all_pro": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_glioma": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_menin": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brain_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "breast_benign": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 0.97,
+          "f1": 0.9847715736040609
+        },
+        "breast_malignant": {
+          "support": 100,
+          "precision": 0.970873786407767,
+          "recall": 1.0,
+          "f1": 0.9852216748768473
+        },
+        "cervix_dyk": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_koc": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_mep": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_pab": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cervix_sfi": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "colon_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "colon_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "kidney_normal": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "kidney_tumor": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "lung_aca": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_bnt": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lung_scc": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_cll": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_fl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lymph_mcl": {
+          "support": 100,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "oral_normal": {
+          "support": 100,
+          "precision": 0.97,
+          "recall": 0.97,
+          "f1": 0.97
+        },
+        "oral_scc": {
+          "support": 100,
+          "precision": 0.97,
+          "recall": 0.97,
+          "f1": 0.97
+        }
+      },
+      "macro_average_over": [
+        "breast_benign",
+        "breast_malignant",
+        "colon_aca",
+        "colon_bnt",
+        "lung_aca",
+        "lung_bnt",
+        "lung_scc",
+        "lymph_cll",
+        "lymph_fl",
+        "lymph_mcl",
+        "oral_normal",
+        "oral_scc"
+      ],
+      "prediction_choices": 26,
+      "loss": 0.03174404844316551
+    }
+  },
+  "selection": {
+    "epoch": 5,
+    "train_loss": 0.004532205743326296,
+    "train_accuracy": 0.9983736263736264,
+    "train_macro_f1": 0.9983735629502406,
+    "clean_validation_macro_f1": 0.9973840540677921,
+    "clean_validation_loss": 0.00814106184217991,
+    "clean_validation_accuracy": 0.9973846153846154,
+    "corrupted_validation_macro_f1": 0.9914574008808275,
+    "selection_score": 0.9944207274743098,
+    "eligible": true,
+    "learning_rate": 3e-05
+  }
+}

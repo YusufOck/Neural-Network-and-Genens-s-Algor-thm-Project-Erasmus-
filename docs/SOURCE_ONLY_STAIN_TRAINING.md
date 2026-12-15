@@ -1,7 +1,9 @@
 # Source-only stain augmentation: controlled training preparation
 
-Prepared 14 December 2026. **Training infrastructure and source-image color previews are
-available; the real two-arm training and all subsequent comparisons have not run.**
+Prepared 14 December 2026; **training completed and its evidence was verified on 15 December**.
+Both arms completed six epochs. The [training result and frozen checkpoint references](../research/model_results/resnet18_source_only_stain_training_v1/README.md)
+are available. Test/external comparisons for these new weights remain pending. The instructions
+below document the completed training workflow; do not start a duplicate run.
 
 [Open the training notebook in Colab](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_source_only_stain_colab.ipynb).
 
@@ -115,5 +117,5 @@ Keep the original model as descriptive context and report both arms, per-class r
 balanced accuracy and image examples regardless of improvement. The external cohorts have
 already been inspected, so this is exploratory follow-up rather than a new blinded validation.
 
-No experiment outcome is reported in this preparation document. Existing report files and
-historical result packages are not replaced by the new training scaffold.
+The linked training result reports validation outcomes only. Existing report files and
+historical result packages are not replaced by this follow-up experiment.

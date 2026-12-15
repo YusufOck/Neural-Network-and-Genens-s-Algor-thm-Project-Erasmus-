@@ -1,0 +1,13 @@
+{
+  "status": "source_only_stain_training_preview_complete",
+  "training_started": false,
+  "config_sha256": "6e46847d2ed60a24397aed548167e05c086f5234df561f26a15c0a599dd44bb3",
+  "split_sha256": "999bf7a9bd1bba9f2957a9db0e13ae72adb3ecb8fdbc1f33cce40b083c1cf171",
+  "train_only_image_content_sha256": "218554849b44fea2718db2f4a41aa83758a80eaadde1784dc5587e61f4bbef9d",
+  "sample_count": 26,
+  "histology_count": 12,
+  "non_histology_max_mean_abs_change": 0.0,
+  "test_images_opened": 0,
+  "external_images_opened": 0,
+  "purpose": "Color policy QC only; not training, model inference or medical validation."
+}

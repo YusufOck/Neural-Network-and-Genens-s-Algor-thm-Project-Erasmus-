@@ -1,0 +1,20 @@
+{
+  "status": "source_only_stain_training_preflight_complete",
+  "train": 91000,
+  "validation": 19500,
+  "stain_validation_proxy": 1200,
+  "test_images_opened": 0,
+  "external_images_used": 0,
+  "prediction_choices": 26,
+  "histology_training_images": 42000,
+  "maximum_optimizer_updates_per_arm": 17064,
+  "trainable_parameters": 8407066,
+  "arms": [
+    "control",
+    "stain"
+  ],
+  "epochs_per_arm": 6,
+  "clean_macro_f1_floor": 0.985,
+  "training_started": false,
+  "training_contract_sha256": "c507a52c58d9265d6c80b3a04c24db43a3724307b00648758151e754232df882"
+}

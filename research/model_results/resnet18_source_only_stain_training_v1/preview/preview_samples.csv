@@ -1,0 +1,27 @@
+relative_path,main_class,subclass,split,family_id,family_size,family_sources,stain_policy_applied,mean_abs_rgb_change
+ALL/all_benign/all_benign_0816.jpg,ALL,all_benign,train,fam_11eaf988f4ddb3e9b4bd,1,singleton,False,0.0
+ALL/all_early/all_early_0423.jpg,ALL,all_early,train,fam_bc3cb1a56c0c0ad7d5e5,1,singleton,False,0.0
+ALL/all_pre/all_pre_1368.jpg,ALL,all_pre,train,fam_b00bee68486109415f94,1,singleton,False,0.0
+ALL/all_pro/all_pro_4755.jpg,ALL,all_pro,train,fam_dc2b76da2d55def4c3e3,1,singleton,False,0.0
+Brain Cancer/brain_glioma/brain_glioma_2085.jpg,Brain Cancer,brain_glioma,train,fam_332c283bcb6785bc222a,1,singleton,False,0.0
+Brain Cancer/brain_menin/brain_menin_3207.jpg,Brain Cancer,brain_menin,train,fam_b7ffbf3f417d4f1029f2,1,singleton,False,0.0
+Brain Cancer/brain_tumor/brain_tumor_0246.jpg,Brain Cancer,brain_tumor,train,fam_d3a21db3c3f52d27c1d3,1,singleton,False,0.0
+Breast Cancer/breast_benign/breast_benign_4585.jpg,Breast Cancer,breast_benign,train,fam_67035ef2ad135446a2ae,1,singleton,True,3.411650988520408
+Breast Cancer/breast_malignant/breast_malignant_1614.jpg,Breast Cancer,breast_malignant,train,fam_35059ed3d52fbf0cc804,1,singleton,True,2.2965029761904763
+Cervical Cancer/cervix_dyk/cervix_dyk_4917.jpg,Cervical Cancer,cervix_dyk,train,fam_ed9a326bf8ab62259942,1,singleton,False,0.0
+Cervical Cancer/cervix_koc/cervix_koc_1870.jpg,Cervical Cancer,cervix_koc,train,fam_a084686cd84ab543911e,1,singleton,False,0.0
+Cervical Cancer/cervix_mep/cervix_mep_3926.jpg,Cervical Cancer,cervix_mep,train,fam_a63c90f24a7a4acdff58,1,singleton,False,0.0
+Cervical Cancer/cervix_pab/cervix_pab_1051.jpg,Cervical Cancer,cervix_pab,train,fam_4630bc1d445dbf836660,1,singleton,False,0.0
+Cervical Cancer/cervix_sfi/cervix_sfi_0375.jpg,Cervical Cancer,cervix_sfi,train,fam_5e4eb08a599b57b7479e,1,singleton,False,0.0
+Lung and Colon Cancer/colon_aca/colon_aca_3247.jpg,Lung and Colon Cancer,colon_aca,train,fam_0c71c0dc974ba630c18d,1,singleton,True,0.9373937074829932
+Lung and Colon Cancer/colon_bnt/colon_bnt_1770.jpg,Lung and Colon Cancer,colon_bnt,train,fam_5b2a584522b848c0e185,1,singleton,True,3.121884300595238
+Kidney Cancer/kidney_normal/kidney_normal_3810.jpg,Kidney Cancer,kidney_normal,train,fam_887742a3c9e180dfb63e,1,singleton,False,0.0
+Kidney Cancer/kidney_tumor/kidney_tumor_4984.jpg,Kidney Cancer,kidney_tumor,train,fam_ee6d8839f8c0f607a29c,1,singleton,False,0.0
+Lung and Colon Cancer/lung_aca/lung_aca_1574.jpg,Lung and Colon Cancer,lung_aca,train,fam_c1ee01d753bb6852bdd0,1,singleton,True,2.027941645408163
+Lung and Colon Cancer/lung_bnt/lung_bnt_1041.jpg,Lung and Colon Cancer,lung_bnt,train,fam_79e2a9cd897eee6ac655,1,singleton,True,2.946588010204082
+Lung and Colon Cancer/lung_scc/lung_scc_1245.jpg,Lung and Colon Cancer,lung_scc,train,fam_7e224bc307991aa301f6,1,singleton,True,5.2869366496598635
+Lymphoma/lymph_cll/lymph_cll_3041.jpg,Lymphoma,lymph_cll,train,fam_cf18176f603dea307dcb,1,singleton,True,10.46034624787415
+Lymphoma/lymph_fl/lymph_fl_3057.jpg,Lymphoma,lymph_fl,train,fam_2e81b78e81ef67c7ae05,1,singleton,True,3.3496758078231292
+Lymphoma/lymph_mcl/lymph_mcl_0576.jpg,Lymphoma,lymph_mcl,train,fam_0d8797717c26e5a55213,1,singleton,True,3.6769238945578233
+Oral Cancer/oral_normal/oral_normal_1020.jpg,Oral Cancer,oral_normal,train,fam_877f8b63c04a08c6d07a,1,singleton,True,6.593962585034014
+Oral Cancer/oral_scc/oral_scc_2420.jpg,Oral Cancer,oral_scc,train,fam_d01b589336c719cfbb3c,1,singleton,True,3.371459130527211

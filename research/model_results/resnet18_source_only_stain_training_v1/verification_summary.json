@@ -1,0 +1,61 @@
+{
+  "status": "source_only_stain_training_package_verified",
+  "package_sha256": "4639edd1b72541bd4f4e0e9a06c3eed0d1b87f2fb3ad40975a61ed67d7624274",
+  "artifact_count": 24,
+  "training_contract_sha256": "c507a52c58d9265d6c80b3a04c24db43a3724307b00648758151e754232df882",
+  "histories_verified": 2,
+  "epochs_per_arm": 6,
+  "validation_proxy_rows_verified": 1200,
+  "proxy_selection_reproduced": true,
+  "checkpoint_selection_reproduced": true,
+  "validation_aggregate_arithmetic_verified": true,
+  "checkpoint_bytes_in_package": false,
+  "raw_validation_predictions_in_package": false,
+  "test_evaluated": false,
+  "external_evaluated": false,
+  "limitations": [
+    "Aggregate validation arithmetic was checked; per-image validation predictions are not packaged.",
+    "Checkpoint bytes remain in Drive and will be SHA-256 verified by the comparison stage.",
+    "The recorded source-image content digest was not recomputed in this package-only audit."
+  ],
+  "arms": {
+    "control": {
+      "selected_epoch": 2,
+      "epochs_completed": 6,
+      "clean_validation_accuracy": 0.9976410256410256,
+      "clean_validation_errors": 46,
+      "clean_validation_macro_f1": 0.9976405272629927,
+      "corrupted_validation_macro_f1": 0.9883363100948563,
+      "selection_score": 0.9929884186789245,
+      "checkpoint_sha256": "03adad9e0fa961e897486377ddcf59ae38562606727091a198166f2654fc892e",
+      "by_corruption": {
+        "he_h_low": 0.980848345161331,
+        "he_h_high": 0.9899984580197234,
+        "he_e_low": 0.9916653330374334,
+        "he_e_high": 0.9908331041609374
+      }
+    },
+    "stain": {
+      "selected_epoch": 5,
+      "epochs_completed": 6,
+      "clean_validation_accuracy": 0.9973846153846154,
+      "clean_validation_errors": 51,
+      "clean_validation_macro_f1": 0.9973840540677921,
+      "corrupted_validation_macro_f1": 0.9914574008808275,
+      "selection_score": 0.9944207274743098,
+      "checkpoint_sha256": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e",
+      "by_corruption": {
+        "he_h_low": 0.9899983746968131,
+        "he_h_high": 0.990832854129684,
+        "he_e_low": 0.9924989373234038,
+        "he_e_high": 0.9924994373734091
+      }
+    }
+  },
+  "stain_minus_control": {
+    "clean_validation_accuracy": -0.0002564102564102111,
+    "clean_validation_macro_f1": -0.00025647319520061274,
+    "corrupted_validation_macro_f1": 0.0031210907859711146,
+    "selection_score": 0.001432308795385251
+  }
+}

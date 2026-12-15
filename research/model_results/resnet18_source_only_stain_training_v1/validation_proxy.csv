@@ -1,0 +1,1201 @@
+relative_path,main_class,subclass,split,family_id,family_size,family_sources
+Breast Cancer/breast_benign/breast_benign_0006.jpg,Breast Cancer,breast_benign,val,fam_528cb21700ffd0b9cb6c,1,singleton
+Breast Cancer/breast_benign/breast_benign_0037.jpg,Breast Cancer,breast_benign,val,fam_ab916ebe2536ed8a54a1,1,singleton
+Breast Cancer/breast_benign/breast_benign_0077.jpg,Breast Cancer,breast_benign,val,fam_fdcb1d8c58c062986c25,1,singleton
+Breast Cancer/breast_benign/breast_benign_0097.jpg,Breast Cancer,breast_benign,val,fam_2bda0a83238ebe6f4ba8,1,singleton
+Breast Cancer/breast_benign/breast_benign_0132.jpg,Breast Cancer,breast_benign,val,fam_3d65de2171e3bc0ad8b6,1,singleton
+Breast Cancer/breast_benign/breast_benign_0136.jpg,Breast Cancer,breast_benign,val,fam_b2846c9cbb2d11c9b6b7,1,singleton
+Breast Cancer/breast_benign/breast_benign_0228.jpg,Breast Cancer,breast_benign,val,fam_aa919ebc3459b21d4eca,1,singleton
+Breast Cancer/breast_benign/breast_benign_0316.jpg,Breast Cancer,breast_benign,val,fam_6e4de8c4846c7cbc1f5e,1,singleton
+Breast Cancer/breast_benign/breast_benign_0334.jpg,Breast Cancer,breast_benign,val,fam_f62c3e09a05a4b77852c,1,singleton
+Breast Cancer/breast_benign/breast_benign_0358.jpg,Breast Cancer,breast_benign,val,fam_8765cf9022e2fff8f537,1,singleton
+Breast Cancer/breast_benign/breast_benign_0394.jpg,Breast Cancer,breast_benign,val,fam_2846bb4e4bda78600a25,1,singleton
+Breast Cancer/breast_benign/breast_benign_0499.jpg,Breast Cancer,breast_benign,val,fam_af815f50f1313ea4d013,1,singleton
+Breast Cancer/breast_benign/breast_benign_0507.jpg,Breast Cancer,breast_benign,val,fam_a44acb2c55553d05852c,1,singleton
+Breast Cancer/breast_benign/breast_benign_0544.jpg,Breast Cancer,breast_benign,val,fam_5d2563684e85ec272a57,1,singleton
+Breast Cancer/breast_benign/breast_benign_0602.jpg,Breast Cancer,breast_benign,val,fam_b9e7c98490bda64db447,1,singleton
+Breast Cancer/breast_benign/breast_benign_0658.jpg,Breast Cancer,breast_benign,val,fam_4172d0074abb9ab602dd,1,singleton
+Breast Cancer/breast_benign/breast_benign_0660.jpg,Breast Cancer,breast_benign,val,fam_38d5b1047e3e5094cecc,1,singleton
+Breast Cancer/breast_benign/breast_benign_0772.jpg,Breast Cancer,breast_benign,val,fam_5e8e3947be609a82908c,1,singleton
+Breast Cancer/breast_benign/breast_benign_0806.jpg,Breast Cancer,breast_benign,val,fam_88e3fb4e226c7d94bd53,1,singleton
+Breast Cancer/breast_benign/breast_benign_0835.jpg,Breast Cancer,breast_benign,val,fam_18f7aaa68f3c25d1a814,1,singleton
+Breast Cancer/breast_benign/breast_benign_0886.jpg,Breast Cancer,breast_benign,val,fam_b6c6da3b8addaf028978,1,singleton
+Breast Cancer/breast_benign/breast_benign_1052.jpg,Breast Cancer,breast_benign,val,fam_0b352ef5bd5bb5d17d74,1,singleton
+Breast Cancer/breast_benign/breast_benign_1103.jpg,Breast Cancer,breast_benign,val,fam_b19df0dd5f4b77caec6f,1,singleton
+Breast Cancer/breast_benign/breast_benign_1149.jpg,Breast Cancer,breast_benign,val,fam_ac5ac8c1bb74daae4f56,1,singleton
+Breast Cancer/breast_benign/breast_benign_1174.jpg,Breast Cancer,breast_benign,val,fam_755d8f50215c92d93077,1,singleton
+Breast Cancer/breast_benign/breast_benign_1311.jpg,Breast Cancer,breast_benign,val,fam_fcb7cc5474f6711d8491,1,singleton
+Breast Cancer/breast_benign/breast_benign_1349.jpg,Breast Cancer,breast_benign,val,fam_f32a0074b37ae01d9d88,1,singleton
+Breast Cancer/breast_benign/breast_benign_1358.jpg,Breast Cancer,breast_benign,val,fam_2acf1b7c06e8b6c43ec4,1,singleton
+Breast Cancer/breast_benign/breast_benign_1396.jpg,Breast Cancer,breast_benign,val,fam_dc522511a4aed42d13e1,1,singleton
+Breast Cancer/breast_benign/breast_benign_1423.jpg,Breast Cancer,breast_benign,val,fam_34e4142c2c9ad706519e,1,singleton
+Breast Cancer/breast_benign/breast_benign_1505.jpg,Breast Cancer,breast_benign,val,fam_714cc5efeb9cbff965fa,1,singleton
+Breast Cancer/breast_benign/breast_benign_1566.jpg,Breast Cancer,breast_benign,val,fam_a769b7f9377f4bb62899,1,singleton
+Breast Cancer/breast_benign/breast_benign_1573.jpg,Breast Cancer,breast_benign,val,fam_46f6f88ce68e6d0297e4,1,singleton
+Breast Cancer/breast_benign/breast_benign_1622.jpg,Breast Cancer,breast_benign,val,fam_b1572821564a87900762,1,singleton
+Breast Cancer/breast_benign/breast_benign_1632.jpg,Breast Cancer,breast_benign,val,fam_77fb0fa87734b02c79af,1,singleton
+Breast Cancer/breast_benign/breast_benign_1700.jpg,Breast Cancer,breast_benign,val,fam_1806ebc4c2140e5bbd39,1,singleton
+Breast Cancer/breast_benign/breast_benign_1708.jpg,Breast Cancer,breast_benign,val,fam_0f0f0963111ad40573e7,1,singleton
+Breast Cancer/breast_benign/breast_benign_1735.jpg,Breast Cancer,breast_benign,val,fam_922c884af2c2768c741e,1,singleton
+Breast Cancer/breast_benign/breast_benign_1738.jpg,Breast Cancer,breast_benign,val,fam_944040f17c96ac473a7e,1,singleton
+Breast Cancer/breast_benign/breast_benign_1870.jpg,Breast Cancer,breast_benign,val,fam_f3eaadd964a29d53b1a5,1,singleton
+Breast Cancer/breast_benign/breast_benign_1882.jpg,Breast Cancer,breast_benign,val,fam_ee3d4f6fbc12372995f7,1,singleton
+Breast Cancer/breast_benign/breast_benign_1949.jpg,Breast Cancer,breast_benign,val,fam_93cc19e104fe3db42261,1,singleton
+Breast Cancer/breast_benign/breast_benign_2123.jpg,Breast Cancer,breast_benign,val,fam_6d7663153165ef3d4d7b,1,singleton
+Breast Cancer/breast_benign/breast_benign_2170.jpg,Breast Cancer,breast_benign,val,fam_749b79c16dcd7436fe90,1,singleton
+Breast Cancer/breast_benign/breast_benign_2258.jpg,Breast Cancer,breast_benign,val,fam_29522c6de79dcd271f2d,1,singleton
+Breast Cancer/breast_benign/breast_benign_2321.jpg,Breast Cancer,breast_benign,val,fam_7618db8df90f7557e1ea,1,singleton
+Breast Cancer/breast_benign/breast_benign_2383.jpg,Breast Cancer,breast_benign,val,fam_7c7aa93c74f047a974bd,1,singleton
+Breast Cancer/breast_benign/breast_benign_2423.jpg,Breast Cancer,breast_benign,val,fam_e3c269d0ea5ea382b8c7,1,singleton
+Breast Cancer/breast_benign/breast_benign_2451.jpg,Breast Cancer,breast_benign,val,fam_72b3b24ddd06365084c5,1,singleton
+Breast Cancer/breast_benign/breast_benign_2470.jpg,Breast Cancer,breast_benign,val,fam_51a92532dd8cab32cac9,1,singleton
+Breast Cancer/breast_benign/breast_benign_2564.jpg,Breast Cancer,breast_benign,val,fam_52397829e46c604cad58,1,singleton
+Breast Cancer/breast_benign/breast_benign_2566.jpg,Breast Cancer,breast_benign,val,fam_671ae63028c336f88fe8,1,singleton
+Breast Cancer/breast_benign/breast_benign_2582.jpg,Breast Cancer,breast_benign,val,fam_f63905f3f46ba0f830d2,1,singleton
+Breast Cancer/breast_benign/breast_benign_2603.jpg,Breast Cancer,breast_benign,val,fam_2c7a86077733ad61d3c5,1,singleton
+Breast Cancer/breast_benign/breast_benign_2607.jpg,Breast Cancer,breast_benign,val,fam_79071146728db950a747,1,singleton
+Breast Cancer/breast_benign/breast_benign_2628.jpg,Breast Cancer,breast_benign,val,fam_65a7a4209afe08fbaf07,1,singleton
+Breast Cancer/breast_benign/breast_benign_2692.jpg,Breast Cancer,breast_benign,val,fam_cdf85b3994c9adf65cc7,1,singleton
+Breast Cancer/breast_benign/breast_benign_2839.jpg,Breast Cancer,breast_benign,val,fam_be89e436c571901318ee,1,singleton
+Breast Cancer/breast_benign/breast_benign_2873.jpg,Breast Cancer,breast_benign,val,fam_277de6f2ba97ce9fd9a6,1,singleton
+Breast Cancer/breast_benign/breast_benign_2900.jpg,Breast Cancer,breast_benign,val,fam_05c4432a92fa6bfb3d3d,1,singleton
+Breast Cancer/breast_benign/breast_benign_2937.jpg,Breast Cancer,breast_benign,val,fam_1951eef1de267dd578f9,1,singleton
+Breast Cancer/breast_benign/breast_benign_2949.jpg,Breast Cancer,breast_benign,val,fam_2c369c71f0cc100f1957,1,singleton
+Breast Cancer/breast_benign/breast_benign_2963.jpg,Breast Cancer,breast_benign,val,fam_cc7b08a329cd834c4d3d,1,singleton
+Breast Cancer/breast_benign/breast_benign_3024.jpg,Breast Cancer,breast_benign,val,fam_3564a4cff836d9a94c2c,1,singleton
+Breast Cancer/breast_benign/breast_benign_3160.jpg,Breast Cancer,breast_benign,val,fam_ca795e2f1da81db07faa,1,singleton
+Breast Cancer/breast_benign/breast_benign_3170.jpg,Breast Cancer,breast_benign,val,fam_9fb504c0b718133cadf2,1,singleton
+Breast Cancer/breast_benign/breast_benign_3180.jpg,Breast Cancer,breast_benign,val,fam_246ba6c6d7a69250b0f7,1,singleton
+Breast Cancer/breast_benign/breast_benign_3181.jpg,Breast Cancer,breast_benign,val,fam_461ccf689ea494764bc4,1,singleton
+Breast Cancer/breast_benign/breast_benign_3188.jpg,Breast Cancer,breast_benign,val,fam_466de9f865b13aa1fed2,1,singleton
+Breast Cancer/breast_benign/breast_benign_3229.jpg,Breast Cancer,breast_benign,val,fam_ec88ce977bb5abdc42a3,1,singleton
+Breast Cancer/breast_benign/breast_benign_3254.jpg,Breast Cancer,breast_benign,val,fam_4442d8650f2d48b7b819,1,singleton
+Breast Cancer/breast_benign/breast_benign_3286.jpg,Breast Cancer,breast_benign,val,fam_0f79b086d48ff07dc0cc,1,singleton
+Breast Cancer/breast_benign/breast_benign_3322.jpg,Breast Cancer,breast_benign,val,fam_2aed993bea3aa28eacc4,1,singleton
+Breast Cancer/breast_benign/breast_benign_3428.jpg,Breast Cancer,breast_benign,val,fam_b290a9307261c7c40f85,1,singleton
+Breast Cancer/breast_benign/breast_benign_3429.jpg,Breast Cancer,breast_benign,val,fam_7d0aa936a48f8814f6aa,1,singleton
+Breast Cancer/breast_benign/breast_benign_3504.jpg,Breast Cancer,breast_benign,val,fam_67220686e5fc18127e88,1,singleton
+Breast Cancer/breast_benign/breast_benign_3571.jpg,Breast Cancer,breast_benign,val,fam_04522157fa2524647aac,1,singleton
+Breast Cancer/breast_benign/breast_benign_3647.jpg,Breast Cancer,breast_benign,val,fam_ac286d53629a58248ca0,1,singleton
+Breast Cancer/breast_benign/breast_benign_3776.jpg,Breast Cancer,breast_benign,val,fam_ab89d8156cb6aa7b202d,1,singleton
+Breast Cancer/breast_benign/breast_benign_3831.jpg,Breast Cancer,breast_benign,val,fam_8409cb9cda7eb700e5f8,1,singleton
+Breast Cancer/breast_benign/breast_benign_3862.jpg,Breast Cancer,breast_benign,val,fam_b6f11229b1c0fd5d7e9f,1,singleton
+Breast Cancer/breast_benign/breast_benign_3899.jpg,Breast Cancer,breast_benign,val,fam_1ed09f83e749450fd8bd,1,singleton
+Breast Cancer/breast_benign/breast_benign_3916.jpg,Breast Cancer,breast_benign,val,fam_b94626d7e73541529f2e,1,singleton
+Breast Cancer/breast_benign/breast_benign_3950.jpg,Breast Cancer,breast_benign,val,fam_e7d4ffe014f34afa3c07,1,singleton
+Breast Cancer/breast_benign/breast_benign_4007.jpg,Breast Cancer,breast_benign,val,fam_88e1ca755f24b0419fd7,1,singleton
+Breast Cancer/breast_benign/breast_benign_4052.jpg,Breast Cancer,breast_benign,val,fam_f5df93137108bdf7bef7,1,singleton
+Breast Cancer/breast_benign/breast_benign_4090.jpg,Breast Cancer,breast_benign,val,fam_cd2a46b26c8094133327,1,singleton
+Breast Cancer/breast_benign/breast_benign_4228.jpg,Breast Cancer,breast_benign,val,fam_61bbc3962b1cd85787cd,1,singleton
+Breast Cancer/breast_benign/breast_benign_4282.jpg,Breast Cancer,breast_benign,val,fam_f6e6f3515bb4f245203c,1,singleton
+Breast Cancer/breast_benign/breast_benign_4353.jpg,Breast Cancer,breast_benign,val,fam_543119b8ed82a314105e,1,singleton
+Breast Cancer/breast_benign/breast_benign_4424.jpg,Breast Cancer,breast_benign,val,fam_a5d9a8484e7487300683,1,singleton
+Breast Cancer/breast_benign/breast_benign_4434.jpg,Breast Cancer,breast_benign,val,fam_19c50e44356b179823d1,1,singleton
+Breast Cancer/breast_benign/breast_benign_4437.jpg,Breast Cancer,breast_benign,val,fam_35071ad8ceb0fd841940,1,singleton
+Breast Cancer/breast_benign/breast_benign_4438.jpg,Breast Cancer,breast_benign,val,fam_f4344e5857b4081a871d,1,singleton
+Breast Cancer/breast_benign/breast_benign_4492.jpg,Breast Cancer,breast_benign,val,fam_c4348ece1a27ccdfd8a5,1,singleton
+Breast Cancer/breast_benign/breast_benign_4494.jpg,Breast Cancer,breast_benign,val,fam_06f581f5257ee2ed0925,1,singleton
+Breast Cancer/breast_benign/breast_benign_4572.jpg,Breast Cancer,breast_benign,val,fam_1792a1c56dbf8d2c4864,1,singleton
+Breast Cancer/breast_benign/breast_benign_4675.jpg,Breast Cancer,breast_benign,val,fam_6f4bc6f275dcca09f1f6,1,singleton
+Breast Cancer/breast_benign/breast_benign_4713.jpg,Breast Cancer,breast_benign,val,fam_884d2b3f2a8649a611fb,1,singleton
+Breast Cancer/breast_benign/breast_benign_4745.jpg,Breast Cancer,breast_benign,val,fam_5030a2b967c9451fb73b,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0008.jpg,Breast Cancer,breast_malignant,val,fam_cc4f301a8b23b664534a,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0090.jpg,Breast Cancer,breast_malignant,val,fam_592eb680510361055542,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0111.jpg,Breast Cancer,breast_malignant,val,fam_d6dafde7ed2aa9838e96,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0160.jpg,Breast Cancer,breast_malignant,val,fam_70b2b7344492febbf32d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0171.jpg,Breast Cancer,breast_malignant,val,fam_94752df7943e8fd944ef,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0180.jpg,Breast Cancer,breast_malignant,val,fam_c85eac161dcaeebd9062,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0228.jpg,Breast Cancer,breast_malignant,val,fam_dd0f5ac70fb9a4b8ad13,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0308.jpg,Breast Cancer,breast_malignant,val,fam_dc6b50003153eb407cf6,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0319.jpg,Breast Cancer,breast_malignant,val,fam_c62bdcd45d92c1d96123,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0376.jpg,Breast Cancer,breast_malignant,val,fam_48bcc41fa23eea4f6bd4,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0397.jpg,Breast Cancer,breast_malignant,val,fam_d5ca9937824b19ac5941,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0458.jpg,Breast Cancer,breast_malignant,val,fam_f242a0134984e7f8f48c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0645.jpg,Breast Cancer,breast_malignant,val,fam_125b3d354882c4e6d6b7,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0664.jpg,Breast Cancer,breast_malignant,val,fam_a5ca28f01559d4fafec0,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0718.jpg,Breast Cancer,breast_malignant,val,fam_0a653b356ee92855d31d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0740.jpg,Breast Cancer,breast_malignant,val,fam_e1fdc805331c760e0b94,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0770.jpg,Breast Cancer,breast_malignant,val,fam_dfc3a849fc8a1f45002b,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0796.jpg,Breast Cancer,breast_malignant,val,fam_05425a0f49f5935ff50e,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0811.jpg,Breast Cancer,breast_malignant,val,fam_f5e40fe395603203eba0,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0817.jpg,Breast Cancer,breast_malignant,val,fam_4d8eb8f5793d930a221a,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0872.jpg,Breast Cancer,breast_malignant,val,fam_e42354b1b8a5506c02f1,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0945.jpg,Breast Cancer,breast_malignant,val,fam_78fe60f31186e4c5a39d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0964.jpg,Breast Cancer,breast_malignant,val,fam_125124a13fd3d27564f6,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_0986.jpg,Breast Cancer,breast_malignant,val,fam_05276545a8e42927bd52,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1017.jpg,Breast Cancer,breast_malignant,val,fam_d54c18055822aafdec6c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1082.jpg,Breast Cancer,breast_malignant,val,fam_c856f59038501ba5ada8,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1173.jpg,Breast Cancer,breast_malignant,val,fam_84de3a409598dd36e326,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1231.jpg,Breast Cancer,breast_malignant,val,fam_6c431130b3689d856a74,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1240.jpg,Breast Cancer,breast_malignant,val,fam_e202b30e4ac0042835d5,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1260.jpg,Breast Cancer,breast_malignant,val,fam_d5d5afdf87fb542c4f64,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1366.jpg,Breast Cancer,breast_malignant,val,fam_91d40c6f6cb958039695,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1441.jpg,Breast Cancer,breast_malignant,val,fam_521b68443b27a8b875e0,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1455.jpg,Breast Cancer,breast_malignant,val,fam_7bfdb223dca00d2f3388,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1504.jpg,Breast Cancer,breast_malignant,val,fam_0396e7e003f095bde84d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1612.jpg,Breast Cancer,breast_malignant,val,fam_05509aace88ccbd2eb87,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1682.jpg,Breast Cancer,breast_malignant,val,fam_2d257cdafe32c90ad969,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1692.jpg,Breast Cancer,breast_malignant,val,fam_228f6d131e6603444139,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1700.jpg,Breast Cancer,breast_malignant,val,fam_d4371e348b534004c6a4,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1713.jpg,Breast Cancer,breast_malignant,val,fam_d9dd5b8aafd76e8f144d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1820.jpg,Breast Cancer,breast_malignant,val,fam_068ec3e545aaee80bdc2,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1842.jpg,Breast Cancer,breast_malignant,val,fam_2b74575224cb4e6b782d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1860.jpg,Breast Cancer,breast_malignant,val,fam_5370ea5b1cb58aabd6c5,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1923.jpg,Breast Cancer,breast_malignant,val,fam_af40dd74b16408a8374c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_1964.jpg,Breast Cancer,breast_malignant,val,fam_33b9ada0c623b35d1a42,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2002.jpg,Breast Cancer,breast_malignant,val,fam_355aed793f99a96dc191,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2022.jpg,Breast Cancer,breast_malignant,val,fam_80e6e5a6d3cd3b628e62,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2110.jpg,Breast Cancer,breast_malignant,val,fam_3c9d9d5084137cf4a15c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2126.jpg,Breast Cancer,breast_malignant,val,fam_396d95a40cae93e3976d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2141.jpg,Breast Cancer,breast_malignant,val,fam_de1addfc36a65f4cdb6f,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2177.jpg,Breast Cancer,breast_malignant,val,fam_abd7e27c33f63361cb45,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2241.jpg,Breast Cancer,breast_malignant,val,fam_ac2db93c5f1e4704b331,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2413.jpg,Breast Cancer,breast_malignant,val,fam_2aade05f22d63d8941ce,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2436.jpg,Breast Cancer,breast_malignant,val,fam_617abf926a7dbe27f5be,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2444.jpg,Breast Cancer,breast_malignant,val,fam_5a8b7d8bfc1a10039169,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2460.jpg,Breast Cancer,breast_malignant,val,fam_1dcadf82fac6ee4180ac,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2516.jpg,Breast Cancer,breast_malignant,val,fam_60ac2982167b6dca0ead,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2589.jpg,Breast Cancer,breast_malignant,val,fam_fd10f00c9b8da6341cda,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2851.jpg,Breast Cancer,breast_malignant,val,fam_d39f72dcfd76ced6b05f,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2857.jpg,Breast Cancer,breast_malignant,val,fam_a7c835de319a4d5b82c8,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2869.jpg,Breast Cancer,breast_malignant,val,fam_0daa4460436e66746586,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2875.jpg,Breast Cancer,breast_malignant,val,fam_15fe5c232ebcd78bd33c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_2980.jpg,Breast Cancer,breast_malignant,val,fam_b81b20976c0bf6925909,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3056.jpg,Breast Cancer,breast_malignant,val,fam_180f89f58ddea58cdb79,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3058.jpg,Breast Cancer,breast_malignant,val,fam_1849fb98ea223cbf6922,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3096.jpg,Breast Cancer,breast_malignant,val,fam_fc5b416a7548400d78cc,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3172.jpg,Breast Cancer,breast_malignant,val,fam_35769102e7f99bb517fd,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3180.jpg,Breast Cancer,breast_malignant,val,fam_ee757306d31194bb2ab0,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3225.jpg,Breast Cancer,breast_malignant,val,fam_578398ab4df46db917d9,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3231.jpg,Breast Cancer,breast_malignant,val,fam_d0f3171f982d30c6b9c1,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3252.jpg,Breast Cancer,breast_malignant,val,fam_2048f798ec8909fe90da,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3340.jpg,Breast Cancer,breast_malignant,val,fam_8eb497aa09738fa71759,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3372.jpg,Breast Cancer,breast_malignant,val,fam_31a509c4ac048af1a59a,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3420.jpg,Breast Cancer,breast_malignant,val,fam_38cbe0d7bd249548bb29,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3446.jpg,Breast Cancer,breast_malignant,val,fam_3fb58ddd086a66e61e1b,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3473.jpg,Breast Cancer,breast_malignant,val,fam_26b7cf5a16d1ce0f8b27,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3665.jpg,Breast Cancer,breast_malignant,val,fam_724f44f8f772f0f6d78a,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3754.jpg,Breast Cancer,breast_malignant,val,fam_01b19e5f33c71a0ee98b,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3806.jpg,Breast Cancer,breast_malignant,val,fam_a981c774113c8ea61dd6,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_3810.jpg,Breast Cancer,breast_malignant,val,fam_d206997d05068c521182,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4006.jpg,Breast Cancer,breast_malignant,val,fam_1fdc5144f72b844b0dce,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4110.jpg,Breast Cancer,breast_malignant,val,fam_6f1d8a9b726ce373f5a2,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4119.jpg,Breast Cancer,breast_malignant,val,fam_b836a05ae3d4e7afb92e,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4136.jpg,Breast Cancer,breast_malignant,val,fam_6089b2a6378f29251b19,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4167.jpg,Breast Cancer,breast_malignant,val,fam_bdc6fb04018eab28bde7,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4228.jpg,Breast Cancer,breast_malignant,val,fam_ddf807cee4b67fc66a3b,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4308.jpg,Breast Cancer,breast_malignant,val,fam_631a30c0b901bf7f790d,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4330.jpg,Breast Cancer,breast_malignant,val,fam_706a99f8568d5d5a9f5c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4340.jpg,Breast Cancer,breast_malignant,val,fam_a278b3b7cec16e0947ed,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4394.jpg,Breast Cancer,breast_malignant,val,fam_c57f6e25d69d6841613f,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4412.jpg,Breast Cancer,breast_malignant,val,fam_179b25b097aac0898503,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4506.jpg,Breast Cancer,breast_malignant,val,fam_c724bba7517dd9639f33,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4532.jpg,Breast Cancer,breast_malignant,val,fam_09e957c7facf5d48530c,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4596.jpg,Breast Cancer,breast_malignant,val,fam_1fa6e979604aa56dba05,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4614.jpg,Breast Cancer,breast_malignant,val,fam_fdff4ee80b5ccc6aabea,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4648.jpg,Breast Cancer,breast_malignant,val,fam_35a50246d1e06aa541bb,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4747.jpg,Breast Cancer,breast_malignant,val,fam_32e0f0f529ec32ff41d2,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4759.jpg,Breast Cancer,breast_malignant,val,fam_a637068e43eb966cb9a8,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4827.jpg,Breast Cancer,breast_malignant,val,fam_df87877eb09a58f46255,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4894.jpg,Breast Cancer,breast_malignant,val,fam_16d431e2298c4486c0bd,1,singleton
+Breast Cancer/breast_malignant/breast_malignant_4987.jpg,Breast Cancer,breast_malignant,val,fam_afb15f77a8608a608553,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0009.jpg,Lung and Colon Cancer,colon_aca,val,fam_eaa411e3ff4d612abb26,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_0158.jpg,Lung and Colon Cancer,colon_aca,val,fam_3b03c7dbdc3b4857b6dd,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_0209.jpg,Lung and Colon Cancer,colon_aca,val,fam_36c21dc78d77109a2381,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0223.jpg,Lung and Colon Cancer,colon_aca,val,fam_04f9a1e6430b5bf16488,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0288.jpg,Lung and Colon Cancer,colon_aca,val,fam_01f591993241e08cbe2d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0321.jpg,Lung and Colon Cancer,colon_aca,val,fam_cc48dee0e93ba3292e8c,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0408.jpg,Lung and Colon Cancer,colon_aca,val,fam_449c895d6c84b2ee341d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0451.jpg,Lung and Colon Cancer,colon_aca,val,fam_4ca30d012d182e07723c,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0615.jpg,Lung and Colon Cancer,colon_aca,val,fam_c055c835d0cfdf6a0786,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0716.jpg,Lung and Colon Cancer,colon_aca,val,fam_9ff56e53cd0b2d5f4ca7,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0752.jpg,Lung and Colon Cancer,colon_aca,val,fam_7a702b2bc61b16c5cd78,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0852.jpg,Lung and Colon Cancer,colon_aca,val,fam_dc6129b8cfe74aecfe4c,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_0875.jpg,Lung and Colon Cancer,colon_aca,val,fam_e2252d87274f3f5e5611,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0960.jpg,Lung and Colon Cancer,colon_aca,val,fam_6b291b73bab0fabcac65,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_0975.jpg,Lung and Colon Cancer,colon_aca,val,fam_fc51117a9fed449a8b5b,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1043.jpg,Lung and Colon Cancer,colon_aca,val,fam_0c7d9bc74f16b646601e,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1103.jpg,Lung and Colon Cancer,colon_aca,val,fam_71829d81f40a5c3c324c,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1120.jpg,Lung and Colon Cancer,colon_aca,val,fam_bd8fe0a2cddb3c428564,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1154.jpg,Lung and Colon Cancer,colon_aca,val,fam_f40112c901a7b6df1908,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1166.jpg,Lung and Colon Cancer,colon_aca,val,fam_0af49fd630b1719f6615,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1216.jpg,Lung and Colon Cancer,colon_aca,val,fam_3bbd2d573504f99d4f0b,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1220.jpg,Lung and Colon Cancer,colon_aca,val,fam_c91cf011b041b690537a,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1282.jpg,Lung and Colon Cancer,colon_aca,val,fam_2b3295595d60c3df7bbf,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1320.jpg,Lung and Colon Cancer,colon_aca,val,fam_0cdb7bb63e490cf868c2,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_1428.jpg,Lung and Colon Cancer,colon_aca,val,fam_75db5fa2099d1cd670f3,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1511.jpg,Lung and Colon Cancer,colon_aca,val,fam_e57ab52250673140b912,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1563.jpg,Lung and Colon Cancer,colon_aca,val,fam_caac39079d18b473ec18,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1582.jpg,Lung and Colon Cancer,colon_aca,val,fam_17b657534cb983843e4a,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1618.jpg,Lung and Colon Cancer,colon_aca,val,fam_28089cc9be7b4907ca24,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1641.jpg,Lung and Colon Cancer,colon_aca,val,fam_a65e573ad2b8bcfb3312,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1655.jpg,Lung and Colon Cancer,colon_aca,val,fam_ff5f54a93610d1012795,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1752.jpg,Lung and Colon Cancer,colon_aca,val,fam_48e777394ac1a599098f,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1774.jpg,Lung and Colon Cancer,colon_aca,val,fam_79ecd2f6f5a63942eef9,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1778.jpg,Lung and Colon Cancer,colon_aca,val,fam_c0a4c71d5cbea06990f2,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1801.jpg,Lung and Colon Cancer,colon_aca,val,fam_0f832658321757bea960,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1825.jpg,Lung and Colon Cancer,colon_aca,val,fam_774c152476123b225785,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1903.jpg,Lung and Colon Cancer,colon_aca,val,fam_22e68256fcbbabb4d152,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_1959.jpg,Lung and Colon Cancer,colon_aca,val,fam_d804a08027baed2b6a8d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2100.jpg,Lung and Colon Cancer,colon_aca,val,fam_fcfe5acc0c88fb516452,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_2119.jpg,Lung and Colon Cancer,colon_aca,val,fam_8bcdbde57ce490bae7c2,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_2183.jpg,Lung and Colon Cancer,colon_aca,val,fam_ce4944c8e739e20aa44b,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_2254.jpg,Lung and Colon Cancer,colon_aca,val,fam_a2ff25ff5732f730a864,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2279.jpg,Lung and Colon Cancer,colon_aca,val,fam_35dbc3f10734508203ea,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2282.jpg,Lung and Colon Cancer,colon_aca,val,fam_a7890882234f352331b9,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2327.jpg,Lung and Colon Cancer,colon_aca,val,fam_d0a5afe5b6d114c0e3c6,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_2384.jpg,Lung and Colon Cancer,colon_aca,val,fam_f658e079f254e77fb69c,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2473.jpg,Lung and Colon Cancer,colon_aca,val,fam_a2771db216dd82560907,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2484.jpg,Lung and Colon Cancer,colon_aca,val,fam_13989007a21ac1774be9,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2530.jpg,Lung and Colon Cancer,colon_aca,val,fam_2ac86e3543d3aa571790,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2545.jpg,Lung and Colon Cancer,colon_aca,val,fam_aa5b107a3b7f184ddb9f,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2574.jpg,Lung and Colon Cancer,colon_aca,val,fam_31d8665f06b633c3bc1e,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2605.jpg,Lung and Colon Cancer,colon_aca,val,fam_27a0242ecc2354f7f01e,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2645.jpg,Lung and Colon Cancer,colon_aca,val,fam_3280d3310c67af4134da,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2711.jpg,Lung and Colon Cancer,colon_aca,val,fam_b98179d15a2417fab768,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2808.jpg,Lung and Colon Cancer,colon_aca,val,fam_b645ca5634c0d1b3ec41,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2813.jpg,Lung and Colon Cancer,colon_aca,val,fam_bd9f160254237f36e538,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_2832.jpg,Lung and Colon Cancer,colon_aca,val,fam_70bec4741058099022bb,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_2921.jpg,Lung and Colon Cancer,colon_aca,val,fam_21a5c71b5007dbe1eb9d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3102.jpg,Lung and Colon Cancer,colon_aca,val,fam_003609a56d3b26cd12d2,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3168.jpg,Lung and Colon Cancer,colon_aca,val,fam_c0231c0c65707df861cd,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3217.jpg,Lung and Colon Cancer,colon_aca,val,fam_ea65905959de8f2d5f39,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3218.jpg,Lung and Colon Cancer,colon_aca,val,fam_4f86c431c9189719399a,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3251.jpg,Lung and Colon Cancer,colon_aca,val,fam_4b06ce6bfd556f26b2b5,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3315.jpg,Lung and Colon Cancer,colon_aca,val,fam_5660ac15a36d4ad34c5d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3376.jpg,Lung and Colon Cancer,colon_aca,val,fam_1260dac8b82dfabf8a99,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3421.jpg,Lung and Colon Cancer,colon_aca,val,fam_1407fbbc2f7f0724ab05,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3491.jpg,Lung and Colon Cancer,colon_aca,val,fam_3b03c7dbdc3b4857b6dd,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_3544.jpg,Lung and Colon Cancer,colon_aca,val,fam_d9967e2ffdd8c3e6fc4d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3623.jpg,Lung and Colon Cancer,colon_aca,val,fam_8c9d79631179e023f86b,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3647.jpg,Lung and Colon Cancer,colon_aca,val,fam_270c8d6a5226e51010f6,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3667.jpg,Lung and Colon Cancer,colon_aca,val,fam_1776888a44d7f5a47f4a,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3693.jpg,Lung and Colon Cancer,colon_aca,val,fam_9ded80aa7835ff8a0d0b,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3725.jpg,Lung and Colon Cancer,colon_aca,val,fam_625371121015677cb26f,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3733.jpg,Lung and Colon Cancer,colon_aca,val,fam_d455a3ada76a91ecffe8,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3779.jpg,Lung and Colon Cancer,colon_aca,val,fam_88c194f874d93eec265f,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3787.jpg,Lung and Colon Cancer,colon_aca,val,fam_64eecd4f3540aebab47d,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3866.jpg,Lung and Colon Cancer,colon_aca,val,fam_471ff16fbafcb48ca0a0,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_3881.jpg,Lung and Colon Cancer,colon_aca,val,fam_c59185406ed375d1a795,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3882.jpg,Lung and Colon Cancer,colon_aca,val,fam_39d7a6387149f70b41b6,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3933.jpg,Lung and Colon Cancer,colon_aca,val,fam_89db3ea41a51d598bb5c,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_3942.jpg,Lung and Colon Cancer,colon_aca,val,fam_bce8fa6d76b34fa070f2,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4120.jpg,Lung and Colon Cancer,colon_aca,val,fam_3a55e2867192676aa771,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4128.jpg,Lung and Colon Cancer,colon_aca,val,fam_45a04aaf70becc2354bb,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4225.jpg,Lung and Colon Cancer,colon_aca,val,fam_ed1b1f47fc067fe9540f,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4280.jpg,Lung and Colon Cancer,colon_aca,val,fam_ad8dfd60be40258eb5b8,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4304.jpg,Lung and Colon Cancer,colon_aca,val,fam_9b542b442548e9a3c7cc,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4328.jpg,Lung and Colon Cancer,colon_aca,val,fam_d1c02b68f2cb1ba2b1cf,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4352.jpg,Lung and Colon Cancer,colon_aca,val,fam_c61695bec871d92cfb97,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4393.jpg,Lung and Colon Cancer,colon_aca,val,fam_70bec4741058099022bb,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_4439.jpg,Lung and Colon Cancer,colon_aca,val,fam_b84d83791c2df7eb8b46,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4660.jpg,Lung and Colon Cancer,colon_aca,val,fam_5c3b8cf342f0966b7734,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4710.jpg,Lung and Colon Cancer,colon_aca,val,fam_8a461ff0f07621e79c76,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4810.jpg,Lung and Colon Cancer,colon_aca,val,fam_24bcba9319abe073659f,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4817.jpg,Lung and Colon Cancer,colon_aca,val,fam_6ebeec6d67f6f8c527e5,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_4848.jpg,Lung and Colon Cancer,colon_aca,val,fam_eaa81704ada3a30e370c,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4919.jpg,Lung and Colon Cancer,colon_aca,val,fam_d3be7f7a0d5951bde8d9,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4937.jpg,Lung and Colon Cancer,colon_aca,val,fam_67efea3317f1841aeaa2,2,exact_sha256
+Lung and Colon Cancer/colon_aca/colon_aca_4943.jpg,Lung and Colon Cancer,colon_aca,val,fam_1b23c6ce37de48f14ea4,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4959.jpg,Lung and Colon Cancer,colon_aca,val,fam_3fd84029171ada2647b5,1,singleton
+Lung and Colon Cancer/colon_aca/colon_aca_4973.jpg,Lung and Colon Cancer,colon_aca,val,fam_c27e60f7f5c0b15d09a6,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0016.jpg,Lung and Colon Cancer,colon_bnt,val,fam_5c7164908add45c38289,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_0083.jpg,Lung and Colon Cancer,colon_bnt,val,fam_c9411380fc905a1ecac9,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_0085.jpg,Lung and Colon Cancer,colon_bnt,val,fam_32806b558f00b7fdc131,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0092.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b0ef8e40461d96630d93,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0192.jpg,Lung and Colon Cancer,colon_bnt,val,fam_64ddb238e88115120341,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0244.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d8c3c7edbea78e97550a,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0279.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d85994dec6ceb72d644b,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0353.jpg,Lung and Colon Cancer,colon_bnt,val,fam_1b200fbdcd3730cce4a1,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0423.jpg,Lung and Colon Cancer,colon_bnt,val,fam_eeb911c016c966b7c0f1,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0453.jpg,Lung and Colon Cancer,colon_bnt,val,fam_8baaade0bd5bb1930912,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_0609.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d7b47311eeaad6503ce2,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0614.jpg,Lung and Colon Cancer,colon_bnt,val,fam_32051c60ffb537e94470,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0626.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b9811736577133cab57c,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0665.jpg,Lung and Colon Cancer,colon_bnt,val,fam_8c89d00f431526d85894,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0743.jpg,Lung and Colon Cancer,colon_bnt,val,fam_c5f0e2d945871a239095,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0786.jpg,Lung and Colon Cancer,colon_bnt,val,fam_7f675f414a7ebdb0b662,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0862.jpg,Lung and Colon Cancer,colon_bnt,val,fam_127dbf085b6b5467bbc1,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0891.jpg,Lung and Colon Cancer,colon_bnt,val,fam_922aad312643e680cf31,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0917.jpg,Lung and Colon Cancer,colon_bnt,val,fam_12650af6392f34401698,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0920.jpg,Lung and Colon Cancer,colon_bnt,val,fam_0fca4e5128de90f3ffe9,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0972.jpg,Lung and Colon Cancer,colon_bnt,val,fam_19e7b1f557fb7463d128,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_0982.jpg,Lung and Colon Cancer,colon_bnt,val,fam_f5847cda5cd85f368df8,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1044.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e2292e275ae18a653c44,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1117.jpg,Lung and Colon Cancer,colon_bnt,val,fam_06064864e108cabe761a,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1238.jpg,Lung and Colon Cancer,colon_bnt,val,fam_7813c9f66b9075903b39,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1273.jpg,Lung and Colon Cancer,colon_bnt,val,fam_47811d13f6b144b4e32b,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1313.jpg,Lung and Colon Cancer,colon_bnt,val,fam_284d8684ced19aa79f20,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1365.jpg,Lung and Colon Cancer,colon_bnt,val,fam_be899f3bf7fe46ea1008,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1405.jpg,Lung and Colon Cancer,colon_bnt,val,fam_71dc521986cad8a1b246,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_1469.jpg,Lung and Colon Cancer,colon_bnt,val,fam_7b934dfb7076ac4c768b,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1634.jpg,Lung and Colon Cancer,colon_bnt,val,fam_394cda032782b0f6fe1a,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1706.jpg,Lung and Colon Cancer,colon_bnt,val,fam_ae9b50be7c73cffbf854,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1846.jpg,Lung and Colon Cancer,colon_bnt,val,fam_9f7b0705dd0ffc56f969,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1906.jpg,Lung and Colon Cancer,colon_bnt,val,fam_62266a7f59f4ab013022,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1928.jpg,Lung and Colon Cancer,colon_bnt,val,fam_57ad6b32e587e6abc071,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1939.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d771e3fff9cfdd464e97,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1946.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b400293e56b010c411e0,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_1950.jpg,Lung and Colon Cancer,colon_bnt,val,fam_32c092d658eed569d4be,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2038.jpg,Lung and Colon Cancer,colon_bnt,val,fam_fe66437d6f8304d47928,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2044.jpg,Lung and Colon Cancer,colon_bnt,val,fam_f76a2b67c9d5bef27257,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_2070.jpg,Lung and Colon Cancer,colon_bnt,val,fam_07d94c32b43291134e48,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2149.jpg,Lung and Colon Cancer,colon_bnt,val,fam_8e9156e349c30274ae89,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2178.jpg,Lung and Colon Cancer,colon_bnt,val,fam_c4bf2acf05f884ee3c50,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2191.jpg,Lung and Colon Cancer,colon_bnt,val,fam_876afa1c6dfa8ef56530,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2205.jpg,Lung and Colon Cancer,colon_bnt,val,fam_a53239dbeaa4f688e1b1,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2273.jpg,Lung and Colon Cancer,colon_bnt,val,fam_498c41aa91b807f597e0,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2284.jpg,Lung and Colon Cancer,colon_bnt,val,fam_731a8f0feba2bfe784d0,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2296.jpg,Lung and Colon Cancer,colon_bnt,val,fam_298e265508c63796e783,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2338.jpg,Lung and Colon Cancer,colon_bnt,val,fam_c438130821e518972eb4,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2340.jpg,Lung and Colon Cancer,colon_bnt,val,fam_efcec39d6b78db9620c7,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2355.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d3a9176ae1eaa1a52661,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2426.jpg,Lung and Colon Cancer,colon_bnt,val,fam_9396dcbb3669e70c9eff,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2458.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e17a07b31518d6acaa51,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2493.jpg,Lung and Colon Cancer,colon_bnt,val,fam_ba6ce7404302cb669f2c,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2544.jpg,Lung and Colon Cancer,colon_bnt,val,fam_9d295df63b39c72bd7cf,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2637.jpg,Lung and Colon Cancer,colon_bnt,val,fam_1c8aa90c559823d44570,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_2643.jpg,Lung and Colon Cancer,colon_bnt,val,fam_5a6302008c3d3506777e,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2679.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e8fd697089635ff82ba5,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2703.jpg,Lung and Colon Cancer,colon_bnt,val,fam_8fab0e4798efa401a52f,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2725.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d1842a5f67b170cb0bb6,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2739.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d050058f0996e842b73a,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2909.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e4714f54f5e2dd7ab0db,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2919.jpg,Lung and Colon Cancer,colon_bnt,val,fam_0087177c63f78bf35f51,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2920.jpg,Lung and Colon Cancer,colon_bnt,val,fam_8d4e043219c7291f382b,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_2936.jpg,Lung and Colon Cancer,colon_bnt,val,fam_67b49308cd6d375f67c2,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_3058.jpg,Lung and Colon Cancer,colon_bnt,val,fam_d456a7492d24e70c2960,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3118.jpg,Lung and Colon Cancer,colon_bnt,val,fam_eedab691492c5816242d,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3124.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b2b312a1922238828f26,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3216.jpg,Lung and Colon Cancer,colon_bnt,val,fam_0983118f8a7f6e208ac2,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3322.jpg,Lung and Colon Cancer,colon_bnt,val,fam_09066dd4897298a73e26,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3354.jpg,Lung and Colon Cancer,colon_bnt,val,fam_7f8d3d5241af6e01f69d,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3445.jpg,Lung and Colon Cancer,colon_bnt,val,fam_17db41e044e6ea1956f4,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3491.jpg,Lung and Colon Cancer,colon_bnt,val,fam_a5e07d3d4d6cbcb19d90,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3634.jpg,Lung and Colon Cancer,colon_bnt,val,fam_42ac135446a285687156,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_3646.jpg,Lung and Colon Cancer,colon_bnt,val,fam_cada5b1a897fb0171b49,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3662.jpg,Lung and Colon Cancer,colon_bnt,val,fam_49b2cecebcdada1e1c1d,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3795.jpg,Lung and Colon Cancer,colon_bnt,val,fam_5fffe2f8089419f6ac2c,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3853.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e71537e3e662a43f8727,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_3947.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b10c621f5fd76cd1e492,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4027.jpg,Lung and Colon Cancer,colon_bnt,val,fam_2206d4f86fd62227f203,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4140.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b8f136fbd42ba1840abf,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4216.jpg,Lung and Colon Cancer,colon_bnt,val,fam_1e86be3679f33ead54e0,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_4227.jpg,Lung and Colon Cancer,colon_bnt,val,fam_66d90f7ff01dc67b5e1f,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4268.jpg,Lung and Colon Cancer,colon_bnt,val,fam_8f786f746f9f4e30f18e,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4276.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e1f0ef1c4e6c259d7bcb,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4337.jpg,Lung and Colon Cancer,colon_bnt,val,fam_e9d35d3e76302c3a7d9b,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4346.jpg,Lung and Colon Cancer,colon_bnt,val,fam_a1ce18044c661ccb0a61,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4359.jpg,Lung and Colon Cancer,colon_bnt,val,fam_aba669dbb86e599fdc0c,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4361.jpg,Lung and Colon Cancer,colon_bnt,val,fam_927e2259a7c8efa95e81,2,exact_sha256
+Lung and Colon Cancer/colon_bnt/colon_bnt_4398.jpg,Lung and Colon Cancer,colon_bnt,val,fam_4dd8536474708ab2fdfc,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4404.jpg,Lung and Colon Cancer,colon_bnt,val,fam_2403f77c95d7203d29f2,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4433.jpg,Lung and Colon Cancer,colon_bnt,val,fam_545fa2c2407dbdeb2d4b,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4571.jpg,Lung and Colon Cancer,colon_bnt,val,fam_89685a6fe3423efb5fbd,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4614.jpg,Lung and Colon Cancer,colon_bnt,val,fam_422c64f5d64ef77d6254,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4708.jpg,Lung and Colon Cancer,colon_bnt,val,fam_b919c8e4beb2cb370c42,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4797.jpg,Lung and Colon Cancer,colon_bnt,val,fam_24b83422b2954ab8ac63,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4804.jpg,Lung and Colon Cancer,colon_bnt,val,fam_4a28402c2934b2161f2d,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4807.jpg,Lung and Colon Cancer,colon_bnt,val,fam_de5110cc895e08a6f05a,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4821.jpg,Lung and Colon Cancer,colon_bnt,val,fam_7e0794137c2b782740c5,1,singleton
+Lung and Colon Cancer/colon_bnt/colon_bnt_4936.jpg,Lung and Colon Cancer,colon_bnt,val,fam_6cb4e325f75bd20dfc94,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0009.jpg,Lung and Colon Cancer,lung_aca,val,fam_2e680eb9dfe3a05c474c,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0020.jpg,Lung and Colon Cancer,lung_aca,val,fam_067b106afb20ca843601,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0042.jpg,Lung and Colon Cancer,lung_aca,val,fam_415491e87f3a428e947d,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0044.jpg,Lung and Colon Cancer,lung_aca,val,fam_15a568ed35c12574efe8,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0064.jpg,Lung and Colon Cancer,lung_aca,val,fam_8943421f21642899feca,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0067.jpg,Lung and Colon Cancer,lung_aca,val,fam_0af017f8629be074ca8e,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0095.jpg,Lung and Colon Cancer,lung_aca,val,fam_efeca114dfd49a56fde8,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0124.jpg,Lung and Colon Cancer,lung_aca,val,fam_de258fd4b71660e0054c,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0287.jpg,Lung and Colon Cancer,lung_aca,val,fam_a88de9ce288c71aea33b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0336.jpg,Lung and Colon Cancer,lung_aca,val,fam_f540f8c6e9958ff3c1c4,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0385.jpg,Lung and Colon Cancer,lung_aca,val,fam_e612403d54363cc37771,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0426.jpg,Lung and Colon Cancer,lung_aca,val,fam_8563611cd31a27ee1490,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0593.jpg,Lung and Colon Cancer,lung_aca,val,fam_c0bcdcc8016089edd60b,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_0613.jpg,Lung and Colon Cancer,lung_aca,val,fam_cf1cc2ff9260086ecd25,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0633.jpg,Lung and Colon Cancer,lung_aca,val,fam_c8e76a82fcf5eff4284b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0673.jpg,Lung and Colon Cancer,lung_aca,val,fam_8136c722f51b6592ab6e,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0681.jpg,Lung and Colon Cancer,lung_aca,val,fam_8cce79e94f77967d22dc,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0715.jpg,Lung and Colon Cancer,lung_aca,val,fam_6868dacf4694e01b2d5e,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0780.jpg,Lung and Colon Cancer,lung_aca,val,fam_488ccad8f812efd16816,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0813.jpg,Lung and Colon Cancer,lung_aca,val,fam_b0deeb51cc4c20c20b06,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0856.jpg,Lung and Colon Cancer,lung_aca,val,fam_eaac15c3fdc274080d5e,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0869.jpg,Lung and Colon Cancer,lung_aca,val,fam_ceb8a79191d38c3edea1,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0890.jpg,Lung and Colon Cancer,lung_aca,val,fam_41dd233017d4d0bc52b7,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_0939.jpg,Lung and Colon Cancer,lung_aca,val,fam_27e97b7b36ba1851ef24,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1012.jpg,Lung and Colon Cancer,lung_aca,val,fam_a83b4c6ea239d4eda04a,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1051.jpg,Lung and Colon Cancer,lung_aca,val,fam_b9704bc086747b7b4744,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1065.jpg,Lung and Colon Cancer,lung_aca,val,fam_d435359077e4b0982e2d,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1078.jpg,Lung and Colon Cancer,lung_aca,val,fam_21f0445d5de5aa6e179b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1139.jpg,Lung and Colon Cancer,lung_aca,val,fam_f97610a7fdd9e3d1a982,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1153.jpg,Lung and Colon Cancer,lung_aca,val,fam_933779c436153d9ff2bf,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_1161.jpg,Lung and Colon Cancer,lung_aca,val,fam_b52ef4069c31e2d5de9a,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1177.jpg,Lung and Colon Cancer,lung_aca,val,fam_d267c8e7935a7c2b3eac,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1230.jpg,Lung and Colon Cancer,lung_aca,val,fam_1b109bd83e74c515c03d,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1236.jpg,Lung and Colon Cancer,lung_aca,val,fam_616fd8d58da46963e0fd,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1276.jpg,Lung and Colon Cancer,lung_aca,val,fam_a1bc844d9a5b836aa82c,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1476.jpg,Lung and Colon Cancer,lung_aca,val,fam_b6ff47be3f6f9cde56ee,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1511.jpg,Lung and Colon Cancer,lung_aca,val,fam_c80e25ab1e80b2b916c7,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1524.jpg,Lung and Colon Cancer,lung_aca,val,fam_54135beaad0316cc8ed3,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1549.jpg,Lung and Colon Cancer,lung_aca,val,fam_56ae6463a587e5c66ea2,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_1555.jpg,Lung and Colon Cancer,lung_aca,val,fam_73fd861bc989bcb104e8,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1560.jpg,Lung and Colon Cancer,lung_aca,val,fam_9dd46692416c3b80b857,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1571.jpg,Lung and Colon Cancer,lung_aca,val,fam_64ac8073b796e966d50f,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1639.jpg,Lung and Colon Cancer,lung_aca,val,fam_894928c644db98883823,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1660.jpg,Lung and Colon Cancer,lung_aca,val,fam_5f4c45a503ec6887d9ca,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1719.jpg,Lung and Colon Cancer,lung_aca,val,fam_7275ece2579b37616312,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1777.jpg,Lung and Colon Cancer,lung_aca,val,fam_bb8f8332f0fe5fd35f2e,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1821.jpg,Lung and Colon Cancer,lung_aca,val,fam_a40e5bbf7e03ba00dedb,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1876.jpg,Lung and Colon Cancer,lung_aca,val,fam_4b91ae124d1e168c7d9b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1883.jpg,Lung and Colon Cancer,lung_aca,val,fam_6c745cad9ea63a9c2627,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_1933.jpg,Lung and Colon Cancer,lung_aca,val,fam_931e68dfc97b6fc69410,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2026.jpg,Lung and Colon Cancer,lung_aca,val,fam_7a704e60d601f8bafeae,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2036.jpg,Lung and Colon Cancer,lung_aca,val,fam_c8fe3a0c3d173a69ea6c,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2099.jpg,Lung and Colon Cancer,lung_aca,val,fam_b2bb80aea834ddda2f48,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2108.jpg,Lung and Colon Cancer,lung_aca,val,fam_536fa721452565919b36,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2264.jpg,Lung and Colon Cancer,lung_aca,val,fam_1a480f5d36e64e51bfa0,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2282.jpg,Lung and Colon Cancer,lung_aca,val,fam_d0655cc1370824c9effe,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2298.jpg,Lung and Colon Cancer,lung_aca,val,fam_8e035ce7e61728a27bf9,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2361.jpg,Lung and Colon Cancer,lung_aca,val,fam_8d2eaa2e41f5812bc9c2,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2462.jpg,Lung and Colon Cancer,lung_aca,val,fam_16fab6769eaef25b8a87,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2610.jpg,Lung and Colon Cancer,lung_aca,val,fam_77a9d8c29daaa6eca7d3,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2637.jpg,Lung and Colon Cancer,lung_aca,val,fam_43878a6270d503fe6e17,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2784.jpg,Lung and Colon Cancer,lung_aca,val,fam_9a008ef16876f2ca1547,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2806.jpg,Lung and Colon Cancer,lung_aca,val,fam_908b33c9a9016db6608f,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2866.jpg,Lung and Colon Cancer,lung_aca,val,fam_ac0b5d5749242e427449,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_2984.jpg,Lung and Colon Cancer,lung_aca,val,fam_1502fa7c9286f3491cfd,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3029.jpg,Lung and Colon Cancer,lung_aca,val,fam_f8c9ac4df7df8b26c1d6,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_3072.jpg,Lung and Colon Cancer,lung_aca,val,fam_05d0780b58c832aad62b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3123.jpg,Lung and Colon Cancer,lung_aca,val,fam_ff21c9352e179e715a0b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3138.jpg,Lung and Colon Cancer,lung_aca,val,fam_e53970ab6567d4e6e966,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3184.jpg,Lung and Colon Cancer,lung_aca,val,fam_1b2e670988f93d39cd3f,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3189.jpg,Lung and Colon Cancer,lung_aca,val,fam_81799b34182d3279b8f8,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3213.jpg,Lung and Colon Cancer,lung_aca,val,fam_42ed06b57f19cdd290d3,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_3265.jpg,Lung and Colon Cancer,lung_aca,val,fam_fafe0fd99342ab0aaf7f,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_3266.jpg,Lung and Colon Cancer,lung_aca,val,fam_fe9c8dddd06a7e57354b,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3309.jpg,Lung and Colon Cancer,lung_aca,val,fam_11acf9da678c71a940dc,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3361.jpg,Lung and Colon Cancer,lung_aca,val,fam_51be485cba2399d6a8d7,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3382.jpg,Lung and Colon Cancer,lung_aca,val,fam_a8e443943ef53b42d5a3,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3402.jpg,Lung and Colon Cancer,lung_aca,val,fam_9920d121dd44aa6c68a6,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3414.jpg,Lung and Colon Cancer,lung_aca,val,fam_56ae6463a587e5c66ea2,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_3437.jpg,Lung and Colon Cancer,lung_aca,val,fam_10f477065456d102ddf8,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3445.jpg,Lung and Colon Cancer,lung_aca,val,fam_344ace7f50a38212aa14,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3601.jpg,Lung and Colon Cancer,lung_aca,val,fam_c526c1d4cdc73225539d,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3640.jpg,Lung and Colon Cancer,lung_aca,val,fam_17b87a58b9bad375568d,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3841.jpg,Lung and Colon Cancer,lung_aca,val,fam_0c210923d5bea4e63beb,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_3914.jpg,Lung and Colon Cancer,lung_aca,val,fam_c079d1288f2a10e97f8a,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4050.jpg,Lung and Colon Cancer,lung_aca,val,fam_12ebd2ea2b6c53cb09e7,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4060.jpg,Lung and Colon Cancer,lung_aca,val,fam_a517c3e926fa76800f8a,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4062.jpg,Lung and Colon Cancer,lung_aca,val,fam_82e323f7614478b8319e,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4169.jpg,Lung and Colon Cancer,lung_aca,val,fam_7698f97b4fc45af7e4e8,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4179.jpg,Lung and Colon Cancer,lung_aca,val,fam_b04c01a74a4c1c2f2c6a,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4249.jpg,Lung and Colon Cancer,lung_aca,val,fam_51ea9c18bb5b2de029e7,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_4288.jpg,Lung and Colon Cancer,lung_aca,val,fam_3b4576fbbefb74ece703,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4359.jpg,Lung and Colon Cancer,lung_aca,val,fam_590af343fdf4d663b2c9,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4445.jpg,Lung and Colon Cancer,lung_aca,val,fam_7a7dbb3773f4bbb9ac59,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4476.jpg,Lung and Colon Cancer,lung_aca,val,fam_c0959da2f195864f8427,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4488.jpg,Lung and Colon Cancer,lung_aca,val,fam_d716756a8629b7fcafd6,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4531.jpg,Lung and Colon Cancer,lung_aca,val,fam_d1bc943d1e78ec9b1c59,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4604.jpg,Lung and Colon Cancer,lung_aca,val,fam_8af45766119467330fbd,1,singleton
+Lung and Colon Cancer/lung_aca/lung_aca_4662.jpg,Lung and Colon Cancer,lung_aca,val,fam_68100bfbcf8421d53ec3,2,exact_sha256
+Lung and Colon Cancer/lung_aca/lung_aca_4941.jpg,Lung and Colon Cancer,lung_aca,val,fam_65e83cb63592f74438f6,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0024.jpg,Lung and Colon Cancer,lung_bnt,val,fam_afcf49d21f432fe53d91,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0177.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f9b53a21907f43661151,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0321.jpg,Lung and Colon Cancer,lung_bnt,val,fam_444cad8638c988693f13,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0353.jpg,Lung and Colon Cancer,lung_bnt,val,fam_261704bc9d249a3b3e1f,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0459.jpg,Lung and Colon Cancer,lung_bnt,val,fam_fbf7c26173e3cd8f31ce,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0461.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f6a134a3b5d0f8113101,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0481.jpg,Lung and Colon Cancer,lung_bnt,val,fam_67a2113c20b304110261,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0567.jpg,Lung and Colon Cancer,lung_bnt,val,fam_69972c5221cd3871a6c0,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_0578.jpg,Lung and Colon Cancer,lung_bnt,val,fam_63aa173c209e9889d087,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0706.jpg,Lung and Colon Cancer,lung_bnt,val,fam_908e62edecd744d7e1ec,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0718.jpg,Lung and Colon Cancer,lung_bnt,val,fam_4ae651f2147e035d3af7,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0737.jpg,Lung and Colon Cancer,lung_bnt,val,fam_9f83a0078433694f437f,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0898.jpg,Lung and Colon Cancer,lung_bnt,val,fam_c49ffd6b55b335da00a8,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0926.jpg,Lung and Colon Cancer,lung_bnt,val,fam_ee9f21315ccf26d1b88c,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_0941.jpg,Lung and Colon Cancer,lung_bnt,val,fam_e7f577f4a5062ca35054,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1011.jpg,Lung and Colon Cancer,lung_bnt,val,fam_95ebd943f017c7d1ba4e,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1021.jpg,Lung and Colon Cancer,lung_bnt,val,fam_972525a838c11c1687d1,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1030.jpg,Lung and Colon Cancer,lung_bnt,val,fam_ade08947a82183966521,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1034.jpg,Lung and Colon Cancer,lung_bnt,val,fam_423f99b1e8c92fbefa09,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1045.jpg,Lung and Colon Cancer,lung_bnt,val,fam_60be579a5f9f61d91b85,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_1050.jpg,Lung and Colon Cancer,lung_bnt,val,fam_814f82eba2b6580f14be,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_1082.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f68ee9b506039d4fb944,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1094.jpg,Lung and Colon Cancer,lung_bnt,val,fam_01e444d9c094c92ee5da,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1104.jpg,Lung and Colon Cancer,lung_bnt,val,fam_02bf5df1089b73aecb7e,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_1144.jpg,Lung and Colon Cancer,lung_bnt,val,fam_c6fef1118cbe9efec726,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1180.jpg,Lung and Colon Cancer,lung_bnt,val,fam_2f422a87f076e427bd3e,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1186.jpg,Lung and Colon Cancer,lung_bnt,val,fam_25140bf9720790aae23b,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_1221.jpg,Lung and Colon Cancer,lung_bnt,val,fam_e0b462eba5839cef75ec,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1224.jpg,Lung and Colon Cancer,lung_bnt,val,fam_498536832f8e10a1a0eb,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_1335.jpg,Lung and Colon Cancer,lung_bnt,val,fam_498536832f8e10a1a0eb,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_1343.jpg,Lung and Colon Cancer,lung_bnt,val,fam_5c5d326cc01a1aea3aff,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1411.jpg,Lung and Colon Cancer,lung_bnt,val,fam_8dde091d125c7450e22b,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1475.jpg,Lung and Colon Cancer,lung_bnt,val,fam_73ccfb0baf155f65e6b9,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1483.jpg,Lung and Colon Cancer,lung_bnt,val,fam_32af2d2bb6c9eed26896,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1489.jpg,Lung and Colon Cancer,lung_bnt,val,fam_cf479c361093a2bedf05,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1492.jpg,Lung and Colon Cancer,lung_bnt,val,fam_db77679bacd099b023d5,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1524.jpg,Lung and Colon Cancer,lung_bnt,val,fam_a93385605f676be5bad6,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1538.jpg,Lung and Colon Cancer,lung_bnt,val,fam_1b24f19c23d1642293db,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1709.jpg,Lung and Colon Cancer,lung_bnt,val,fam_4580841427068e02b947,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1794.jpg,Lung and Colon Cancer,lung_bnt,val,fam_40bb9605e465e1f3bbec,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1796.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f5172d242173cb4b90f3,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1939.jpg,Lung and Colon Cancer,lung_bnt,val,fam_248962a4ccad110416fc,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_1971.jpg,Lung and Colon Cancer,lung_bnt,val,fam_4e3e5954798d7e5e695c,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2105.jpg,Lung and Colon Cancer,lung_bnt,val,fam_d65859dbd35d4f351eda,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2131.jpg,Lung and Colon Cancer,lung_bnt,val,fam_855ac3a692cca4e362ef,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_2149.jpg,Lung and Colon Cancer,lung_bnt,val,fam_a84bb27f0bffbfafa530,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2166.jpg,Lung and Colon Cancer,lung_bnt,val,fam_298f2303dc5c6690ae8d,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2226.jpg,Lung and Colon Cancer,lung_bnt,val,fam_1d7ca0a7223ca4e1bda5,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2258.jpg,Lung and Colon Cancer,lung_bnt,val,fam_07323368d98016e129b3,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2459.jpg,Lung and Colon Cancer,lung_bnt,val,fam_88efe82786d1e34662dd,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2640.jpg,Lung and Colon Cancer,lung_bnt,val,fam_76e29e9a515efc9411bf,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2660.jpg,Lung and Colon Cancer,lung_bnt,val,fam_7e806afd626726e580d7,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2668.jpg,Lung and Colon Cancer,lung_bnt,val,fam_bd0941a230fc4fd408c6,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2693.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f3244a676b010498473a,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2696.jpg,Lung and Colon Cancer,lung_bnt,val,fam_63825e89cbc6c5e43897,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2714.jpg,Lung and Colon Cancer,lung_bnt,val,fam_b9b5fdb1a690888358e0,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2788.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f149f3c76b7df013ddff,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_2793.jpg,Lung and Colon Cancer,lung_bnt,val,fam_e95ed57e6a8a006718ab,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_2856.jpg,Lung and Colon Cancer,lung_bnt,val,fam_d7479940dc9544f3c2c0,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2885.jpg,Lung and Colon Cancer,lung_bnt,val,fam_3f9234bbb7a2c8dcf6b6,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2892.jpg,Lung and Colon Cancer,lung_bnt,val,fam_6b42b6d12512059d4065,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_2956.jpg,Lung and Colon Cancer,lung_bnt,val,fam_baebb188e3b984d9eb47,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3061.jpg,Lung and Colon Cancer,lung_bnt,val,fam_719a2a8c3552f8bcb282,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3108.jpg,Lung and Colon Cancer,lung_bnt,val,fam_fc8f54494ee2428e4fdf,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3121.jpg,Lung and Colon Cancer,lung_bnt,val,fam_767497ec0776cdf960c8,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3297.jpg,Lung and Colon Cancer,lung_bnt,val,fam_6741710f2dd46aecaccf,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3428.jpg,Lung and Colon Cancer,lung_bnt,val,fam_e4abda5eac05c5f57215,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3430.jpg,Lung and Colon Cancer,lung_bnt,val,fam_b800daa2ba6a6ec160e7,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3538.jpg,Lung and Colon Cancer,lung_bnt,val,fam_52c9eff36b3fab40ac2f,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3654.jpg,Lung and Colon Cancer,lung_bnt,val,fam_6c9742380200342777de,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3730.jpg,Lung and Colon Cancer,lung_bnt,val,fam_b9dff4989d621a5c5514,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3776.jpg,Lung and Colon Cancer,lung_bnt,val,fam_3aa6d7ec83d459d2e81d,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3807.jpg,Lung and Colon Cancer,lung_bnt,val,fam_3014fc68d2b993bbc093,2,exact_sha256
+Lung and Colon Cancer/lung_bnt/lung_bnt_3865.jpg,Lung and Colon Cancer,lung_bnt,val,fam_37006e861ed6615de6f6,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_3867.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f3d6b80d27d7954a8ecc,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4067.jpg,Lung and Colon Cancer,lung_bnt,val,fam_a0b9cef3eaff2d53b63b,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4124.jpg,Lung and Colon Cancer,lung_bnt,val,fam_294f0edbc293fdf13853,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4135.jpg,Lung and Colon Cancer,lung_bnt,val,fam_6dc43fd15c88a7e5b841,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4153.jpg,Lung and Colon Cancer,lung_bnt,val,fam_05bee859c79f0cdbf254,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4211.jpg,Lung and Colon Cancer,lung_bnt,val,fam_ff908c6423b56e9cc649,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4224.jpg,Lung and Colon Cancer,lung_bnt,val,fam_0358e8880ac1fbb5239c,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4261.jpg,Lung and Colon Cancer,lung_bnt,val,fam_1cb1eac88a9813920e1c,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4296.jpg,Lung and Colon Cancer,lung_bnt,val,fam_f530e5f61826555d9f6a,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4308.jpg,Lung and Colon Cancer,lung_bnt,val,fam_ff76dd5c973ce1408b57,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4477.jpg,Lung and Colon Cancer,lung_bnt,val,fam_b5a17502052610ec2ad8,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4491.jpg,Lung and Colon Cancer,lung_bnt,val,fam_105436c3c4d2c610247a,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4501.jpg,Lung and Colon Cancer,lung_bnt,val,fam_5170e1652bdbc83e7d09,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4599.jpg,Lung and Colon Cancer,lung_bnt,val,fam_e332cea25a88c07f6c58,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4630.jpg,Lung and Colon Cancer,lung_bnt,val,fam_a808bb393a6f412fde10,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4666.jpg,Lung and Colon Cancer,lung_bnt,val,fam_a088cf317bd7e4065e01,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4709.jpg,Lung and Colon Cancer,lung_bnt,val,fam_18aa9247fb8b3b87eed0,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4755.jpg,Lung and Colon Cancer,lung_bnt,val,fam_7eb9dc3aec89ea024cac,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4759.jpg,Lung and Colon Cancer,lung_bnt,val,fam_2a9b0546a1d0132e323a,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4780.jpg,Lung and Colon Cancer,lung_bnt,val,fam_66ae1e7c43a1f59c95dc,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4791.jpg,Lung and Colon Cancer,lung_bnt,val,fam_7e8faa814da73666c95e,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4809.jpg,Lung and Colon Cancer,lung_bnt,val,fam_ecedfebfa147090711ac,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4898.jpg,Lung and Colon Cancer,lung_bnt,val,fam_a3a3e0d5edbcf042b0fe,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4906.jpg,Lung and Colon Cancer,lung_bnt,val,fam_94a81023af3377d686bd,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4936.jpg,Lung and Colon Cancer,lung_bnt,val,fam_20903d0214ac9f0a8a79,1,singleton
+Lung and Colon Cancer/lung_bnt/lung_bnt_4993.jpg,Lung and Colon Cancer,lung_bnt,val,fam_3747631934c887c4a3f2,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0088.jpg,Lung and Colon Cancer,lung_scc,val,fam_963442c21a635ca1e9e9,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0116.jpg,Lung and Colon Cancer,lung_scc,val,fam_966f01d13670a8424a5c,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0196.jpg,Lung and Colon Cancer,lung_scc,val,fam_2b6f2387e6acad505300,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0406.jpg,Lung and Colon Cancer,lung_scc,val,fam_a1a8910e30f62ea3e66f,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0453.jpg,Lung and Colon Cancer,lung_scc,val,fam_df8a513431eb88e4f1b7,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0464.jpg,Lung and Colon Cancer,lung_scc,val,fam_9deb4b7ebc632df20bdc,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0547.jpg,Lung and Colon Cancer,lung_scc,val,fam_80d0699dbb9668848940,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0598.jpg,Lung and Colon Cancer,lung_scc,val,fam_d259353672623ad1f196,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0610.jpg,Lung and Colon Cancer,lung_scc,val,fam_64a0ef1a340f99cb2ca9,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0643.jpg,Lung and Colon Cancer,lung_scc,val,fam_28399386ea4689abe570,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0765.jpg,Lung and Colon Cancer,lung_scc,val,fam_494b2ecad480318bbc5e,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0851.jpg,Lung and Colon Cancer,lung_scc,val,fam_a1e433a868c88ed982e5,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0891.jpg,Lung and Colon Cancer,lung_scc,val,fam_19edf5af8febab1934f7,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_0922.jpg,Lung and Colon Cancer,lung_scc,val,fam_5c42d9491a58281bd5c5,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1024.jpg,Lung and Colon Cancer,lung_scc,val,fam_1ba4609b54f8f7942ea7,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1179.jpg,Lung and Colon Cancer,lung_scc,val,fam_2931b6ac507a99da2ec5,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1248.jpg,Lung and Colon Cancer,lung_scc,val,fam_d663493ba4e9d2b46dc0,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1281.jpg,Lung and Colon Cancer,lung_scc,val,fam_14a1b2cfe756fec48c6d,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_1286.jpg,Lung and Colon Cancer,lung_scc,val,fam_8cafa4c31b0ca474c466,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1316.jpg,Lung and Colon Cancer,lung_scc,val,fam_2ffa147392d32d20edf0,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1355.jpg,Lung and Colon Cancer,lung_scc,val,fam_cfe158b45138e79bd50b,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1381.jpg,Lung and Colon Cancer,lung_scc,val,fam_4dc083471687a7d7a1b3,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1382.jpg,Lung and Colon Cancer,lung_scc,val,fam_7e31ae21214037824208,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1393.jpg,Lung and Colon Cancer,lung_scc,val,fam_92fcdea1298acc9f92ef,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1425.jpg,Lung and Colon Cancer,lung_scc,val,fam_61de4a977f0a94f46d1c,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1511.jpg,Lung and Colon Cancer,lung_scc,val,fam_17fe3fb78f8e57980b59,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1584.jpg,Lung and Colon Cancer,lung_scc,val,fam_d2b780b235cda2047614,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1658.jpg,Lung and Colon Cancer,lung_scc,val,fam_91faaa33fac2b2c4e823,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1675.jpg,Lung and Colon Cancer,lung_scc,val,fam_55e3dbff90a1a161cd6f,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1796.jpg,Lung and Colon Cancer,lung_scc,val,fam_54421e473f6df7d0da6c,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1798.jpg,Lung and Colon Cancer,lung_scc,val,fam_e8bf9c0e7f9379a62753,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_1906.jpg,Lung and Colon Cancer,lung_scc,val,fam_88d73073447a81abef36,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1951.jpg,Lung and Colon Cancer,lung_scc,val,fam_2b2a78bbc00700ebd2ac,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1963.jpg,Lung and Colon Cancer,lung_scc,val,fam_e16c05f75983163589b4,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_1988.jpg,Lung and Colon Cancer,lung_scc,val,fam_7f30ec5c745ca5e7fd90,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_1999.jpg,Lung and Colon Cancer,lung_scc,val,fam_534fc8c9be45849f217a,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2047.jpg,Lung and Colon Cancer,lung_scc,val,fam_cecaba112a4c1b859dc7,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2057.jpg,Lung and Colon Cancer,lung_scc,val,fam_26f45bc01316343752a9,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2083.jpg,Lung and Colon Cancer,lung_scc,val,fam_cfc17815c63c0911fccb,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2134.jpg,Lung and Colon Cancer,lung_scc,val,fam_f7ceace4083df9dd55c6,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2281.jpg,Lung and Colon Cancer,lung_scc,val,fam_f9c0564e2f48c258970a,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2324.jpg,Lung and Colon Cancer,lung_scc,val,fam_1582bc338363a1ce7bb3,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2371.jpg,Lung and Colon Cancer,lung_scc,val,fam_ec87c33a01c1085ce401,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2378.jpg,Lung and Colon Cancer,lung_scc,val,fam_9d5d185cb6089b76dcd7,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2406.jpg,Lung and Colon Cancer,lung_scc,val,fam_2efb960b897871fa0f27,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2422.jpg,Lung and Colon Cancer,lung_scc,val,fam_355238a9eb1fbce9394a,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2431.jpg,Lung and Colon Cancer,lung_scc,val,fam_15352e1efd9dd93b7847,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2523.jpg,Lung and Colon Cancer,lung_scc,val,fam_6037b204e0f7862894ed,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2535.jpg,Lung and Colon Cancer,lung_scc,val,fam_0671197f12b19bbbc4ce,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2581.jpg,Lung and Colon Cancer,lung_scc,val,fam_81426924982a6102d573,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2674.jpg,Lung and Colon Cancer,lung_scc,val,fam_d3b0a2d5c897acfe1ff2,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2739.jpg,Lung and Colon Cancer,lung_scc,val,fam_c68389f503072707af34,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2755.jpg,Lung and Colon Cancer,lung_scc,val,fam_36da02759b74fdb37e61,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_2890.jpg,Lung and Colon Cancer,lung_scc,val,fam_ef24a358d73142192093,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2911.jpg,Lung and Colon Cancer,lung_scc,val,fam_03072727c57566bcbd23,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2960.jpg,Lung and Colon Cancer,lung_scc,val,fam_6b401f262349cf44021b,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_2990.jpg,Lung and Colon Cancer,lung_scc,val,fam_157b785239f0e617714a,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3027.jpg,Lung and Colon Cancer,lung_scc,val,fam_1b343f982f968db7de10,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3087.jpg,Lung and Colon Cancer,lung_scc,val,fam_90d16043be3abc95b8b3,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3108.jpg,Lung and Colon Cancer,lung_scc,val,fam_484e6fb0e98c8d2e28d7,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_3139.jpg,Lung and Colon Cancer,lung_scc,val,fam_4c0d6af81c6a0a8bb08a,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_3149.jpg,Lung and Colon Cancer,lung_scc,val,fam_9ff9e06eaf7570d4092a,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3164.jpg,Lung and Colon Cancer,lung_scc,val,fam_7a6499a1bffc85a5be07,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3253.jpg,Lung and Colon Cancer,lung_scc,val,fam_24b90de6a971280eed06,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3275.jpg,Lung and Colon Cancer,lung_scc,val,fam_4e2ec4538df02764925e,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3330.jpg,Lung and Colon Cancer,lung_scc,val,fam_7f9ec515665a27c23301,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3374.jpg,Lung and Colon Cancer,lung_scc,val,fam_d140af96cfb99fdc11f7,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3418.jpg,Lung and Colon Cancer,lung_scc,val,fam_1b1c814db3f0f4f55eeb,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3448.jpg,Lung and Colon Cancer,lung_scc,val,fam_24af8f01bd2b828a2076,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3450.jpg,Lung and Colon Cancer,lung_scc,val,fam_849f614ddaba84e2078f,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3461.jpg,Lung and Colon Cancer,lung_scc,val,fam_ac06dde9181c630814c8,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3466.jpg,Lung and Colon Cancer,lung_scc,val,fam_9e702f90b72e78ba20db,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3634.jpg,Lung and Colon Cancer,lung_scc,val,fam_1bbb271f0a0ff9ca4a12,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3716.jpg,Lung and Colon Cancer,lung_scc,val,fam_90e99f1d405dd482419e,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3727.jpg,Lung and Colon Cancer,lung_scc,val,fam_114826dd19950f0e070b,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3767.jpg,Lung and Colon Cancer,lung_scc,val,fam_f3185487aaf231486a43,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3780.jpg,Lung and Colon Cancer,lung_scc,val,fam_38bee27e666657ff7735,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_3936.jpg,Lung and Colon Cancer,lung_scc,val,fam_a51df474103acccd3b65,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4024.jpg,Lung and Colon Cancer,lung_scc,val,fam_be057511db0eea615b09,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4038.jpg,Lung and Colon Cancer,lung_scc,val,fam_08077939c55c0f5bdb19,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4157.jpg,Lung and Colon Cancer,lung_scc,val,fam_400e67d6f3d0bb1fbdbd,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4164.jpg,Lung and Colon Cancer,lung_scc,val,fam_2d899cd6e2d334df8a51,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4269.jpg,Lung and Colon Cancer,lung_scc,val,fam_5562eb8ec63d7521c535,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4305.jpg,Lung and Colon Cancer,lung_scc,val,fam_9935b3defbb653252a0e,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4314.jpg,Lung and Colon Cancer,lung_scc,val,fam_ddbbeaf95b76d5364992,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_4315.jpg,Lung and Colon Cancer,lung_scc,val,fam_d34b06f3acb3ccf7f9fd,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4322.jpg,Lung and Colon Cancer,lung_scc,val,fam_787cc12bd206b609b14e,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4339.jpg,Lung and Colon Cancer,lung_scc,val,fam_2b3b032a1e3883505f80,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4355.jpg,Lung and Colon Cancer,lung_scc,val,fam_ce211c218bc30719f02c,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4490.jpg,Lung and Colon Cancer,lung_scc,val,fam_062ba925becd53ce53b6,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_4563.jpg,Lung and Colon Cancer,lung_scc,val,fam_e306d6594e369440df9e,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4633.jpg,Lung and Colon Cancer,lung_scc,val,fam_c5043a37f3a0056e1448,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4707.jpg,Lung and Colon Cancer,lung_scc,val,fam_2ffb344a9e3447d09c3d,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_4735.jpg,Lung and Colon Cancer,lung_scc,val,fam_bba9be5cec512db8acc1,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_4767.jpg,Lung and Colon Cancer,lung_scc,val,fam_2ffb344a9e3447d09c3d,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_4780.jpg,Lung and Colon Cancer,lung_scc,val,fam_e65a8989411ed042991c,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4798.jpg,Lung and Colon Cancer,lung_scc,val,fam_da757fdd4de3eb40494d,2,exact_sha256
+Lung and Colon Cancer/lung_scc/lung_scc_4848.jpg,Lung and Colon Cancer,lung_scc,val,fam_4c8e84d904a5d86790ea,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4943.jpg,Lung and Colon Cancer,lung_scc,val,fam_ffd9cb127cda4098949b,1,singleton
+Lung and Colon Cancer/lung_scc/lung_scc_4968.jpg,Lung and Colon Cancer,lung_scc,val,fam_2c523b86ee0db8a95480,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0017.jpg,Lymphoma,lymph_cll,val,fam_a4ceab616e350d5f55c2,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0025.jpg,Lymphoma,lymph_cll,val,fam_4921f0720501913310f3,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0050.jpg,Lymphoma,lymph_cll,val,fam_e842bc5469a15dcb1cf7,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0052.jpg,Lymphoma,lymph_cll,val,fam_da5cd91e1ac3111cc277,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0070.jpg,Lymphoma,lymph_cll,val,fam_8e01d9fb792702ca7e9c,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0120.jpg,Lymphoma,lymph_cll,val,fam_8f8cf5c6a50973f53376,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0129.jpg,Lymphoma,lymph_cll,val,fam_b2e5b84c52c7a2b43a07,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0136.jpg,Lymphoma,lymph_cll,val,fam_6849daf44b44f4299d57,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0328.jpg,Lymphoma,lymph_cll,val,fam_a0fc423598a79b02d592,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0338.jpg,Lymphoma,lymph_cll,val,fam_2ee12008559334dfe554,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0416.jpg,Lymphoma,lymph_cll,val,fam_32b95ce0160fb62f49a6,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0431.jpg,Lymphoma,lymph_cll,val,fam_d87ca367c73f2631494a,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0507.jpg,Lymphoma,lymph_cll,val,fam_4c76d525c211806f5d7a,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0541.jpg,Lymphoma,lymph_cll,val,fam_044831f1d98477820ed9,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0631.jpg,Lymphoma,lymph_cll,val,fam_944dd5a4322508705ce0,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0633.jpg,Lymphoma,lymph_cll,val,fam_3bfbf0e9e58c96923599,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0646.jpg,Lymphoma,lymph_cll,val,fam_8453992897933204d699,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0695.jpg,Lymphoma,lymph_cll,val,fam_c4ac4abe24b091137ee3,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0756.jpg,Lymphoma,lymph_cll,val,fam_fe7117131a4e169f1717,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0791.jpg,Lymphoma,lymph_cll,val,fam_0b57717fa791c5dbc751,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0800.jpg,Lymphoma,lymph_cll,val,fam_5428737ea23a34d89dde,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0894.jpg,Lymphoma,lymph_cll,val,fam_53150516716c90d1eda5,1,singleton
+Lymphoma/lymph_cll/lymph_cll_0950.jpg,Lymphoma,lymph_cll,val,fam_e8932d32edc191b6efa3,2,v2_5_review_same_source+v2_6_confirmed_same2d
+Lymphoma/lymph_cll/lymph_cll_0985.jpg,Lymphoma,lymph_cll,val,fam_d563e5ebaa03037cf7a4,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1000.jpg,Lymphoma,lymph_cll,val,fam_9307c40203df409370d6,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1076.jpg,Lymphoma,lymph_cll,val,fam_7a80e03c0d86bd2ef729,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1078.jpg,Lymphoma,lymph_cll,val,fam_c61ec7e2da45609839de,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1090.jpg,Lymphoma,lymph_cll,val,fam_797989b27fbb4151bd8d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1182.jpg,Lymphoma,lymph_cll,val,fam_71f141d15e1782901d7d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1191.jpg,Lymphoma,lymph_cll,val,fam_78158a09e04482889431,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1209.jpg,Lymphoma,lymph_cll,val,fam_861efbd4d81bcb51bcea,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1241.jpg,Lymphoma,lymph_cll,val,fam_6a9b929b2f4cfad75153,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1294.jpg,Lymphoma,lymph_cll,val,fam_e912ed515a3fdf298bab,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1315.jpg,Lymphoma,lymph_cll,val,fam_afef822142a8e7fd789a,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1328.jpg,Lymphoma,lymph_cll,val,fam_e48650ad2d036066cb81,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1349.jpg,Lymphoma,lymph_cll,val,fam_c7e7965f2c8151dc6a42,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1455.jpg,Lymphoma,lymph_cll,val,fam_fda3010e4dafdd0e293d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1569.jpg,Lymphoma,lymph_cll,val,fam_b861c78dbae9c475d103,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1622.jpg,Lymphoma,lymph_cll,val,fam_7bb656e70cf62e85fff3,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1682.jpg,Lymphoma,lymph_cll,val,fam_5ab6b53c5daee99b7d65,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1760.jpg,Lymphoma,lymph_cll,val,fam_84ec58003412044ffc01,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1771.jpg,Lymphoma,lymph_cll,val,fam_8470971e3f8e2286904f,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1808.jpg,Lymphoma,lymph_cll,val,fam_8682fbd4d6e676e853f7,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1865.jpg,Lymphoma,lymph_cll,val,fam_ff3a7908b2aa4a47db85,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1913.jpg,Lymphoma,lymph_cll,val,fam_6cde252e61e3e95de0e6,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1930.jpg,Lymphoma,lymph_cll,val,fam_91932efab0e640dbf89b,1,singleton
+Lymphoma/lymph_cll/lymph_cll_1995.jpg,Lymphoma,lymph_cll,val,fam_fc593a2cf6cbf0b2356d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2063.jpg,Lymphoma,lymph_cll,val,fam_2c956c8aacb44f4d8e07,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2172.jpg,Lymphoma,lymph_cll,val,fam_dd358054644fc66c728d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2250.jpg,Lymphoma,lymph_cll,val,fam_6bbdeb15cf755a677fca,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2259.jpg,Lymphoma,lymph_cll,val,fam_90d013028e9a9734b444,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2403.jpg,Lymphoma,lymph_cll,val,fam_b38343adaa7ec44923ef,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2464.jpg,Lymphoma,lymph_cll,val,fam_b74a9b3dfcf89d188288,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2490.jpg,Lymphoma,lymph_cll,val,fam_52f7d9a63ddd9fb88a69,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2548.jpg,Lymphoma,lymph_cll,val,fam_ba10c45598accbe0eafa,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2648.jpg,Lymphoma,lymph_cll,val,fam_40a8088d45f898437b7b,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2662.jpg,Lymphoma,lymph_cll,val,fam_a5fdc679738c04819df3,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2696.jpg,Lymphoma,lymph_cll,val,fam_74ca683a34757d57550f,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2745.jpg,Lymphoma,lymph_cll,val,fam_774d576c1b1d1ef5ebe7,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2893.jpg,Lymphoma,lymph_cll,val,fam_58ef8597d29ccf2a5395,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2983.jpg,Lymphoma,lymph_cll,val,fam_bb3aa5e1c29f33e121ec,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2987.jpg,Lymphoma,lymph_cll,val,fam_52b5cb8990968eeabdb1,1,singleton
+Lymphoma/lymph_cll/lymph_cll_2995.jpg,Lymphoma,lymph_cll,val,fam_22f800de940a4b424336,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3047.jpg,Lymphoma,lymph_cll,val,fam_b2ab5d716fd3239e591f,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3049.jpg,Lymphoma,lymph_cll,val,fam_d2688a73c53c8b3cd641,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3069.jpg,Lymphoma,lymph_cll,val,fam_73fa2470a16c3367447c,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3108.jpg,Lymphoma,lymph_cll,val,fam_8983633e6fd047a43002,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3115.jpg,Lymphoma,lymph_cll,val,fam_54f7190c9596060926e6,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3176.jpg,Lymphoma,lymph_cll,val,fam_5c1d7d7c42d2ac7468c4,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3279.jpg,Lymphoma,lymph_cll,val,fam_7df504fc8b75d4bdc7ff,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3296.jpg,Lymphoma,lymph_cll,val,fam_063d5e3dba2518f2d9bf,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3343.jpg,Lymphoma,lymph_cll,val,fam_28c5e886461011f4cbbb,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3437.jpg,Lymphoma,lymph_cll,val,fam_c7f770e5822e1031d61c,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3469.jpg,Lymphoma,lymph_cll,val,fam_21b78b44e0b823dff5fc,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3483.jpg,Lymphoma,lymph_cll,val,fam_f634b626e3b5d0102dfd,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3514.jpg,Lymphoma,lymph_cll,val,fam_be79d978377f07832c74,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3664.jpg,Lymphoma,lymph_cll,val,fam_eafac4fdd70d9e8f35b1,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3670.jpg,Lymphoma,lymph_cll,val,fam_99609697e669436f1d0d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3708.jpg,Lymphoma,lymph_cll,val,fam_78657723f690c23d5182,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3716.jpg,Lymphoma,lymph_cll,val,fam_da56b6b992033fe01b45,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3738.jpg,Lymphoma,lymph_cll,val,fam_ccb8c0b90fe80dd5abd0,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3808.jpg,Lymphoma,lymph_cll,val,fam_d23aa945a58e39d43c25,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3816.jpg,Lymphoma,lymph_cll,val,fam_7d16cb4726ab7fa0d17e,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3826.jpg,Lymphoma,lymph_cll,val,fam_07ee1f37f7b54a5ee68a,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3831.jpg,Lymphoma,lymph_cll,val,fam_0d8c30c6b4e882e6ac46,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3832.jpg,Lymphoma,lymph_cll,val,fam_02babb0652a494871ac1,1,singleton
+Lymphoma/lymph_cll/lymph_cll_3960.jpg,Lymphoma,lymph_cll,val,fam_622f085d628f8e223e16,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4202.jpg,Lymphoma,lymph_cll,val,fam_e7d87da29654397c5d6d,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4220.jpg,Lymphoma,lymph_cll,val,fam_7363fc640b0bc6fe3e15,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4324.jpg,Lymphoma,lymph_cll,val,fam_58ba25d53076496ec013,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4353.jpg,Lymphoma,lymph_cll,val,fam_782c67d08b3dd00a2348,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4358.jpg,Lymphoma,lymph_cll,val,fam_91544b70d5981dbe0157,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4477.jpg,Lymphoma,lymph_cll,val,fam_cd33816f336fdbf68dbf,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4650.jpg,Lymphoma,lymph_cll,val,fam_029ed0088efe68f442ed,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4758.jpg,Lymphoma,lymph_cll,val,fam_7b59f275826cdba6f0de,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4785.jpg,Lymphoma,lymph_cll,val,fam_9f2bcf3b5233c296b92c,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4915.jpg,Lymphoma,lymph_cll,val,fam_144e28927487cd98b9a3,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4941.jpg,Lymphoma,lymph_cll,val,fam_9537b1b6ffaadeb3e230,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4979.jpg,Lymphoma,lymph_cll,val,fam_e473733883811e5c31ff,1,singleton
+Lymphoma/lymph_cll/lymph_cll_4985.jpg,Lymphoma,lymph_cll,val,fam_377dcc3260706549f902,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0082.jpg,Lymphoma,lymph_fl,val,fam_a70b7d315cef25ce8dd3,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0093.jpg,Lymphoma,lymph_fl,val,fam_1b11982594e004a5407d,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0129.jpg,Lymphoma,lymph_fl,val,fam_3d39d926883140467884,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0136.jpg,Lymphoma,lymph_fl,val,fam_d6dc39394d8877d0f8ab,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0149.jpg,Lymphoma,lymph_fl,val,fam_140792d4b86f338897b5,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0212.jpg,Lymphoma,lymph_fl,val,fam_0bcdd114db24f47280ea,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0223.jpg,Lymphoma,lymph_fl,val,fam_cb911e5107b40040f225,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0255.jpg,Lymphoma,lymph_fl,val,fam_a9931148d0b34b72995b,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0324.jpg,Lymphoma,lymph_fl,val,fam_6b5959f355e5c5362f5f,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0334.jpg,Lymphoma,lymph_fl,val,fam_dfdec57d8990a650255b,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0408.jpg,Lymphoma,lymph_fl,val,fam_09e08d18a31b57553034,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0412.jpg,Lymphoma,lymph_fl,val,fam_9d570c53a41b7d5af749,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0618.jpg,Lymphoma,lymph_fl,val,fam_51f7fdeb9a96e0b2ba47,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0805.jpg,Lymphoma,lymph_fl,val,fam_5d93cdad0c40fc374bd4,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0897.jpg,Lymphoma,lymph_fl,val,fam_0ba2f751c92cece89749,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0908.jpg,Lymphoma,lymph_fl,val,fam_a42f48b19b012770572d,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0960.jpg,Lymphoma,lymph_fl,val,fam_6dd637a0b98efc35751e,1,singleton
+Lymphoma/lymph_fl/lymph_fl_0981.jpg,Lymphoma,lymph_fl,val,fam_eca3847d27b403731bc3,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1019.jpg,Lymphoma,lymph_fl,val,fam_7d386c449f856c235d3b,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1087.jpg,Lymphoma,lymph_fl,val,fam_6762677720a026b20e17,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1147.jpg,Lymphoma,lymph_fl,val,fam_9f90018934d4a6682e6b,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1236.jpg,Lymphoma,lymph_fl,val,fam_8cae2efd3328606070d0,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1325.jpg,Lymphoma,lymph_fl,val,fam_987e2405b4b1b13e6703,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1344.jpg,Lymphoma,lymph_fl,val,fam_69d3f550289b202c5e73,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1374.jpg,Lymphoma,lymph_fl,val,fam_50546850854155e3be5a,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1420.jpg,Lymphoma,lymph_fl,val,fam_b5aaaebfe64168a6b129,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1444.jpg,Lymphoma,lymph_fl,val,fam_20a11b0cdc3348592059,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1451.jpg,Lymphoma,lymph_fl,val,fam_0d17bbad6ae46003d144,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1459.jpg,Lymphoma,lymph_fl,val,fam_347f1112b7f093b2c003,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1512.jpg,Lymphoma,lymph_fl,val,fam_ed5005f8f7dc91f87a63,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1529.jpg,Lymphoma,lymph_fl,val,fam_e56e296b6de33e41104e,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1561.jpg,Lymphoma,lymph_fl,val,fam_93fdd6b830a15f63ac3d,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1600.jpg,Lymphoma,lymph_fl,val,fam_e7a1ced392be44c42019,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1619.jpg,Lymphoma,lymph_fl,val,fam_627dda8b37aee955d034,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1686.jpg,Lymphoma,lymph_fl,val,fam_2a1fb8fa9ca12d7d965f,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1745.jpg,Lymphoma,lymph_fl,val,fam_c8ca51cd88f33fda1903,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1752.jpg,Lymphoma,lymph_fl,val,fam_76f4e7f7359eb22705e5,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1764.jpg,Lymphoma,lymph_fl,val,fam_2cbb73eed0570503b1f9,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1791.jpg,Lymphoma,lymph_fl,val,fam_7befe4884790efe5ba4a,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1843.jpg,Lymphoma,lymph_fl,val,fam_fc81653911fa224e7ce0,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1875.jpg,Lymphoma,lymph_fl,val,fam_ec33a0b3f114d0ce8a46,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1876.jpg,Lymphoma,lymph_fl,val,fam_c4b0da78c2cf059e38ce,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1909.jpg,Lymphoma,lymph_fl,val,fam_89479395e056bfe18ba9,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1926.jpg,Lymphoma,lymph_fl,val,fam_7b115c23f893ccb9bfc7,1,singleton
+Lymphoma/lymph_fl/lymph_fl_1943.jpg,Lymphoma,lymph_fl,val,fam_711bfd73504fc9360788,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2023.jpg,Lymphoma,lymph_fl,val,fam_13845fce2d6606fbfb64,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2183.jpg,Lymphoma,lymph_fl,val,fam_c36ed0cd9bc054d1dca8,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2292.jpg,Lymphoma,lymph_fl,val,fam_7129cdd7b454e33af3d5,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2335.jpg,Lymphoma,lymph_fl,val,fam_304265f06a9eaa25c0c7,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2341.jpg,Lymphoma,lymph_fl,val,fam_2d8665f62e7b1852864c,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2463.jpg,Lymphoma,lymph_fl,val,fam_70eecd02094de20b46f6,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2493.jpg,Lymphoma,lymph_fl,val,fam_201c3b1eb1c9b6b07b64,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2514.jpg,Lymphoma,lymph_fl,val,fam_b4e9c364cd2c720cde03,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2675.jpg,Lymphoma,lymph_fl,val,fam_1058ed5a721353f30661,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2754.jpg,Lymphoma,lymph_fl,val,fam_ca9ce37fc69011d84885,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2762.jpg,Lymphoma,lymph_fl,val,fam_2b3276281bdd786ee9ce,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2770.jpg,Lymphoma,lymph_fl,val,fam_06c9a7d83ada6e742a80,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2825.jpg,Lymphoma,lymph_fl,val,fam_ca217d15327b61940245,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2844.jpg,Lymphoma,lymph_fl,val,fam_304600032a5b76eba7da,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2909.jpg,Lymphoma,lymph_fl,val,fam_7e7622058f286baf4627,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2976.jpg,Lymphoma,lymph_fl,val,fam_65d2ed45fc1796602c68,1,singleton
+Lymphoma/lymph_fl/lymph_fl_2978.jpg,Lymphoma,lymph_fl,val,fam_783aaf49165d347978c9,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3003.jpg,Lymphoma,lymph_fl,val,fam_7acc165fbe3bbe39f303,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3009.jpg,Lymphoma,lymph_fl,val,fam_62e43fb9300e8882c434,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3025.jpg,Lymphoma,lymph_fl,val,fam_4c9d7bae9dd05175a944,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3075.jpg,Lymphoma,lymph_fl,val,fam_dc914a21be91260d2766,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3079.jpg,Lymphoma,lymph_fl,val,fam_d2f7901bdc8c4fb63c01,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3157.jpg,Lymphoma,lymph_fl,val,fam_7c59035cf3588d4d7c8a,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3227.jpg,Lymphoma,lymph_fl,val,fam_9e9df3d1687df9ff653f,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3282.jpg,Lymphoma,lymph_fl,val,fam_c03d8ee47a18321a4336,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3324.jpg,Lymphoma,lymph_fl,val,fam_b659aa4a43bc0d3b7b86,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3515.jpg,Lymphoma,lymph_fl,val,fam_00e5dcdaa4731147598c,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3559.jpg,Lymphoma,lymph_fl,val,fam_e08751e98b14faed247f,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3567.jpg,Lymphoma,lymph_fl,val,fam_5920f8b864ad779aa67c,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3623.jpg,Lymphoma,lymph_fl,val,fam_93f7d4f7a343a801a169,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3654.jpg,Lymphoma,lymph_fl,val,fam_4002c211779f94763792,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3707.jpg,Lymphoma,lymph_fl,val,fam_83895218a4361211ede1,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3720.jpg,Lymphoma,lymph_fl,val,fam_9a13a0527836923b2b62,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3813.jpg,Lymphoma,lymph_fl,val,fam_52ce06e5523fe77e9e86,1,singleton
+Lymphoma/lymph_fl/lymph_fl_3942.jpg,Lymphoma,lymph_fl,val,fam_909d481a40fc58c373f2,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4010.jpg,Lymphoma,lymph_fl,val,fam_0690fcb573660951602b,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4013.jpg,Lymphoma,lymph_fl,val,fam_22d73630d7dd0ce5c65d,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4052.jpg,Lymphoma,lymph_fl,val,fam_356ba7b61feac66c1fee,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4112.jpg,Lymphoma,lymph_fl,val,fam_288ad136e65ef49cfc4c,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4166.jpg,Lymphoma,lymph_fl,val,fam_4e74b9eca88679291aed,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4204.jpg,Lymphoma,lymph_fl,val,fam_f2ead95458884e11c566,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4220.jpg,Lymphoma,lymph_fl,val,fam_c79d9ad62a7c144052a4,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4406.jpg,Lymphoma,lymph_fl,val,fam_5ff7c05b280151cbafaf,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4431.jpg,Lymphoma,lymph_fl,val,fam_43d446d6fb1032961c9a,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4445.jpg,Lymphoma,lymph_fl,val,fam_1a656e76959a635b7cce,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4555.jpg,Lymphoma,lymph_fl,val,fam_42b8a12b9c954ab68538,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4557.jpg,Lymphoma,lymph_fl,val,fam_ca472c1f004323b66705,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4667.jpg,Lymphoma,lymph_fl,val,fam_715c98eb46febd05d5f1,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4724.jpg,Lymphoma,lymph_fl,val,fam_0bf9ce3c21a0aef0db3c,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4787.jpg,Lymphoma,lymph_fl,val,fam_1258287293fc12e629bc,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4870.jpg,Lymphoma,lymph_fl,val,fam_5376ba02802a09bb7fe7,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4907.jpg,Lymphoma,lymph_fl,val,fam_97ec1bf2cf4afc1cf2c5,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4947.jpg,Lymphoma,lymph_fl,val,fam_4d376e839647b35b7dc2,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4967.jpg,Lymphoma,lymph_fl,val,fam_792a8719fcbcc380d4a1,1,singleton
+Lymphoma/lymph_fl/lymph_fl_4988.jpg,Lymphoma,lymph_fl,val,fam_b82a109d6af87e1b009d,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0006.jpg,Lymphoma,lymph_mcl,val,fam_9cf0b068e1a8849cee88,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0007.jpg,Lymphoma,lymph_mcl,val,fam_abc532cd7af9cfcc6912,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0076.jpg,Lymphoma,lymph_mcl,val,fam_ef720ede56eb62dfbe33,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0081.jpg,Lymphoma,lymph_mcl,val,fam_e85860c788cb85f9f799,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0138.jpg,Lymphoma,lymph_mcl,val,fam_8dfead8a2fbca9ff54ad,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0139.jpg,Lymphoma,lymph_mcl,val,fam_7a06642c6e15082fd28a,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0175.jpg,Lymphoma,lymph_mcl,val,fam_d32fa941a33d7bef57d9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0347.jpg,Lymphoma,lymph_mcl,val,fam_43e1caf9ecff72a64fb7,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0352.jpg,Lymphoma,lymph_mcl,val,fam_fae53e953f171be4c340,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0409.jpg,Lymphoma,lymph_mcl,val,fam_df525c44f8a136b15ba2,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0430.jpg,Lymphoma,lymph_mcl,val,fam_5b0369a8394cb286f499,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0539.jpg,Lymphoma,lymph_mcl,val,fam_c0f8c4fa46a9d95b3bb6,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0568.jpg,Lymphoma,lymph_mcl,val,fam_218a3cd2b667c7a2604b,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0646.jpg,Lymphoma,lymph_mcl,val,fam_f8cf0e78e41699dbc24b,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0791.jpg,Lymphoma,lymph_mcl,val,fam_2ce433f3bc2f647714a9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0794.jpg,Lymphoma,lymph_mcl,val,fam_3d9e355f9fba21b650b1,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0799.jpg,Lymphoma,lymph_mcl,val,fam_972e5ebcbb6d5849be07,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0859.jpg,Lymphoma,lymph_mcl,val,fam_605420af51d001a4b1a6,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0860.jpg,Lymphoma,lymph_mcl,val,fam_8e6dfc4c39dcdde58d56,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0871.jpg,Lymphoma,lymph_mcl,val,fam_6c29adbb8cc4290e1ad1,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0884.jpg,Lymphoma,lymph_mcl,val,fam_11ec2760519905c35e58,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0966.jpg,Lymphoma,lymph_mcl,val,fam_3fa30359155542dfd128,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_0989.jpg,Lymphoma,lymph_mcl,val,fam_08bd8dacf8ba847565e8,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1004.jpg,Lymphoma,lymph_mcl,val,fam_0936dff167fd66d08a51,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1030.jpg,Lymphoma,lymph_mcl,val,fam_946b10d9f329f107d4f9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1077.jpg,Lymphoma,lymph_mcl,val,fam_5d5ba53e9f9bfd5dae5e,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1128.jpg,Lymphoma,lymph_mcl,val,fam_66c824bf7adbc4676ebf,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1181.jpg,Lymphoma,lymph_mcl,val,fam_a532b3895abc5dcd4fc9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1270.jpg,Lymphoma,lymph_mcl,val,fam_d1fc45a7b284180e5a63,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1273.jpg,Lymphoma,lymph_mcl,val,fam_262c625a7e1dac341291,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1285.jpg,Lymphoma,lymph_mcl,val,fam_cd21274d48937194495c,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1334.jpg,Lymphoma,lymph_mcl,val,fam_3ee478146e17d09fbf74,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1340.jpg,Lymphoma,lymph_mcl,val,fam_b34a57f46e1cf9c1a5cc,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1447.jpg,Lymphoma,lymph_mcl,val,fam_c2258c5c4825e61bc26e,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1538.jpg,Lymphoma,lymph_mcl,val,fam_ad4081cc715b6c26429d,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1596.jpg,Lymphoma,lymph_mcl,val,fam_d7f3f30a37dacadc261c,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1619.jpg,Lymphoma,lymph_mcl,val,fam_d4f89903b92d424593fd,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1723.jpg,Lymphoma,lymph_mcl,val,fam_9f72ef4b6c9db4026334,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1797.jpg,Lymphoma,lymph_mcl,val,fam_7f9fdbb0f3dcd6626e6a,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1839.jpg,Lymphoma,lymph_mcl,val,fam_9f9ac2b70bffb5d68ba0,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1910.jpg,Lymphoma,lymph_mcl,val,fam_35dbdcfa2ae1801cc4ab,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1984.jpg,Lymphoma,lymph_mcl,val,fam_7272e0d94d18f0a7f3b4,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_1994.jpg,Lymphoma,lymph_mcl,val,fam_c0d0c21257222ff0de06,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2034.jpg,Lymphoma,lymph_mcl,val,fam_117e1f4a43354eed4bcf,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2045.jpg,Lymphoma,lymph_mcl,val,fam_8480b71a67e94d63df3d,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2060.jpg,Lymphoma,lymph_mcl,val,fam_c95e9f36b3bc6b9999ae,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2104.jpg,Lymphoma,lymph_mcl,val,fam_7abd15c9d7664f82db85,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2206.jpg,Lymphoma,lymph_mcl,val,fam_0346253aa9527ad113ec,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2229.jpg,Lymphoma,lymph_mcl,val,fam_61bb450893848294c4c4,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2256.jpg,Lymphoma,lymph_mcl,val,fam_c8f370cd91595e0b459c,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2267.jpg,Lymphoma,lymph_mcl,val,fam_6b9b58c782fb16a50f37,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2270.jpg,Lymphoma,lymph_mcl,val,fam_e928021b33619d692b78,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2330.jpg,Lymphoma,lymph_mcl,val,fam_370939f7c52345ea03d5,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2418.jpg,Lymphoma,lymph_mcl,val,fam_675d1fa92aa6f55d6e1a,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2470.jpg,Lymphoma,lymph_mcl,val,fam_4dc59901976c6f4cf292,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2533.jpg,Lymphoma,lymph_mcl,val,fam_158080dbfc9c1f9e68c9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2638.jpg,Lymphoma,lymph_mcl,val,fam_80ba80f547efa7d7d482,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2646.jpg,Lymphoma,lymph_mcl,val,fam_2170855f2cafa14e9aca,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2665.jpg,Lymphoma,lymph_mcl,val,fam_ceedc410f893cf1480a3,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2790.jpg,Lymphoma,lymph_mcl,val,fam_66e7cd5d07364931e0c1,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2891.jpg,Lymphoma,lymph_mcl,val,fam_08fabe4e8490aee3182c,2,v2_5_review_same_source+v2_6_confirmed_same2d
+Lymphoma/lymph_mcl/lymph_mcl_2927.jpg,Lymphoma,lymph_mcl,val,fam_289c9bbdcf0fb313dacb,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_2931.jpg,Lymphoma,lymph_mcl,val,fam_f03626e3980ec525023d,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3028.jpg,Lymphoma,lymph_mcl,val,fam_d14fa13987933013fcd0,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3150.jpg,Lymphoma,lymph_mcl,val,fam_969c2b6d0e4412435dbe,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3396.jpg,Lymphoma,lymph_mcl,val,fam_120e53099ad8e80f4e07,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3406.jpg,Lymphoma,lymph_mcl,val,fam_1ab443233a6ccaeffacf,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3532.jpg,Lymphoma,lymph_mcl,val,fam_b074a2c48d79140592f3,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3540.jpg,Lymphoma,lymph_mcl,val,fam_51cae665143cb19e9ec5,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3584.jpg,Lymphoma,lymph_mcl,val,fam_01244960875c056497ad,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3661.jpg,Lymphoma,lymph_mcl,val,fam_117e34c7e77eb6df37f9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3669.jpg,Lymphoma,lymph_mcl,val,fam_cba9c5c3b8b625d988b9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3702.jpg,Lymphoma,lymph_mcl,val,fam_5bc51d65adfa3e56ed29,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3731.jpg,Lymphoma,lymph_mcl,val,fam_4fdd85314c50f4f8ef5e,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3736.jpg,Lymphoma,lymph_mcl,val,fam_14c064393ca7368ac54c,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3742.jpg,Lymphoma,lymph_mcl,val,fam_fbf9d626de86f3ad09a8,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3747.jpg,Lymphoma,lymph_mcl,val,fam_2a6cac9183ddff72ad68,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3772.jpg,Lymphoma,lymph_mcl,val,fam_b9546d50659e8af1fe1f,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3794.jpg,Lymphoma,lymph_mcl,val,fam_0d195ba85befbb472eae,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3843.jpg,Lymphoma,lymph_mcl,val,fam_25970be03c2896e1228e,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3872.jpg,Lymphoma,lymph_mcl,val,fam_021fc8a33a0befdb64aa,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3904.jpg,Lymphoma,lymph_mcl,val,fam_b6154c66d12e7ae2ccc3,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_3985.jpg,Lymphoma,lymph_mcl,val,fam_5eba5ab1086abbe674d9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4004.jpg,Lymphoma,lymph_mcl,val,fam_f9bc6d45ff9fdebe1842,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4048.jpg,Lymphoma,lymph_mcl,val,fam_ce0eab0894e59050f6b4,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4054.jpg,Lymphoma,lymph_mcl,val,fam_f07d4e5405f09c76a896,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4059.jpg,Lymphoma,lymph_mcl,val,fam_2001b3d17b34cb81bfcc,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4104.jpg,Lymphoma,lymph_mcl,val,fam_31178cf1b9e3a04f97c8,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4209.jpg,Lymphoma,lymph_mcl,val,fam_824dacd1a454a6ce2f42,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4221.jpg,Lymphoma,lymph_mcl,val,fam_d1378c4cd01138e264b9,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4238.jpg,Lymphoma,lymph_mcl,val,fam_e69707f225872504a1b7,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4277.jpg,Lymphoma,lymph_mcl,val,fam_ca8354c0760831265a3b,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4309.jpg,Lymphoma,lymph_mcl,val,fam_8eaa23246fcd113f92bf,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4451.jpg,Lymphoma,lymph_mcl,val,fam_a9638d2d128979f5471b,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4475.jpg,Lymphoma,lymph_mcl,val,fam_7bfd25b99772b3856381,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4612.jpg,Lymphoma,lymph_mcl,val,fam_64026ab0601f34256241,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4624.jpg,Lymphoma,lymph_mcl,val,fam_9e64dd455ff2228e7f49,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4667.jpg,Lymphoma,lymph_mcl,val,fam_f2862c9bbd6564e142fd,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4809.jpg,Lymphoma,lymph_mcl,val,fam_bd7118535c2ed410829f,1,singleton
+Lymphoma/lymph_mcl/lymph_mcl_4895.jpg,Lymphoma,lymph_mcl,val,fam_1f0f4d3b9fc0dd004546,1,singleton
+Oral Cancer/oral_normal/oral_normal_0035.jpg,Oral Cancer,oral_normal,val,fam_fbba16c89f6710297a5d,1,singleton
+Oral Cancer/oral_normal/oral_normal_0078.jpg,Oral Cancer,oral_normal,val,fam_e87715f90d18a4ae08ba,1,singleton
+Oral Cancer/oral_normal/oral_normal_0090.jpg,Oral Cancer,oral_normal,val,fam_6818b73db4def2583dee,1,singleton
+Oral Cancer/oral_normal/oral_normal_0229.jpg,Oral Cancer,oral_normal,val,fam_21bdf15aea7bbdc6ec1f,1,singleton
+Oral Cancer/oral_normal/oral_normal_0234.jpg,Oral Cancer,oral_normal,val,fam_52630e84a9d226478741,1,singleton
+Oral Cancer/oral_normal/oral_normal_0286.jpg,Oral Cancer,oral_normal,val,fam_586c0a0ffdc2e7854028,1,singleton
+Oral Cancer/oral_normal/oral_normal_0311.jpg,Oral Cancer,oral_normal,val,fam_ecbc30a1df2f896ea892,1,singleton
+Oral Cancer/oral_normal/oral_normal_0410.jpg,Oral Cancer,oral_normal,val,fam_57c002b35412e7a9c610,1,singleton
+Oral Cancer/oral_normal/oral_normal_0416.jpg,Oral Cancer,oral_normal,val,fam_e578870eb353f954a34f,1,singleton
+Oral Cancer/oral_normal/oral_normal_0452.jpg,Oral Cancer,oral_normal,val,fam_cb618e1b6f8c9fa083af,1,singleton
+Oral Cancer/oral_normal/oral_normal_0458.jpg,Oral Cancer,oral_normal,val,fam_41b25b189afc9a9b286e,1,singleton
+Oral Cancer/oral_normal/oral_normal_0491.jpg,Oral Cancer,oral_normal,val,fam_3ec0b46bafd936fc4a3c,1,singleton
+Oral Cancer/oral_normal/oral_normal_0542.jpg,Oral Cancer,oral_normal,val,fam_a0b6382344ff139f6d35,1,singleton
+Oral Cancer/oral_normal/oral_normal_0550.jpg,Oral Cancer,oral_normal,val,fam_f5ac7fd707724b4daa3c,1,singleton
+Oral Cancer/oral_normal/oral_normal_0615.jpg,Oral Cancer,oral_normal,val,fam_bfd1d65ef34fcfc8bc60,1,singleton
+Oral Cancer/oral_normal/oral_normal_0717.jpg,Oral Cancer,oral_normal,val,fam_b23860450a7e5af82677,1,singleton
+Oral Cancer/oral_normal/oral_normal_0732.jpg,Oral Cancer,oral_normal,val,fam_b519cf337efdf5b5172d,1,singleton
+Oral Cancer/oral_normal/oral_normal_0826.jpg,Oral Cancer,oral_normal,val,fam_be81aec17429844e74ca,1,singleton
+Oral Cancer/oral_normal/oral_normal_0848.jpg,Oral Cancer,oral_normal,val,fam_26e69e71435c5d1ac419,1,singleton
+Oral Cancer/oral_normal/oral_normal_0862.jpg,Oral Cancer,oral_normal,val,fam_effbd8100ca565badc93,1,singleton
+Oral Cancer/oral_normal/oral_normal_0863.jpg,Oral Cancer,oral_normal,val,fam_dc1f35d5177c17adaaca,1,singleton
+Oral Cancer/oral_normal/oral_normal_0948.jpg,Oral Cancer,oral_normal,val,fam_513523e37f79ecaf2702,1,singleton
+Oral Cancer/oral_normal/oral_normal_0973.jpg,Oral Cancer,oral_normal,val,fam_04e2e8615f240e98b8a7,1,singleton
+Oral Cancer/oral_normal/oral_normal_1038.jpg,Oral Cancer,oral_normal,val,fam_9bb531f498699306e5b2,1,singleton
+Oral Cancer/oral_normal/oral_normal_1096.jpg,Oral Cancer,oral_normal,val,fam_3c7567fb3a4f0fea5349,1,singleton
+Oral Cancer/oral_normal/oral_normal_1106.jpg,Oral Cancer,oral_normal,val,fam_79c09f11b1aea940d9a1,1,singleton
+Oral Cancer/oral_normal/oral_normal_1146.jpg,Oral Cancer,oral_normal,val,fam_56271515facdc9a484c1,1,singleton
+Oral Cancer/oral_normal/oral_normal_1257.jpg,Oral Cancer,oral_normal,val,fam_04108e514d2e76222d02,1,singleton
+Oral Cancer/oral_normal/oral_normal_1290.jpg,Oral Cancer,oral_normal,val,fam_13e647139177d5ed102d,1,singleton
+Oral Cancer/oral_normal/oral_normal_1345.jpg,Oral Cancer,oral_normal,val,fam_58ac02d8976b86de6ab1,1,singleton
+Oral Cancer/oral_normal/oral_normal_1367.jpg,Oral Cancer,oral_normal,val,fam_1de5bec3a15b25f081f2,1,singleton
+Oral Cancer/oral_normal/oral_normal_1377.jpg,Oral Cancer,oral_normal,val,fam_a9eb583eb89a56469754,1,singleton
+Oral Cancer/oral_normal/oral_normal_1414.jpg,Oral Cancer,oral_normal,val,fam_4df1a1f5a3eb1c7d5b17,1,singleton
+Oral Cancer/oral_normal/oral_normal_1426.jpg,Oral Cancer,oral_normal,val,fam_484cade6096d5e8f1602,1,singleton
+Oral Cancer/oral_normal/oral_normal_1710.jpg,Oral Cancer,oral_normal,val,fam_ef253b8779f6af27df0e,1,singleton
+Oral Cancer/oral_normal/oral_normal_1716.jpg,Oral Cancer,oral_normal,val,fam_0e34f581d9771304aab7,1,singleton
+Oral Cancer/oral_normal/oral_normal_1754.jpg,Oral Cancer,oral_normal,val,fam_6cb70ebe47d084bbf5cd,1,singleton
+Oral Cancer/oral_normal/oral_normal_1786.jpg,Oral Cancer,oral_normal,val,fam_d11883de7f18a64467e9,1,singleton
+Oral Cancer/oral_normal/oral_normal_1802.jpg,Oral Cancer,oral_normal,val,fam_f7843c2952b3c655a872,1,singleton
+Oral Cancer/oral_normal/oral_normal_1894.jpg,Oral Cancer,oral_normal,val,fam_bd4597ff0926f67da260,1,singleton
+Oral Cancer/oral_normal/oral_normal_1899.jpg,Oral Cancer,oral_normal,val,fam_5ce5559c33c9705af7e5,1,singleton
+Oral Cancer/oral_normal/oral_normal_1954.jpg,Oral Cancer,oral_normal,val,fam_522557eccebc6c636cc5,1,singleton
+Oral Cancer/oral_normal/oral_normal_2090.jpg,Oral Cancer,oral_normal,val,fam_d9f5775b7da65ffe94c5,1,singleton
+Oral Cancer/oral_normal/oral_normal_2153.jpg,Oral Cancer,oral_normal,val,fam_21b7435c7072193b3774,1,singleton
+Oral Cancer/oral_normal/oral_normal_2201.jpg,Oral Cancer,oral_normal,val,fam_8c4c91157ae5d50b2c33,1,singleton
+Oral Cancer/oral_normal/oral_normal_2221.jpg,Oral Cancer,oral_normal,val,fam_4a9efcc1be9e95e0da01,1,singleton
+Oral Cancer/oral_normal/oral_normal_2262.jpg,Oral Cancer,oral_normal,val,fam_f32c241a9a23ccdf8ae2,1,singleton
+Oral Cancer/oral_normal/oral_normal_2387.jpg,Oral Cancer,oral_normal,val,fam_bd2e3f4c9419a31fb3c6,1,singleton
+Oral Cancer/oral_normal/oral_normal_2418.jpg,Oral Cancer,oral_normal,val,fam_47fe928291e25a089031,1,singleton
+Oral Cancer/oral_normal/oral_normal_2557.jpg,Oral Cancer,oral_normal,val,fam_da8ae63497cae30b7b05,1,singleton
+Oral Cancer/oral_normal/oral_normal_2579.jpg,Oral Cancer,oral_normal,val,fam_9870af7ce7d6f413cfaa,1,singleton
+Oral Cancer/oral_normal/oral_normal_2599.jpg,Oral Cancer,oral_normal,val,fam_e056ac5b8b0ea2bd1299,1,singleton
+Oral Cancer/oral_normal/oral_normal_2716.jpg,Oral Cancer,oral_normal,val,fam_d582b03452c57ec83f4f,1,singleton
+Oral Cancer/oral_normal/oral_normal_2723.jpg,Oral Cancer,oral_normal,val,fam_45eef88212cc1bd56504,1,singleton
+Oral Cancer/oral_normal/oral_normal_2747.jpg,Oral Cancer,oral_normal,val,fam_6a6400fa9a1b4ab160ac,1,singleton
+Oral Cancer/oral_normal/oral_normal_2782.jpg,Oral Cancer,oral_normal,val,fam_122a83753e1f2a8b5fc0,1,singleton
+Oral Cancer/oral_normal/oral_normal_2796.jpg,Oral Cancer,oral_normal,val,fam_03ae1f91ec4bb023f1f0,1,singleton
+Oral Cancer/oral_normal/oral_normal_2877.jpg,Oral Cancer,oral_normal,val,fam_0fbbe9379c6ca4e5c592,1,singleton
+Oral Cancer/oral_normal/oral_normal_2897.jpg,Oral Cancer,oral_normal,val,fam_79627281ea57fcdad574,1,singleton
+Oral Cancer/oral_normal/oral_normal_2900.jpg,Oral Cancer,oral_normal,val,fam_6b7bfc48e1e772fd5a75,1,singleton
+Oral Cancer/oral_normal/oral_normal_2927.jpg,Oral Cancer,oral_normal,val,fam_5e9d9f1262bf3a839fb2,1,singleton
+Oral Cancer/oral_normal/oral_normal_2930.jpg,Oral Cancer,oral_normal,val,fam_163931941b63e1a5700a,1,singleton
+Oral Cancer/oral_normal/oral_normal_2942.jpg,Oral Cancer,oral_normal,val,fam_0b79c741d8df0db2a766,1,singleton
+Oral Cancer/oral_normal/oral_normal_3086.jpg,Oral Cancer,oral_normal,val,fam_7fbc5917f926217ceba0,1,singleton
+Oral Cancer/oral_normal/oral_normal_3132.jpg,Oral Cancer,oral_normal,val,fam_3c9e31aaaf50d9bf3d6c,1,singleton
+Oral Cancer/oral_normal/oral_normal_3151.jpg,Oral Cancer,oral_normal,val,fam_a196236e7a73f9be9119,1,singleton
+Oral Cancer/oral_normal/oral_normal_3180.jpg,Oral Cancer,oral_normal,val,fam_4ad7cf704a8b51314e6d,1,singleton
+Oral Cancer/oral_normal/oral_normal_3196.jpg,Oral Cancer,oral_normal,val,fam_9bfe7bb5e887d2f3aca0,1,singleton
+Oral Cancer/oral_normal/oral_normal_3303.jpg,Oral Cancer,oral_normal,val,fam_d52f52c3c036bf5380fa,1,singleton
+Oral Cancer/oral_normal/oral_normal_3310.jpg,Oral Cancer,oral_normal,val,fam_d63f4ff9a177c98f2226,1,singleton
+Oral Cancer/oral_normal/oral_normal_3466.jpg,Oral Cancer,oral_normal,val,fam_6109d4936a888ae6d495,1,singleton
+Oral Cancer/oral_normal/oral_normal_3473.jpg,Oral Cancer,oral_normal,val,fam_c2919ff72deae048779b,1,singleton
+Oral Cancer/oral_normal/oral_normal_3497.jpg,Oral Cancer,oral_normal,val,fam_188da74b8570d40f3ba0,1,singleton
+Oral Cancer/oral_normal/oral_normal_3511.jpg,Oral Cancer,oral_normal,val,fam_e12bfe6191cb30e9cf08,1,singleton
+Oral Cancer/oral_normal/oral_normal_3528.jpg,Oral Cancer,oral_normal,val,fam_8a8937a6f86325b620fa,1,singleton
+Oral Cancer/oral_normal/oral_normal_3537.jpg,Oral Cancer,oral_normal,val,fam_7ad722310c62b8341a9a,1,singleton
+Oral Cancer/oral_normal/oral_normal_3674.jpg,Oral Cancer,oral_normal,val,fam_f18640c3ea91cc5eccfb,1,singleton
+Oral Cancer/oral_normal/oral_normal_3817.jpg,Oral Cancer,oral_normal,val,fam_0adfbfeb3ab18a3535b1,1,singleton
+Oral Cancer/oral_normal/oral_normal_3846.jpg,Oral Cancer,oral_normal,val,fam_f3f22a3d30a10e46195d,1,singleton
+Oral Cancer/oral_normal/oral_normal_3967.jpg,Oral Cancer,oral_normal,val,fam_247a9e24986df7c5e5a5,1,singleton
+Oral Cancer/oral_normal/oral_normal_4055.jpg,Oral Cancer,oral_normal,val,fam_216eb2ce6e3b53185e3e,1,singleton
+Oral Cancer/oral_normal/oral_normal_4087.jpg,Oral Cancer,oral_normal,val,fam_e0361dba2907a012ceec,1,singleton
+Oral Cancer/oral_normal/oral_normal_4088.jpg,Oral Cancer,oral_normal,val,fam_5313662f95e4b0e02873,1,singleton
+Oral Cancer/oral_normal/oral_normal_4200.jpg,Oral Cancer,oral_normal,val,fam_850c88b20646ff5cfc3d,1,singleton
+Oral Cancer/oral_normal/oral_normal_4260.jpg,Oral Cancer,oral_normal,val,fam_a4acd557c684870d1b11,1,singleton
+Oral Cancer/oral_normal/oral_normal_4264.jpg,Oral Cancer,oral_normal,val,fam_aa96ef280077dcbfbf5b,1,singleton
+Oral Cancer/oral_normal/oral_normal_4444.jpg,Oral Cancer,oral_normal,val,fam_9c37bf70c54818e4b57b,1,singleton
+Oral Cancer/oral_normal/oral_normal_4494.jpg,Oral Cancer,oral_normal,val,fam_2666839109df6ff6b29f,1,singleton
+Oral Cancer/oral_normal/oral_normal_4498.jpg,Oral Cancer,oral_normal,val,fam_04f746ff35391ea2e2ae,1,singleton
+Oral Cancer/oral_normal/oral_normal_4512.jpg,Oral Cancer,oral_normal,val,fam_123f5770f046e640cde9,1,singleton
+Oral Cancer/oral_normal/oral_normal_4547.jpg,Oral Cancer,oral_normal,val,fam_348d370976bd09b79d48,1,singleton
+Oral Cancer/oral_normal/oral_normal_4572.jpg,Oral Cancer,oral_normal,val,fam_4d46d44231d52ac3d90d,1,singleton
+Oral Cancer/oral_normal/oral_normal_4597.jpg,Oral Cancer,oral_normal,val,fam_46773eb79b5f4943ffe8,1,singleton
+Oral Cancer/oral_normal/oral_normal_4651.jpg,Oral Cancer,oral_normal,val,fam_a1145c91d9153358b095,1,singleton
+Oral Cancer/oral_normal/oral_normal_4661.jpg,Oral Cancer,oral_normal,val,fam_e3841ef934c0a4fa0eb8,1,singleton
+Oral Cancer/oral_normal/oral_normal_4760.jpg,Oral Cancer,oral_normal,val,fam_02012b3c9f531276efd3,1,singleton
+Oral Cancer/oral_normal/oral_normal_4781.jpg,Oral Cancer,oral_normal,val,fam_003ec830bc8ed16e1a66,1,singleton
+Oral Cancer/oral_normal/oral_normal_4788.jpg,Oral Cancer,oral_normal,val,fam_a02789d3e542071c1ab3,1,singleton
+Oral Cancer/oral_normal/oral_normal_4867.jpg,Oral Cancer,oral_normal,val,fam_20175723a02653256af9,1,singleton
+Oral Cancer/oral_normal/oral_normal_4964.jpg,Oral Cancer,oral_normal,val,fam_847d53d2427522ac21ed,1,singleton
+Oral Cancer/oral_scc/oral_scc_0075.jpg,Oral Cancer,oral_scc,val,fam_9d89bf43ff0e852006bf,1,singleton
+Oral Cancer/oral_scc/oral_scc_0089.jpg,Oral Cancer,oral_scc,val,fam_c71fa35397e97826a70f,1,singleton
+Oral Cancer/oral_scc/oral_scc_0095.jpg,Oral Cancer,oral_scc,val,fam_38d2c4f1e09418f1020c,1,singleton
+Oral Cancer/oral_scc/oral_scc_0250.jpg,Oral Cancer,oral_scc,val,fam_7b7381c160fdd3103331,1,singleton
+Oral Cancer/oral_scc/oral_scc_0256.jpg,Oral Cancer,oral_scc,val,fam_5de0c105e0e8ccae58b6,1,singleton
+Oral Cancer/oral_scc/oral_scc_0351.jpg,Oral Cancer,oral_scc,val,fam_5debbe796dd78b85faf4,1,singleton
+Oral Cancer/oral_scc/oral_scc_0489.jpg,Oral Cancer,oral_scc,val,fam_cf08d0d80f8875d43f8e,1,singleton
+Oral Cancer/oral_scc/oral_scc_0571.jpg,Oral Cancer,oral_scc,val,fam_4dcf5b095880bba4636f,1,singleton
+Oral Cancer/oral_scc/oral_scc_0592.jpg,Oral Cancer,oral_scc,val,fam_9d3e859e5dc31e221ab1,1,singleton
+Oral Cancer/oral_scc/oral_scc_0640.jpg,Oral Cancer,oral_scc,val,fam_9711cce0046d1f0e3e9b,1,singleton
+Oral Cancer/oral_scc/oral_scc_0646.jpg,Oral Cancer,oral_scc,val,fam_52c13ada4f856b10449c,1,singleton
+Oral Cancer/oral_scc/oral_scc_0649.jpg,Oral Cancer,oral_scc,val,fam_8d246d1b3d13930d9101,1,singleton
+Oral Cancer/oral_scc/oral_scc_0723.jpg,Oral Cancer,oral_scc,val,fam_4cf624728a4497e16068,1,singleton
+Oral Cancer/oral_scc/oral_scc_0755.jpg,Oral Cancer,oral_scc,val,fam_f20e771f61cc8e521933,1,singleton
+Oral Cancer/oral_scc/oral_scc_0790.jpg,Oral Cancer,oral_scc,val,fam_ed7ab7ca5fc7d3d38ef7,1,singleton
+Oral Cancer/oral_scc/oral_scc_0797.jpg,Oral Cancer,oral_scc,val,fam_611fc8945a9ef00a18ad,1,singleton
+Oral Cancer/oral_scc/oral_scc_0861.jpg,Oral Cancer,oral_scc,val,fam_592981394cc5c4e50683,1,singleton
+Oral Cancer/oral_scc/oral_scc_0870.jpg,Oral Cancer,oral_scc,val,fam_34dd90855ee76e0756da,1,singleton
+Oral Cancer/oral_scc/oral_scc_0909.jpg,Oral Cancer,oral_scc,val,fam_9f72a36dc33c609bbf4f,1,singleton
+Oral Cancer/oral_scc/oral_scc_0973.jpg,Oral Cancer,oral_scc,val,fam_dc0cc8f85a14b3f6bc1a,1,singleton
+Oral Cancer/oral_scc/oral_scc_1011.jpg,Oral Cancer,oral_scc,val,fam_9790997541a09add0c65,1,singleton
+Oral Cancer/oral_scc/oral_scc_1028.jpg,Oral Cancer,oral_scc,val,fam_201667eff869123d0239,1,singleton
+Oral Cancer/oral_scc/oral_scc_1048.jpg,Oral Cancer,oral_scc,val,fam_82887179cd1a30b98ce5,1,singleton
+Oral Cancer/oral_scc/oral_scc_1101.jpg,Oral Cancer,oral_scc,val,fam_063a978246852a70bdc4,1,singleton
+Oral Cancer/oral_scc/oral_scc_1106.jpg,Oral Cancer,oral_scc,val,fam_3c4aa8c33ecface2c7f6,1,singleton
+Oral Cancer/oral_scc/oral_scc_1118.jpg,Oral Cancer,oral_scc,val,fam_4ded894e9c12816837e4,1,singleton
+Oral Cancer/oral_scc/oral_scc_1155.jpg,Oral Cancer,oral_scc,val,fam_4780d91c6bb43d1d50ff,1,singleton
+Oral Cancer/oral_scc/oral_scc_1165.jpg,Oral Cancer,oral_scc,val,fam_8c74739630af367ec458,1,singleton
+Oral Cancer/oral_scc/oral_scc_1193.jpg,Oral Cancer,oral_scc,val,fam_b2a1e1c4c56fd3558cd7,1,singleton
+Oral Cancer/oral_scc/oral_scc_1262.jpg,Oral Cancer,oral_scc,val,fam_c3410ae8424b214e862e,1,singleton
+Oral Cancer/oral_scc/oral_scc_1286.jpg,Oral Cancer,oral_scc,val,fam_704626d69b233212c5b6,1,singleton
+Oral Cancer/oral_scc/oral_scc_1308.jpg,Oral Cancer,oral_scc,val,fam_cde3a8187ee155c8ac0f,1,singleton
+Oral Cancer/oral_scc/oral_scc_1316.jpg,Oral Cancer,oral_scc,val,fam_399f838545205282aa86,1,singleton
+Oral Cancer/oral_scc/oral_scc_1317.jpg,Oral Cancer,oral_scc,val,fam_17f04cff9f6ea0add0bc,1,singleton
+Oral Cancer/oral_scc/oral_scc_1340.jpg,Oral Cancer,oral_scc,val,fam_ac7dfec79c86458c74d4,1,singleton
+Oral Cancer/oral_scc/oral_scc_1386.jpg,Oral Cancer,oral_scc,val,fam_30e260f58001557ee19a,1,singleton
+Oral Cancer/oral_scc/oral_scc_1419.jpg,Oral Cancer,oral_scc,val,fam_64820c7ff73d57e2bd20,1,singleton
+Oral Cancer/oral_scc/oral_scc_1434.jpg,Oral Cancer,oral_scc,val,fam_a72a5c29df8f42249358,1,singleton
+Oral Cancer/oral_scc/oral_scc_1492.jpg,Oral Cancer,oral_scc,val,fam_4e44e01f283945e35afa,1,singleton
+Oral Cancer/oral_scc/oral_scc_1544.jpg,Oral Cancer,oral_scc,val,fam_f478f731c2143e13bd35,1,singleton
+Oral Cancer/oral_scc/oral_scc_1573.jpg,Oral Cancer,oral_scc,val,fam_b1dbce338d177f7b8615,1,singleton
+Oral Cancer/oral_scc/oral_scc_1588.jpg,Oral Cancer,oral_scc,val,fam_4e446452948358bfac79,1,singleton
+Oral Cancer/oral_scc/oral_scc_1633.jpg,Oral Cancer,oral_scc,val,fam_a265436516d503c2468e,1,singleton
+Oral Cancer/oral_scc/oral_scc_1663.jpg,Oral Cancer,oral_scc,val,fam_4e5a466506454503a5b2,1,singleton
+Oral Cancer/oral_scc/oral_scc_1738.jpg,Oral Cancer,oral_scc,val,fam_7867f843a97d81f5701a,1,singleton
+Oral Cancer/oral_scc/oral_scc_1820.jpg,Oral Cancer,oral_scc,val,fam_672ab2b157429ef2204d,1,singleton
+Oral Cancer/oral_scc/oral_scc_1827.jpg,Oral Cancer,oral_scc,val,fam_c5e5176c890626f32d87,1,singleton
+Oral Cancer/oral_scc/oral_scc_1831.jpg,Oral Cancer,oral_scc,val,fam_b806c7e7bfa379f2e8ca,1,singleton
+Oral Cancer/oral_scc/oral_scc_1871.jpg,Oral Cancer,oral_scc,val,fam_a1f34ec822950728e723,1,singleton
+Oral Cancer/oral_scc/oral_scc_1895.jpg,Oral Cancer,oral_scc,val,fam_94b95db56f40ea689c2a,1,singleton
+Oral Cancer/oral_scc/oral_scc_1900.jpg,Oral Cancer,oral_scc,val,fam_cf3e0701b2d98a6d892f,1,singleton
+Oral Cancer/oral_scc/oral_scc_1983.jpg,Oral Cancer,oral_scc,val,fam_e2ec0c145213b0836d5f,1,singleton
+Oral Cancer/oral_scc/oral_scc_1985.jpg,Oral Cancer,oral_scc,val,fam_189bfcf56b06bf27a347,1,singleton
+Oral Cancer/oral_scc/oral_scc_2035.jpg,Oral Cancer,oral_scc,val,fam_12c5463bf6112ecc6cad,1,singleton
+Oral Cancer/oral_scc/oral_scc_2233.jpg,Oral Cancer,oral_scc,val,fam_62a2bb0ec4b880363c05,1,singleton
+Oral Cancer/oral_scc/oral_scc_2489.jpg,Oral Cancer,oral_scc,val,fam_c38f449fb1ee9564c6c4,1,singleton
+Oral Cancer/oral_scc/oral_scc_2548.jpg,Oral Cancer,oral_scc,val,fam_e7d7ce1684f74845daf3,1,singleton
+Oral Cancer/oral_scc/oral_scc_2676.jpg,Oral Cancer,oral_scc,val,fam_bd3a0b31f615f859c5d1,1,singleton
+Oral Cancer/oral_scc/oral_scc_2862.jpg,Oral Cancer,oral_scc,val,fam_4c05766335a6f54cee30,1,singleton
+Oral Cancer/oral_scc/oral_scc_2896.jpg,Oral Cancer,oral_scc,val,fam_ef3aa8f88ab32dff6e7b,1,singleton
+Oral Cancer/oral_scc/oral_scc_3043.jpg,Oral Cancer,oral_scc,val,fam_61bab7ab5fc1eafdb593,1,singleton
+Oral Cancer/oral_scc/oral_scc_3064.jpg,Oral Cancer,oral_scc,val,fam_5b98c3a7c371a469ce85,1,singleton
+Oral Cancer/oral_scc/oral_scc_3069.jpg,Oral Cancer,oral_scc,val,fam_c2bf629387ca45f5f227,1,singleton
+Oral Cancer/oral_scc/oral_scc_3130.jpg,Oral Cancer,oral_scc,val,fam_6a927644eec0c5fccd1b,1,singleton
+Oral Cancer/oral_scc/oral_scc_3194.jpg,Oral Cancer,oral_scc,val,fam_e8dc3ef3622e0cbc0495,1,singleton
+Oral Cancer/oral_scc/oral_scc_3228.jpg,Oral Cancer,oral_scc,val,fam_507513805f290f349520,1,singleton
+Oral Cancer/oral_scc/oral_scc_3310.jpg,Oral Cancer,oral_scc,val,fam_d7d251900f2e673dab01,1,singleton
+Oral Cancer/oral_scc/oral_scc_3351.jpg,Oral Cancer,oral_scc,val,fam_714737c8c6a8f30f90fc,1,singleton
+Oral Cancer/oral_scc/oral_scc_3385.jpg,Oral Cancer,oral_scc,val,fam_dd6410463bab7824cd72,1,singleton
+Oral Cancer/oral_scc/oral_scc_3491.jpg,Oral Cancer,oral_scc,val,fam_b2f82cc3f6e6525a8277,1,singleton
+Oral Cancer/oral_scc/oral_scc_3573.jpg,Oral Cancer,oral_scc,val,fam_ba7c6e8e7aedebd7a38e,1,singleton
+Oral Cancer/oral_scc/oral_scc_3582.jpg,Oral Cancer,oral_scc,val,fam_bf10883a90bd68cbd781,1,singleton
+Oral Cancer/oral_scc/oral_scc_3643.jpg,Oral Cancer,oral_scc,val,fam_fd90f7e19bcfdf4b3d38,1,singleton
+Oral Cancer/oral_scc/oral_scc_3726.jpg,Oral Cancer,oral_scc,val,fam_c52fb4fd5152c90caefc,1,singleton
+Oral Cancer/oral_scc/oral_scc_3783.jpg,Oral Cancer,oral_scc,val,fam_49d4b7e0a287bf066299,1,singleton
+Oral Cancer/oral_scc/oral_scc_3853.jpg,Oral Cancer,oral_scc,val,fam_d35b5c9cb048bfb3979e,1,singleton
+Oral Cancer/oral_scc/oral_scc_3868.jpg,Oral Cancer,oral_scc,val,fam_b2ddf2e9b665f455453c,1,singleton
+Oral Cancer/oral_scc/oral_scc_3925.jpg,Oral Cancer,oral_scc,val,fam_1e410f6aa3fa3516ae25,1,singleton
+Oral Cancer/oral_scc/oral_scc_3994.jpg,Oral Cancer,oral_scc,val,fam_23f90baf8ee0a60151e8,1,singleton
+Oral Cancer/oral_scc/oral_scc_4004.jpg,Oral Cancer,oral_scc,val,fam_d4423d5e3641c092e81c,1,singleton
+Oral Cancer/oral_scc/oral_scc_4020.jpg,Oral Cancer,oral_scc,val,fam_3abaaf320b5c31fc9b20,1,singleton
+Oral Cancer/oral_scc/oral_scc_4069.jpg,Oral Cancer,oral_scc,val,fam_249ba360f7621f7ed1d0,1,singleton
+Oral Cancer/oral_scc/oral_scc_4084.jpg,Oral Cancer,oral_scc,val,fam_ea4095b710f0f15988c7,1,singleton
+Oral Cancer/oral_scc/oral_scc_4136.jpg,Oral Cancer,oral_scc,val,fam_4c9fccdf6e5ed5ba9811,1,singleton
+Oral Cancer/oral_scc/oral_scc_4138.jpg,Oral Cancer,oral_scc,val,fam_90ebc7190f052dbd6df4,1,singleton
+Oral Cancer/oral_scc/oral_scc_4156.jpg,Oral Cancer,oral_scc,val,fam_0c489c89c977fe8377e7,1,singleton
+Oral Cancer/oral_scc/oral_scc_4244.jpg,Oral Cancer,oral_scc,val,fam_3fd070fefe1efb9098a1,1,singleton
+Oral Cancer/oral_scc/oral_scc_4395.jpg,Oral Cancer,oral_scc,val,fam_85c2fc355869f4b37c67,1,singleton
+Oral Cancer/oral_scc/oral_scc_4487.jpg,Oral Cancer,oral_scc,val,fam_75f425306085dded885e,1,singleton
+Oral Cancer/oral_scc/oral_scc_4522.jpg,Oral Cancer,oral_scc,val,fam_5eaaef77b5bc7a4d55e7,1,singleton
+Oral Cancer/oral_scc/oral_scc_4559.jpg,Oral Cancer,oral_scc,val,fam_b935d60f9b585da29b27,1,singleton
+Oral Cancer/oral_scc/oral_scc_4639.jpg,Oral Cancer,oral_scc,val,fam_6b6b080635c7f31438ed,1,singleton
+Oral Cancer/oral_scc/oral_scc_4660.jpg,Oral Cancer,oral_scc,val,fam_c1d341711bc71a08c181,1,singleton
+Oral Cancer/oral_scc/oral_scc_4706.jpg,Oral Cancer,oral_scc,val,fam_b1c197a7205cd3304f31,1,singleton
+Oral Cancer/oral_scc/oral_scc_4790.jpg,Oral Cancer,oral_scc,val,fam_bbf6552df21780fb5ab0,1,singleton
+Oral Cancer/oral_scc/oral_scc_4824.jpg,Oral Cancer,oral_scc,val,fam_696091c28aba14c1e771,1,singleton
+Oral Cancer/oral_scc/oral_scc_4859.jpg,Oral Cancer,oral_scc,val,fam_4c80e2eaf42a77893d0f,1,singleton
+Oral Cancer/oral_scc/oral_scc_4895.jpg,Oral Cancer,oral_scc,val,fam_fceb75430a802b22dc3d,1,singleton
+Oral Cancer/oral_scc/oral_scc_4948.jpg,Oral Cancer,oral_scc,val,fam_5a6f787e4f1c80295151,1,singleton
+Oral Cancer/oral_scc/oral_scc_4987.jpg,Oral Cancer,oral_scc,val,fam_9426527cb6d508cb3d39,1,singleton

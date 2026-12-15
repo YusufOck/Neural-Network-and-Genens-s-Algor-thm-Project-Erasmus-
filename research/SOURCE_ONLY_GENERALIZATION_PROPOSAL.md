@@ -1,5 +1,10 @@
 # Source-only external-generalization follow-up: proposal
 
+**Latest status, 15 December 2026:** both source-only training arms completed six epochs and
+their returned evidence was verified. See the [training result](model_results/resnet18_source_only_stain_training_v1/README.md).
+Selected weights are frozen by the validation rule; test/external comparisons are still pending.
+The earlier proposal and preparation notes below are historical design records.
+
 **Implementation update,14 December2026:** the approved training preparation is now available in
 [SOURCE_ONLY_STAIN_TRAINING](../docs/SOURCE_ONLY_STAIN_TRAINING.md), with a separate frozen
 configuration, trainer, source-image previews and five-cell Colab notebook. The historical design

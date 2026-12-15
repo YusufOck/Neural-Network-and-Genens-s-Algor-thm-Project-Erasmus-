@@ -1,18 +1,22 @@
 # NNGA proje durum kaydı
 
-Son güncelleme: 2026-12-14
+Son güncelleme: 2026-12-15
 
 ## Güncel ek çalışma — kaynak verisiyle boya çeşitlendirmesi
 
-- **Hazırlık uygulandı; gerçek eğitim başlamadı.** Yeni kontrol/stain kolları aynı orijinal
-  last-block modelden başlayacak; yalnız mevcut91.000 train ve19.500 validation kullanılacak.
+- **Gerçek eğitim tamamlandı; paket doğrulandı.** Kontrol/stain kolları aynı orijinal
+  last-block modelden başladı; yalnız mevcut 91.000 train ve 19.500 validation kullanıldı.
 - Model26 sınıf arasından tahmin yapmaya devam eder; kullanıcı organ bilgisi vermez.
--12 histoloji alt sınıfında H/E boya çeşitlendirmesi, iki kolda6'şar epoch ve eşit seçim kuralı.
+- 12 histoloji alt sınıfında H/E boya çeşitlendirmesi, iki kolda 6'şar epoch ve eşit seçim kuralı.
 - Python3.10 yerel altyapı testleri ve train görüntülerinden renk önizlemesi doğrulandı;
   bunlar modelin dış veri başarısının iyileştiğini göstermez.
-- Sonraki işlem: [yeni Colab](../notebooks/resnet18_source_only_stain_colab.ipynb) ilk3 kod
-  hücresi, ardından doğrulanan hazırlıkla eğitim; eğitim paketi incelendikten sonra ayrı sabit
-  checkpoint karşılaştırması hazırlanacak. Eski sonuçlar ve split korunuyor.
+- Kontrol epoch 2, stain epoch 5 seçildi. Boya-proxy macro-F1 %98,8336 → %99,1457;
+  temiz validation accuracy %99,7641 → %99,7385 (46 → 51 hata).
+- Paket 24 dosya hash'iyle doğrulandı; iki modelin bildirilen checkpoint hash'leri sabitlendi.
+  Ağırlıklar Drive'da; sonraki Colab gerçek dosyaları yeniden hash ile doğrulamalı.
+- Sonraki işlem, iki sabit checkpoint için eğitim yapmayan test/dış veri karşılaştırmasını
+  hazırlamak. Yeni dış başarı henüz bilinmiyor; eski sonuçlar ve split korunuyor.
+- Kanıt: [eğitim sonucu](SOURCE_ONLY_STAIN_TRAINING_V1_RESULT_TR.md).
 - Tasarım ve kullanım: [Source-only stain training](../docs/SOURCE_ONLY_STAIN_TRAINING.md).
 
 Bu dosya, küçük bir pilotun yanlışlıkla bütün veri setinde tamamlanmış bir denetim gibi

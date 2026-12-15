@@ -9,6 +9,8 @@ research/model_results/resnet18_lastblock_finetune_v1/gradcam_v1/*.csv binary
 research/model_results/resnet18_internal_robustness_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_training_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_training_v1/*/*.csv binary
+research/model_results/resnet18_source_only_stain_training_v1/*.csv binary
+research/model_results/resnet18_source_only_stain_training_v1/*/*.csv binary
 research/model_results/resnet18_controlled_robustness_internal_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_external_v1/*.csv binary
 research/model_results/resnet18_controlled_robustness_external_v1/*/*/*.csv binary
