@@ -13,6 +13,8 @@ import time
 import urllib.error
 import urllib.request
 import zipfile
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
 URL = 'https://zenodo.org/api/records/3632035/files/ICIAR2018_BACH_Challenge.zip/content'
 SIZE = 10419148291
@@ -22,6 +24,8 @@ MAPPING = {'Benign': 'breast_benign', 'Invasive': 'breast_malignant'}
 class RemoteZip(io.RawIOBase):
     def __init__(self):
         self.pos = 0
+        self.cached_start = 0
+        self.cached = b''
 
     def seekable(self): return True
     def readable(self): return True
@@ -35,20 +39,28 @@ class RemoteZip(io.RawIOBase):
         count = SIZE-self.pos if count < 0 else min(count, SIZE-self.pos)
         if count <= 0: return b''
         start = self.pos
-        request = urllib.request.Request(URL, headers={'Range': f'bytes={start}-{start+count-1}'})
+        offset = start-self.cached_start
+        if offset >= 0 and offset+count <= len(self.cached):
+            self.pos += count
+            return self.cached[offset:offset+count]
+        # ZIP header/filename/extra reads share one small HTTP request.
+        fetched = min(max(count, 65536), SIZE-start)
+        request = urllib.request.Request(URL, headers={'Range': f'bytes={start}-{start+fetched-1}'})
         for attempt in range(6):
             try:
                 with urllib.request.urlopen(request, timeout=120) as response:
-                    if response.status != 206 or response.headers.get('Content-Range') != f'bytes {start}-{start+count-1}/{SIZE}':
+                    if response.status != 206 or response.headers.get('Content-Range') != f'bytes {start}-{start+fetched-1}/{SIZE}':
                         raise ValueError('Server did not return the exact requested archive range')
-                    data = response.read(count+1)
-                if len(data) != count: raise OSError('Incomplete archive range')
+                    data = response.read(fetched+1)
+                if len(data) != fetched: raise OSError('Incomplete archive range')
+                self.cached_start, self.cached = start, data
                 self.pos += count
-                return data
+                return data[:count]
             except (urllib.error.URLError, OSError) as exc:
                 if attempt == 5: raise
                 delay = int(exc.headers.get('Retry-After', '10')) if isinstance(exc, urllib.error.HTTPError) else 5
-                time.sleep(min(max(delay, 1), 60))
+                print(f'Network retry {attempt+1}/5; waiting {max(delay,1)}s: {exc}', flush=True)
+                for _ in range(max(delay,1)): time.sleep(1)
 
 
 def atomic_json(path, payload):
@@ -57,10 +69,11 @@ def atomic_json(path, payload):
     temporary.replace(path)
 
 
-def prepare(output, sample=False):
+def prepare(output, sample=False, workers=2):
     from PIL import Image
     output.mkdir(parents=True, exist_ok=True)
     rows = []
+    print('Reading the official BACH archive index; existing files will be retained.', flush=True)
     with zipfile.ZipFile(RemoteZip()) as archive:
         members = sorted((x for x in archive.infolist()
                           if x.filename.split('/')[-2] in MAPPING
@@ -85,8 +98,10 @@ def prepare(output, sample=False):
         if path.exists() and json.loads(path.read_text()) != contract:
             raise ValueError('Existing BACH cohort contract differs; left unchanged')
         atomic_json(path, contract)
-        for entry in inventory:
-            if sample and entry['archive_member'] not in examples: continue
+        selected = [entry for entry in inventory if not sample or entry['archive_member'] in examples]
+        local = threading.local()
+        handles = []
+        def verify_entry(entry):
             target = output/'images'/entry['relative_path']
             target.parent.mkdir(parents=True, exist_ok=True)
             if target.is_file():
@@ -95,7 +110,11 @@ def prepare(output, sample=False):
                 if len(content) != entry['size_bytes'] or zlib.crc32(content) != entry['zip_crc32']:
                     raise ValueError(f'Existing image CRC/size mismatch: {target}')
             else:
-                content = archive.read(entry['archive_member'])  # ZipFile verifies member CRC
+                print(f'Downloading {entry["relative_path"]} ({entry["compressed_bytes"]/1048576:.1f} MiB)', flush=True)
+                if not hasattr(local, 'archive'):
+                    local.archive = zipfile.ZipFile(RemoteZip())
+                    handles.append(local.archive)
+                content = local.archive.read(entry['archive_member'])  # verifies ZIP CRC
                 temporary = target.with_suffix('.part')
                 temporary.write_bytes(content)
                 temporary.replace(target)
@@ -105,9 +124,16 @@ def prepare(output, sample=False):
                 row = {**entry, 'width': im.width, 'height': im.height,
                        'sha256': hashlib.sha256(content).hexdigest(),
                        'rgb_sha256': hashlib.sha256(im.convert('RGB').tobytes()).hexdigest()}
-            rows.append(row)
-            atomic_json(output/('sample_inventory.json' if sample else 'verified_inventory.json'), rows)
-            print(f'Verified {len(rows)}/{4 if sample else 200}: {entry["relative_path"]}', flush=True)
+            return row
+        print(f'Checking existing files; {len(selected)} eligible images; {workers} download workers.', flush=True)
+        try:
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                for row in pool.map(verify_entry, selected):
+                    rows.append(row)
+                    atomic_json(output/('sample_inventory.json' if sample else 'verified_inventory.json'), rows)
+                    print(f'Verified {len(rows)}/{len(selected)}: {row["relative_path"]}', flush=True)
+        finally:
+            for handle in handles: handle.close()
     return rows
 
 
@@ -115,5 +141,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--sample', action='store_true')
+    parser.add_argument('--workers', type=int, choices=[1,2], default=2)
     args = parser.parse_args()
-    prepare(args.output_dir, args.sample)
+    prepare(args.output_dir, args.sample, args.workers)
