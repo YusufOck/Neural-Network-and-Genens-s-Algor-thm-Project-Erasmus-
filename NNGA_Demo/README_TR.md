@@ -5,6 +5,17 @@ veya tek hücreli seçimde confusion matrix yerine `Selection summary` gösteril
 Çok sınıflı seçimlerde matris korunur; koyu hücrelerde sayılar beyazdır. Windows'un
 yerel dosya seçme penceresindeki sistem düğmeleri işletim sistemi dilinde kalabilir.
 
+**Bankanın dışından kendi dataset fotoğrafını seçme:** demo ana proje içindeyken
+`archive/Multi Cancer/Multi Cancer` içindeki orijinal fotoğrafların etiketi sabit split
+kataloğundan bulunur. Aynı isimle `artifacts` gibi başka klasöre kopyaladığın fotoğraf,
+orijinaliyle byte/hash eşleşiyorsa yine tanınır. İlk seçimde katalog bir kez yüklenir;
+bütün görüntüler taranmaz. Ekrandaki `Split` train/validation/test üyeliğini gösterir:
+eğitim fotoğrafının başarısı test başarısı gibi sunulmamalı. Etiket modele verilmez.
+Farklı içerikli dosyaya yalnız aynı adı vermek etiket kazandırmaz. Dosya adı değiştirilmiş,
+bozulmuş veya proje dışından gelen fotoğrafın etiketi doğrulanamıyorsa Unknown kalır.
+Demo klasörü tek başına taşındığında 130'luk banka çalışır; proje kataloğu/orijinalleri
+yanında değilse bankanın dışındaki dosyaların etiketi otomatik doğrulanamaz.
+
 **Terminal açmadan başlat:** Windows'ta `Demo_Ac.vbs` dosyasına çift tıkla.
 Python 3.10 `pyw` ile açılır; hata varsa mesaj ve `output/window.log` kaydı gösterilir.
 Ardından demo penceresindeki **Select images...** düğmesini kullan.

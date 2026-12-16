@@ -9,6 +9,8 @@ import json
 from pathlib import Path
 import sys
 import time
+import csv
+from functools import lru_cache
 
 BASE = Path(__file__).resolve().parent
 
@@ -49,6 +51,27 @@ def metrics(rows, classes):
             'confusion_matrix':matrix.tolist()}
 
 
+@lru_cache(maxsize=1)
+def source_catalog():
+    root=BASE.parent
+    manifest=root/'research/splits/practical_leakage_reduced_split_v1.csv'
+    if not manifest.is_file():return {}
+    contract=load_json(BASE/'config/model_contract.json')
+    if sha(manifest)!=contract['split_manifest_sha256']:
+        raise ValueError('Fixed source split manifest hash mismatch')
+    with manifest.open(encoding='utf-8-sig',newline='') as handle:
+        return {Path(r['relative_path']).name.casefold():r for r in csv.DictReader(handle)}
+
+
+def source_label(path,digest):
+    entry=source_catalog().get(path.name.casefold())
+    if entry is None:return None
+    reference=BASE.parent/'archive/Multi Cancer/Multi Cancer'/entry['relative_path']
+    if not reference.is_file() or sha(reference)!=digest:return None
+    return {'sha256':digest,'true_leaf':entry['subclass'],'source_split':entry['split'],
+            'label_source':'Fixed split catalog and byte match to the local original dataset file'}
+
+
 def select_samples(args):
     default=load_json(BASE/'config/samples.json')
     bank=load_json(BASE/'config/bank.json')
@@ -68,10 +91,10 @@ def select_samples(args):
         if not path.is_file():path=BASE/path
         if not path.is_file():raise FileNotFoundError(value)
         path=path.resolve();digest=sha(path)
-        record={**known[digest]} if digest in known else {'sha256':digest,'true_leaf':None}
+        record={**known[digest]} if digest in known else source_label(path,digest) or {'sha256':digest,'true_leaf':None}
         if args.true_labels:
             supplied=args.true_labels[i]
-            if digest in known and supplied!=record['true_leaf']:raise ValueError('Supplied label conflicts with known image label')
+            if record.get('true_leaf') is not None and supplied!=record['true_leaf']:raise ValueError('Supplied label conflicts with known image label')
             record['true_leaf']=supplied
         record['file']=str(path);rows.append(record)
     return {'selection':'User-supplied image paths; labels are known bank metadata or explicitly supplied, never inferred from prediction',
@@ -140,6 +163,7 @@ def compute(device,manifest=None):
                 raise ValueError(f'Frozen replay failed for {image.name}: actual={classes[pred]} {confidence:.9f}, expected={expected} {entry["expected_confidence"]:.9f}')
             loss=float(torch.nn.functional.cross_entropy(logits.detach(),torch.tensor([truth],device=device)).item()) if truth is not None else None
             rows.append({'file':entry['file'],'true_leaf':entry['true_leaf'],'predicted_leaf':classes[pred],
+                         'source_split':entry.get('source_split','unknown'),
                          'correct':pred==truth if truth is not None else None,'confidence':confidence,'true_class_probability':float(probability[truth].item()) if truth is not None else None,
                          'loss':loss,'probabilities':probability.cpu().tolist(),'prediction_reproduced':reproduced})
             panels.append({'raw':raw,'predicted_cam':predicted_cam,'true_cam':true_cam})
@@ -217,7 +241,7 @@ def show(result,panels,classes,verify=False):
         def percent(value):return 'N/A' if value is None else f'{value:.2%}'
         def number(value):return 'N/A' if value is None else f'{value:.6f}'
         top=sorted(zip(classes,r['probabilities']),key=lambda x:x[1],reverse=True)[:3]
-        text=[f'True leaf: {r["true_leaf"]}    Predicted leaf: {r["predicted_leaf"]}',
+        text=[f'True leaf: {r["true_leaf"]}    Predicted leaf: {r["predicted_leaf"]}    Split: {r.get("source_split","unknown")}',
               f'Confidence: {r["confidence"]:.6f}    P(true): {number(r["true_class_probability"])}    Image loss: {number(r["loss"])}',
               'Top 3: '+ ' | '.join(f'{name}: {p:.4f}' for name,p in top),'',
               f'CURRENT DEMO: {len(rows)} images / {scores["support"]} with known labels (not a general benchmark)',
