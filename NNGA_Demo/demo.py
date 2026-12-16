@@ -155,6 +155,35 @@ def compute(device,manifest=None):
     return result,panels,classes
 
 
+def draw_confusion_panel(ax,scores,rows,classes):
+    import numpy as np
+    matrix=np.asarray(scores['confusion_matrix'])
+    used=np.flatnonzero(matrix.sum(0)+matrix.sum(1))
+    ax.clear()
+    if scores['support']<=1 or len(used)<=1:
+        ax.axis('off')
+        correct=sum(r['correct'] is True for r in rows)
+        wrong=sum(r['correct'] is False for r in rows)
+        ax.set_title('Selection summary',fontsize=11)
+        text=(f'Loaded images: {len(rows)}\nLabelled images: {scores["support"]}\n'
+              f'Correct: {correct}\nIncorrect: {wrong}\nUnknown label: {len(rows)-scores["support"]}\n\n'
+              'Confusion matrix omitted:\nthis selection is too small\nor contains only one class.')
+        ax.text(.05,.9,text,transform=ax.transAxes,va='top',fontsize=11,linespacing=1.6)
+        return 'summary'
+    ax.set_axis_on()
+    small=matrix[np.ix_(used,used)];maximum=max(1,small.max())
+    ax.imshow(small,cmap='Blues',vmin=0,vmax=maximum)
+    ax.set_xticks(range(len(used)),[classes[j] for j in used],rotation=65,ha='right',fontsize=6)
+    ax.set_yticks(range(len(used)),[classes[j] for j in used],fontsize=6)
+    for y in range(len(used)):
+        for x in range(len(used)):
+            if small[y,x]:ax.text(x,y,str(small[y,x]),ha='center',va='center',fontsize=8,
+                                 color='white' if small[y,x]>.5*maximum else 'black')
+    ax.set_title('Selected labelled images: confusion matrix',fontsize=10)
+    ax.set_ylabel('True');ax.set_xlabel('Predicted')
+    return 'matrix'
+
+
 def show(result,panels,classes,verify=False):
     import matplotlib
     if verify:matplotlib.use('Agg')
@@ -201,15 +230,7 @@ def show(result,panels,classes,verify=False):
               'Full-test evidence is stored; only the loaded demonstration images are recomputed.',
               'Grad-CAM shows score influence, not a medically verified tumor boundary.']
         info.clear();info.axis('off');info.text(0,1,'\n'.join(text),va='top',fontsize=9.6,linespacing=1.5)
-        matrix=np.asarray(scores['confusion_matrix']);used=np.flatnonzero(matrix.sum(0)+matrix.sum(1))
-        if not len(used):used=np.array([classes.index(r['predicted_leaf'])])
-        cm_axis.clear();small=matrix[np.ix_(used,used)];cm_axis.imshow(small,cmap='Blues',vmin=0,vmax=max(1,small.max()))
-        cm_axis.set_xticks(range(len(used)),[classes[j] for j in used],rotation=65,ha='right',fontsize=6)
-        cm_axis.set_yticks(range(len(used)),[classes[j] for j in used],fontsize=6)
-        for y in range(len(used)):
-            for x in range(len(used)):
-                if small[y,x]:cm_axis.text(x,y,str(small[y,x]),ha='center',va='center',fontsize=8)
-        cm_axis.set_title('Selected-demo confusion matrix',fontsize=10);cm_axis.set_ylabel('True');cm_axis.set_xlabel('Predicted')
+        draw_confusion_panel(cm_axis,scores,rows,classes)
         fig.canvas.draw_idle()
     draw(0)
     def key(event):
@@ -231,11 +252,11 @@ def show(result,panels,classes,verify=False):
         wrong_index=next((i for i,row in enumerate(rows) if row['correct'] is False),0)
         draw(wrong_index);fig.savefig(BASE/'output/demo_error_preview.png',dpi=110)
         plt.close(fig);return
-    prev=Button(fig.add_axes([.22,.025,.14,.04]),'< Önceki')
-    nxt=Button(fig.add_axes([.40,.025,.14,.04]),'Sonraki >')
-    choose=Button(fig.add_axes([.58,.025,.19,.04]),'Fotoğraf seç...')
+    prev=Button(fig.add_axes([.22,.025,.14,.04]),'< Previous')
+    nxt=Button(fig.add_axes([.40,.025,.14,.04]),'Next >')
+    choose=Button(fig.add_axes([.58,.025,.19,.04]),'Select images...')
     prev.on_clicked(lambda _:draw(state['index']-1));nxt.on_clicked(lambda _:draw(state['index']+1))
-    fig.text(.45,.085,'← / →: gez     O: fotoğraf seç     Esc: çıkış',ha='center',fontsize=10)
+    fig.text(.45,.085,'Left / Right: navigate     O: select images     Esc: exit',ha='center',fontsize=10)
     progress=fig.text(.45,.065,'',ha='center',fontsize=9,color='#245b87')
     manager=plt.get_current_fig_manager()
     from tkinter import filedialog, messagebox
@@ -246,12 +267,12 @@ def show(result,panels,classes,verify=False):
     def pick(_event):
         if state['busy']:return
         paths=filedialog.askopenfilenames(parent=manager.window,initialdir=str(BASE/'bank'),
-            title='Fotoğraf seç — Ctrl ile birden fazla seçebilirsin',
-            filetypes=[('Görüntüler','*.jpg *.jpeg *.png *.tif *.tiff *.bmp'),('Tüm dosyalar','*.*')])
+            title='Select images - hold Ctrl to select multiple files',
+            filetypes=[('Images','*.jpg *.jpeg *.png *.tif *.tiff *.bmp'),('All files','*.*')])
         if not paths:return  # Cancel keeps the current images and metrics unchanged.
         state['busy']=True
         for button in (prev,nxt,choose):button.set_active(False)
-        progress.set_text(f'{len(paths)} fotoğraf: model tahmini ve Grad-CAM hesaplanıyor...')
+        progress.set_text(f'Computing predictions and Grad-CAM for {len(paths)} images...')
         fig.canvas.draw_idle()
         def worker():
             try:
@@ -268,12 +289,12 @@ def show(result,panels,classes,verify=False):
         timer.stop();state['busy']=False
         for button in (prev,nxt,choose):button.set_active(True)
         if kind=='error':
-            progress.set_text('Yükleme başarısız; önceki görüntüler korundu.')
-            messagebox.showerror('Fotoğraf yüklenemedi',payload,parent=manager.window)
+            progress.set_text('Loading failed; previous images were preserved.')
+            messagebox.showerror('Could not load images',payload,parent=manager.window)
         else:
             result,panels,classes=payload;rows=result['predictions'];scores=result['metrics']
             draw(0)
-            progress.set_text(f'{len(rows)} fotoğraf yüklendi; etiketli: {scores["support"]}.')
+            progress.set_text(f'Loaded {len(rows)} images; labelled: {scores["support"]}.')
         fig.canvas.draw_idle()
         return True
     timer=fig.canvas.new_timer(interval=150);timer.add_callback(poll)

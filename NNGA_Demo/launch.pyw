@@ -16,7 +16,7 @@ with (base/'output/window.log').open('a',encoding='utf-8',buffering=1) as log:
         import tkinter as tk
         from tkinter import messagebox
         root=tk.Tk();root.withdraw()
-        messagebox.showerror('NNGA Demo',f'Demo açılamadı. Ayrıntılar:\n{base / "output/window.log"}',parent=root)
+        messagebox.showerror('NNGA Demo',f'Could not start the demo. Details:\n{base / "output/window.log"}',parent=root)
         root.destroy()
     finally:
         sys.stdout,sys.stderr=previous_stdout,previous_stderr

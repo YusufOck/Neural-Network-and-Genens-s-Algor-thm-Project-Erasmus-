@@ -1,12 +1,17 @@
 # NNGA yerel demo
 
+Arayüz İngilizcedir: `Select images...`, `Previous`, `Next`. Tek etiketli görüntüde
+veya tek hücreli seçimde confusion matrix yerine `Selection summary` gösterilir.
+Çok sınıflı seçimlerde matris korunur; koyu hücrelerde sayılar beyazdır. Windows'un
+yerel dosya seçme penceresindeki sistem düğmeleri işletim sistemi dilinde kalabilir.
+
 **Terminal açmadan başlat:** Windows'ta `Demo_Ac.vbs` dosyasına çift tıkla.
 Python 3.10 `pyw` ile açılır; hata varsa mesaj ve `output/window.log` kaydı gösterilir.
-Ardından demo penceresindeki **Fotoğraf seç...** düğmesini kullan.
+Ardından demo penceresindeki **Select images...** düğmesini kullan.
 
 ## Yeni: hocanın istediği fotoğrafları dosya yoluyla yükle
 
-**Pencereden seçim:** normal `py -3.10 demo.py` ile aç. Alttaki **Fotoğraf seç...**
+**Pencereden seçim:** normal `py -3.10 demo.py` ile aç. Alttaki **Select images...**
 düğmesine bas (veya `O` tuşu). Açılan pencere doğrudan `bank` klasöründen başlar.
 Sınıf klasörüne gir, Ctrl ile birden fazla fotoğraf seç ve Aç'a bas. Seçimin yeni
 gösterim grubu olur; tahmin/Grad-CAM arka planda yeniden hesaplanır. Sonra oklarla gez.
