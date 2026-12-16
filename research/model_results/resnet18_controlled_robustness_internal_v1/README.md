@@ -31,9 +31,10 @@ in the original ZIP, SHA-256 `e5b7b55090107c036187ab599d7e6d429698be666e9eb4b6da
 The two `source_*manifest/hash*` files describe that full package, including files omitted here.
 `verification_summary.json` records verification scope. Checkpoint bytes remain in Drive.
 
-The experiment is exploratory, single-seed follow-up to observed failures. The new checkpoints
-remain validation-selected; no model is reselected from these test results. External-source
-improvement is not established yet. Next: notebook cell8 (`RUN_EXTERNAL_COMPARISON = True`),
-then cell9 to download the external review package.
+The experiment is an exploratory, single-seed follow-up to observed failures. The new checkpoints
+remain validation-selected; no model is reselected from these test results. The additional
+[external comparison](../resnet18_controlled_robustness_external_v1/README.md) has also completed;
+its different outcome does not establish a corresponding external-source improvement.
 
-See [the full result interpretation](../../CONTROLLED_ROBUSTNESS_INTERNAL_V1_RESULT_TR.md).
+For course-report navigation, see the [English examiner guide](../../../docs/EXAMINER_GUIDE.md)
+and [training protocol](../../../docs/CONTROLLED_ROBUSTNESS_TRAINING.md).

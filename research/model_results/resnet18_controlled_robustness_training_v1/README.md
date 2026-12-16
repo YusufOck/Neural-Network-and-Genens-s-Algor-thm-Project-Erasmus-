@@ -12,7 +12,9 @@ independently checked. Both learning-curve figures were visually reviewed.
 
 The corrupted-validation gain is 5.3859 percentage points; clean validation also increases
 by 0.1352 points. Every one of the five corrupted conditions improves on validation.
-These are validation findings; internal test and external comparisons are still pending.
+These are validation findings. The subsequent [internal comparison](../resnet18_controlled_robustness_internal_v1/README.md)
+and [additional external comparison](../resnet18_controlled_robustness_external_v1/README.md)
+have completed and retain their distinct test results. Validation scores above are not test scores.
 
 Package SHA-256: `59dce134e9ec69bea6e59495ef9114f7c1b5b0dba8fdb64d0f66b525efdbd1fd`.
 `review_artifact_hashes.json` describes the original 15 source artifacts; the additional
@@ -25,6 +27,7 @@ comparison runner verifies the selected Drive checkpoint hashes before inference
 - `validation_proxy.csv`: deterministic validation-only sample.
 - `verification_summary.json`: scope and findings of independent local verification.
 
-Next: notebook cell 6, `RUN_INTERNAL_COMPARISON = True`; then cell 7 downloads the internal
-review package. Cell 8 separately evaluates all four LungHist700 preprocessing variants.
-See [the full result interpretation](../../CONTROLLED_ROBUSTNESS_TRAINING_V1_RESULT_TR.md).
+The recorded notebook uses cells 6–7 for the internal comparison/package and cell 8 for
+the additional LungHist700 protocols. These stages are complete; no rerun is needed to
+review the evidence. See the [English training protocol](../../../docs/CONTROLLED_ROBUSTNESS_TRAINING.md)
+and [examiner guide](../../../docs/EXAMINER_GUIDE.md).

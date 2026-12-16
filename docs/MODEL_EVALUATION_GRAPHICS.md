@@ -102,8 +102,6 @@ Shared-test evidence is in
 The professor-facing summary is
 [GA shared-test comparison](../research/final_report/figures/20_ga_shared_test.png).
 
-## Completeness statement
-
 ## Controlled-corruption and matched robustness figures
 
 Report figures 23–28 are stored in [source_scope_figures](../research/final_report/source_scope_figures/):
