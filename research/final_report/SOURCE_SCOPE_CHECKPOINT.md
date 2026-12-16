@@ -34,3 +34,21 @@ Immutable base: `artifacts/report_scope_20261216/report_before_scope_change.docx
 Builders: `scripts/finalize_source_report.py`, `scripts/build_report_study_guide.py`,
 `scripts/prepare_external_meeting_evidence.py`. The first refuses a mismatched base version.
 Do not regenerate the old submission ZIP or run the former PDF integration builder.
+
+Later 16 December update: `NNGA_Demo/bank/` contains 5 randomly selected historical test
+images per leaf (130 total), seed 20261216 without correctness/confidence filtering.
+All 130 local model predictions reproduce their records; all 130 happen to be correct
+in this small illustration bank, not a new general performance estimate. `--images`
+accepts file paths; `--class LEAF --count 3` only selects bank files, never restricts
+the 26 model outputs. Unknown-label images show N/A scoring, not invented truth.
+Default 10-correct/2-incorrect replay remains unchanged. Bank QA is in
+`artifacts/report_scope_20261216/bank130_verification.json`.
+
+`External_Test_Evidence/source_vs_external/OPEN_COMPARISON.html` compares all three
+matched lung labels. One seeded reference and one colour-contrast-selected source
+example per class accompany two fixed external review thumbnails. The deliberate
+illustration choice is disclosed, not treated as representative or causal evidence.
+External PNGs are extracted saved review thumbnails, not raw full-resolution photos;
+no acquisition-resolution comparison is claimed. Provenance records paths, hashes,
+fixed crop coordinates and the 24-source-candidate contrast-selection rule. New builder:
+`scripts/add_source_external_visuals.py`. No new full-cohort experiment/training/report.

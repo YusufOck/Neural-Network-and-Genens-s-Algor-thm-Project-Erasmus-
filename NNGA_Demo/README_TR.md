@@ -1,5 +1,39 @@
 # NNGA yerel demo
 
+## Yeni: hocanın istediği fotoğrafları dosya yoluyla yükle
+
+`bank/` altında **26 sınıfın her birinden 5, toplam 130 gerçek test fotoğrafı** bulunur.
+Seçim seed 20261216 ile, doğru/yanlış veya confidence'a göre filtrelenmeden yapıldı.
+Bu küçük gösterim bankası yeni bir genel başarı tahmini değildir.
+
+Bu klasörün terminalinde, iki dosyayı doğrudan yüklemek için:
+
+```powershell
+py -3.10 demo.py --images "bank/brain_glioma/01.jpg" "bank/brain_glioma/02.jpg"
+```
+
+Mutlak yollar da kabul edilir. Windows yolunda boşluk varsa çift tırnak kullan.
+İstersen kısa seçim:
+
+```powershell
+py -3.10 demo.py --class brain_glioma --count 3
+py -3.10 demo.py --class brain_menin --count 5
+py -3.10 demo.py --class breast_malignant --count 3
+py -3.10 demo.py --list-classes
+```
+
+`--class` yalnız klasörden hangi dosyaların yükleneceğini belirler. Bu bilgi modele
+girdi olarak verilmez; tahmin yine serbest 26 sınıftır. Gerçek etiket yalnız ölçüm ve
+ayrı true-class Grad-CAM için kullanılır. Dosya yoluyla seçimde bankadaki görüntülerin
+etiketi hash'li kayıttan bulunur. Keyfî dış fotoğrafta gerçek etiket bilinmiyorsa
+doğru/yanlış, loss ve doğruluk metrikleri N/A gösterilir; yalnız tahmin ve predicted-class
+Grad-CAM bulunur. Gerçek etiketi ayrıca biliyorsan `--true-labels` ile her dosyaya bir
+etiket verebilirsin; bilinen banka etiketiyle çelişen etiket reddedilir.
+
+`--all-bank` 130 dosyayı birden yükler. Normal `py -3.10 demo.py` eski 10 doğru–2 yanlış
+12 örneği açmaya devam eder. Başka klasörden çalışırken `demo.py` yerine tam script
+yolunu yaz veya önce `NNGA_Demo` klasörüne geç.
+
 Bu klasör tek başına çalışır: repo, Colab, internet veya ImageNet ağırlığı indirmesi gerekmez.
 Python 3.10 ve listelenen paketler önceden kurulu olmalıdır. Bu bilgisayarda paketler zaten
 bulundu; demo modelin gerçek ağırlığıyla CPU ve GPU üzerinden doğrulandı.

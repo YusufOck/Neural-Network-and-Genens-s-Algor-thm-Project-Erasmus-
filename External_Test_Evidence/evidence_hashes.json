@@ -1,7 +1,7 @@
 {
   "OPEN_FIRST_TR.md": {
-    "sha256": "f91a3e349f83233d0427426ea3d21b672c8b64b586a37f2d38b1ffa1a728df92",
-    "size": 2528
+    "sha256": "ec0e896b7dbdae21a7668bb2c503cb50a799b362d71a95cba5cccbc59ae19e60",
+    "size": 3114
   },
   "example_images\\LungHist700_original_model_four_protocols.jpg": {
     "sha256": "bd7b9281a2f2beb6f445fb51a77a90d343a0cf360981d58e64b8b1016b5b2972",
@@ -50,5 +50,61 @@
   "results\\resnet18_source_only_stain_lunghist_v1.json": {
     "sha256": "7998766ceba9620229a3ee5a5e946832a7ec10f099061da03dfd08c287a0b1ce",
     "size": 63038
+  },
+  "source_vs_external\\OPEN_COMPARISON.html": {
+    "sha256": "c279f5c29642808e8b1fb542edc4bf89d88cdcfec001270f11a71c33b29882fa",
+    "size": 5190
+  },
+  "source_vs_external\\provenance.json": {
+    "sha256": "1d719b76c200040497e606b9be9e33faba97127400d2751c30bf9dd3a0f9a656",
+    "size": 7473
+  },
+  "source_vs_external\\lung_aca\\external_01_ARCHIVED_THUMBNAIL.png": {
+    "sha256": "9c00ffd6089f709735b1636b8d029a84a4b3c133755dc717e03d264a19539e6d",
+    "size": 197708
+  },
+  "source_vs_external\\lung_aca\\external_02_ARCHIVED_THUMBNAIL.png": {
+    "sha256": "f3aaa9636533522e0a1720a5e9a729b040a5fe3588dfb8e55e50bdf93fbdb39c",
+    "size": 181096
+  },
+  "source_vs_external\\lung_aca\\source_seeded_reference_lung_aca_4399.jpg": {
+    "sha256": "8c6c5df9479a65ae91676a9730bff969053604fac49d72d20370861d5773c42d",
+    "size": 46272
+  },
+  "source_vs_external\\lung_aca\\source_selected_color_contrast_lung_aca_3539.jpg": {
+    "sha256": "539dca7ce2548b4edf7e856ca75235663c23a999ea5ba369d3a567494850d92f",
+    "size": 64928
+  },
+  "source_vs_external\\lung_bnt\\external_01_ARCHIVED_THUMBNAIL.png": {
+    "sha256": "50d95ecfc5388b6ed06e9892e123704b0ffc7d468d999cece311b16287783d8e",
+    "size": 215382
+  },
+  "source_vs_external\\lung_bnt\\external_02_ARCHIVED_THUMBNAIL.png": {
+    "sha256": "0478d825e07b397ae5153e8ee8801d39ef70066fb4e0c4cf86b7f549fd03effb",
+    "size": 211319
+  },
+  "source_vs_external\\lung_bnt\\source_seeded_reference_lung_bnt_4461.jpg": {
+    "sha256": "35e63c200278f5659cdf769de1de7bfd7fba8c12c84a49dc741581b7d6e7a7bc",
+    "size": 41047
+  },
+  "source_vs_external\\lung_bnt\\source_selected_color_contrast_lung_bnt_0725.jpg": {
+    "sha256": "ed603e31ff4a9ad9b8212e7ff77ce1084995026ead44c968f72f118c0432a616",
+    "size": 50188
+  },
+  "source_vs_external\\lung_scc\\external_01_ARCHIVED_THUMBNAIL.png": {
+    "sha256": "2e66804f9ab1383c826c8cf2ac75df510ff608d5dab1a84f99443b7cd99fc95f",
+    "size": 203226
+  },
+  "source_vs_external\\lung_scc\\external_02_ARCHIVED_THUMBNAIL.png": {
+    "sha256": "4a5894533739b927f4e9ae9ac11ffa05e8b76b09797fec28a4fa1924e08c3956",
+    "size": 205600
+  },
+  "source_vs_external\\lung_scc\\source_seeded_reference_lung_scc_0313.jpg": {
+    "sha256": "c895d07df97b488bd77d73446f876711de96cdb8e2a9b55bd416e4a60c50c6c3",
+    "size": 55375
+  },
+  "source_vs_external\\lung_scc\\source_selected_color_contrast_lung_scc_3012.jpg": {
+    "sha256": "40b7a3ea9b680bc612907793253d1859216f2cf756588987d63e4f5bff986374",
+    "size": 82564
   }
 }

@@ -1,0 +1,163 @@
+{
+  "new_inference": false,
+  "illustrative_contrast_selection": true,
+  "does_not_establish_causation": true,
+  "images": [
+    {
+      "class": "lung_aca",
+      "role": "external_archived_thumbnail",
+      "file": "lung_aca/external_01_ARCHIVED_THUMBNAIL.png",
+      "original_relative_path": "data/images/aca_bd/aca_bd_20x_20.jpg",
+      "source_sheet": "research\\model_results\\resnet18_external_lunghist700_v1\\seeded_review_contact_sheet.jpg",
+      "source_sheet_sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+      "crop_box_in_saved_review_sheet": [
+        6,
+        6,
+        354,
+        264
+      ],
+      "not_raw_full_resolution": true,
+      "sha256": "9c00ffd6089f709735b1636b8d029a84a4b3c133755dc717e03d264a19539e6d"
+    },
+    {
+      "class": "lung_aca",
+      "role": "external_archived_thumbnail",
+      "file": "lung_aca/external_02_ARCHIVED_THUMBNAIL.png",
+      "original_relative_path": "data/images/aca_bd/aca_bd_40x_11.jpg",
+      "source_sheet": "research\\model_results\\resnet18_external_lunghist700_v1\\seeded_review_contact_sheet.jpg",
+      "source_sheet_sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+      "crop_box_in_saved_review_sheet": [
+        366,
+        6,
+        714,
+        264
+      ],
+      "not_raw_full_resolution": true,
+      "sha256": "f3aaa9636533522e0a1720a5e9a729b040a5fe3588dfb8e55e50bdf93fbdb39c"
+    },
+    {
+      "class": "lung_aca",
+      "role": "seeded_reference",
+      "file": "lung_aca/source_seeded_reference_lung_aca_4399.jpg",
+      "original_relative_path": "Lung and Colon Cancer/lung_aca/lung_aca_4399.jpg",
+      "sha256": "8c6c5df9479a65ae91676a9730bff969053604fac49d72d20370861d5773c42d",
+      "selection": "Random(42), 24 test images/class; reference is first sampled; contrast maximizes RGB mean/std distance to two fixed external thumbnails",
+      "candidate_count": 24,
+      "not_representative_sample": true
+    },
+    {
+      "class": "lung_aca",
+      "role": "selected_color_contrast",
+      "file": "lung_aca/source_selected_color_contrast_lung_aca_3539.jpg",
+      "original_relative_path": "Lung and Colon Cancer/lung_aca/lung_aca_3539.jpg",
+      "sha256": "539dca7ce2548b4edf7e856ca75235663c23a999ea5ba369d3a567494850d92f",
+      "selection": "Random(42), 24 test images/class; reference is first sampled; contrast maximizes RGB mean/std distance to two fixed external thumbnails",
+      "candidate_count": 24,
+      "not_representative_sample": true
+    },
+    {
+      "class": "lung_bnt",
+      "role": "external_archived_thumbnail",
+      "file": "lung_bnt/external_01_ARCHIVED_THUMBNAIL.png",
+      "original_relative_path": "data/images/nor/nor_20x_37.jpg",
+      "source_sheet": "research\\model_results\\resnet18_external_lunghist700_v1\\seeded_review_contact_sheet.jpg",
+      "source_sheet_sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+      "crop_box_in_saved_review_sheet": [
+        366,
+        381,
+        714,
+        639
+      ],
+      "not_raw_full_resolution": true,
+      "sha256": "50d95ecfc5388b6ed06e9892e123704b0ffc7d468d999cece311b16287783d8e"
+    },
+    {
+      "class": "lung_bnt",
+      "role": "external_archived_thumbnail",
+      "file": "lung_bnt/external_02_ARCHIVED_THUMBNAIL.png",
+      "original_relative_path": "data/images/nor/nor_20x_54.jpg",
+      "source_sheet": "research\\model_results\\resnet18_external_lunghist700_v1\\seeded_review_contact_sheet.jpg",
+      "source_sheet_sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+      "crop_box_in_saved_review_sheet": [
+        726,
+        381,
+        1074,
+        639
+      ],
+      "not_raw_full_resolution": true,
+      "sha256": "0478d825e07b397ae5153e8ee8801d39ef70066fb4e0c4cf86b7f549fd03effb"
+    },
+    {
+      "class": "lung_bnt",
+      "role": "seeded_reference",
+      "file": "lung_bnt/source_seeded_reference_lung_bnt_4461.jpg",
+      "original_relative_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_4461.jpg",
+      "sha256": "35e63c200278f5659cdf769de1de7bfd7fba8c12c84a49dc741581b7d6e7a7bc",
+      "selection": "Random(42), 24 test images/class; reference is first sampled; contrast maximizes RGB mean/std distance to two fixed external thumbnails",
+      "candidate_count": 24,
+      "not_representative_sample": true
+    },
+    {
+      "class": "lung_bnt",
+      "role": "selected_color_contrast",
+      "file": "lung_bnt/source_selected_color_contrast_lung_bnt_0725.jpg",
+      "original_relative_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_0725.jpg",
+      "sha256": "ed603e31ff4a9ad9b8212e7ff77ce1084995026ead44c968f72f118c0432a616",
+      "selection": "Random(42), 24 test images/class; reference is first sampled; contrast maximizes RGB mean/std distance to two fixed external thumbnails",
+      "candidate_count": 24,
+      "not_representative_sample": true
+    },
+    {
+      "class": "lung_scc",
+      "role": "external_archived_thumbnail",
+      "file": "lung_scc/external_01_ARCHIVED_THUMBNAIL.png",
+      "original_relative_path": "data/images/scc_bd/scc_bd_20x_84.jpg",
+      "source_sheet": "research\\model_results\\resnet18_external_lunghist700_v1\\seeded_review_contact_sheet.jpg",
+      "source_sheet_sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+      "crop_box_in_saved_review_sheet": [
+        726,
+        756,
+        1074,
+        1014
+      ],
+      "not_raw_full_resolution": true,
+      "sha256": "2e66804f9ab1383c826c8cf2ac75df510ff608d5dab1a84f99443b7cd99fc95f"
+    },
+    {
+      "class": "lung_scc",
+      "role": "external_archived_thumbnail",
+      "file": "lung_scc/external_02_ARCHIVED_THUMBNAIL.png",
+      "original_relative_path": "data/images/scc_bd/scc_bd_20x_404.jpg",
+      "source_sheet": "research\\model_results\\resnet18_external_lunghist700_v1\\seeded_review_contact_sheet.jpg",
+      "source_sheet_sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+      "crop_box_in_saved_review_sheet": [
+        6,
+        1131,
+        354,
+        1389
+      ],
+      "not_raw_full_resolution": true,
+      "sha256": "4a5894533739b927f4e9ae9ac11ffa05e8b76b09797fec28a4fa1924e08c3956"
+    },
+    {
+      "class": "lung_scc",
+      "role": "seeded_reference",
+      "file": "lung_scc/source_seeded_reference_lung_scc_0313.jpg",
+      "original_relative_path": "Lung and Colon Cancer/lung_scc/lung_scc_0313.jpg",
+      "sha256": "c895d07df97b488bd77d73446f876711de96cdb8e2a9b55bd416e4a60c50c6c3",
+      "selection": "Random(42), 24 test images/class; reference is first sampled; contrast maximizes RGB mean/std distance to two fixed external thumbnails",
+      "candidate_count": 24,
+      "not_representative_sample": true
+    },
+    {
+      "class": "lung_scc",
+      "role": "selected_color_contrast",
+      "file": "lung_scc/source_selected_color_contrast_lung_scc_3012.jpg",
+      "original_relative_path": "Lung and Colon Cancer/lung_scc/lung_scc_3012.jpg",
+      "sha256": "40b7a3ea9b680bc612907793253d1859216f2cf756588987d63e4f5bff986374",
+      "selection": "Random(42), 24 test images/class; reference is first sampled; contrast maximizes RGB mean/std distance to two fixed external thumbnails",
+      "candidate_count": 24,
+      "not_representative_sample": true
+    }
+  ]
+}

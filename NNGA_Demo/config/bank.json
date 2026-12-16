@@ -1,0 +1,1045 @@
+{
+  "selection": "Sorted historical test cohort, Python Random(20261216), five per true leaf; no filtering on correctness/confidence",
+  "samples": [
+    {
+      "file": "bank/all_benign/01.jpg",
+      "source_path": "ALL/all_benign/all_benign_0472.jpg",
+      "sha256": "c5092356a95f1755ee1ac987159c19e32335093875dc56dc0da90ea66a4194dd",
+      "true_leaf": "all_benign",
+      "expected_predicted_leaf": "all_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_benign/02.jpg",
+      "source_path": "ALL/all_benign/all_benign_3008.jpg",
+      "sha256": "1dfefa51bec56bc33d98028ac3321b6eb05b8f550c06e8b40dec18e76f506c0d",
+      "true_leaf": "all_benign",
+      "expected_predicted_leaf": "all_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_benign/03.jpg",
+      "source_path": "ALL/all_benign/all_benign_1335.jpg",
+      "sha256": "bd5e9a422b57702e5bbc6ff2aac8f5722ea9a3d48548851762bd7e57382afaa1",
+      "true_leaf": "all_benign",
+      "expected_predicted_leaf": "all_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_benign/04.jpg",
+      "source_path": "ALL/all_benign/all_benign_3705.jpg",
+      "sha256": "e88087c0d425dcfa5e408a09f369d5389cf6b03943828b3b59974c169b603192",
+      "true_leaf": "all_benign",
+      "expected_predicted_leaf": "all_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_benign/05.jpg",
+      "source_path": "ALL/all_benign/all_benign_3573.jpg",
+      "sha256": "92577b329e12b797a11d5d2eac13f3b46dd1f24526a613015d7a8b69c2a3bb10",
+      "true_leaf": "all_benign",
+      "expected_predicted_leaf": "all_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_early/01.jpg",
+      "source_path": "ALL/all_early/all_early_4261.jpg",
+      "sha256": "e13dfcf5c43ae332de4e2ef0bef2163cef72f788a91b2b7e07e69be45c15415f",
+      "true_leaf": "all_early",
+      "expected_predicted_leaf": "all_early",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_early/02.jpg",
+      "source_path": "ALL/all_early/all_early_4953.jpg",
+      "sha256": "70c448a47986cb2138cb3087f029f4b10b71c2b2cdd7f7bbf7f6fe3affe2f4bb",
+      "true_leaf": "all_early",
+      "expected_predicted_leaf": "all_early",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_early/03.jpg",
+      "source_path": "ALL/all_early/all_early_3368.jpg",
+      "sha256": "ec6d600e25d2d68b9dd0e91c9ac86e5cd4cab627a9588a2ef83b02e76fa5fdac",
+      "true_leaf": "all_early",
+      "expected_predicted_leaf": "all_early",
+      "expected_confidence": 0.9999998807907104
+    },
+    {
+      "file": "bank/all_early/04.jpg",
+      "source_path": "ALL/all_early/all_early_3175.jpg",
+      "sha256": "0fd08b38beb08e57dbf4ff409dc7186633600319cd0d0d92952addece36bd387",
+      "true_leaf": "all_early",
+      "expected_predicted_leaf": "all_early",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_early/05.jpg",
+      "source_path": "ALL/all_early/all_early_1012.jpg",
+      "sha256": "32cb379fcd01573d6342daa3646a0f5e324612cac791aaaeb7cb732f590c12b7",
+      "true_leaf": "all_early",
+      "expected_predicted_leaf": "all_early",
+      "expected_confidence": 0.9999998807907104
+    },
+    {
+      "file": "bank/all_pre/01.jpg",
+      "source_path": "ALL/all_pre/all_pre_4302.jpg",
+      "sha256": "474fc5be89a271ef9b1cfd0abef8104faa69e4e4d0435303884ae8c7f5597e66",
+      "true_leaf": "all_pre",
+      "expected_predicted_leaf": "all_pre",
+      "expected_confidence": 0.9999710321426392
+    },
+    {
+      "file": "bank/all_pre/02.jpg",
+      "source_path": "ALL/all_pre/all_pre_1723.jpg",
+      "sha256": "5ef9c4324477ab753443bbf4d0a304e20daadc59196062a602d34125469abd08",
+      "true_leaf": "all_pre",
+      "expected_predicted_leaf": "all_pre",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pre/03.jpg",
+      "source_path": "ALL/all_pre/all_pre_0314.jpg",
+      "sha256": "8e978a60786768dab24c798cc75fd1ee34449d220a38b64f6ed0dcc5802d5071",
+      "true_leaf": "all_pre",
+      "expected_predicted_leaf": "all_pre",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pre/04.jpg",
+      "source_path": "ALL/all_pre/all_pre_4204.jpg",
+      "sha256": "0b9d87658dd9466ff074286381ba9028520e14b2209acd41f6ee78e9f4cbdc37",
+      "true_leaf": "all_pre",
+      "expected_predicted_leaf": "all_pre",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pre/05.jpg",
+      "source_path": "ALL/all_pre/all_pre_4552.jpg",
+      "sha256": "6950b66b40e847e4f181a94ee525f52d4bb12dcc084c3a7a627a11ed6ca7eec4",
+      "true_leaf": "all_pre",
+      "expected_predicted_leaf": "all_pre",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pro/01.jpg",
+      "source_path": "ALL/all_pro/all_pro_0409.jpg",
+      "sha256": "a46c9907e2651717de80cbcd9c2200272eed158587b679aded400c2ef537bbe1",
+      "true_leaf": "all_pro",
+      "expected_predicted_leaf": "all_pro",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pro/02.jpg",
+      "source_path": "ALL/all_pro/all_pro_3261.jpg",
+      "sha256": "eee592cb43e15ea8c3ef17bd80f4e29206ad52f4326b6b21045c470cf9b94917",
+      "true_leaf": "all_pro",
+      "expected_predicted_leaf": "all_pro",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pro/03.jpg",
+      "source_path": "ALL/all_pro/all_pro_3490.jpg",
+      "sha256": "343841a546687a310b02a27f74979d9262bf9b083a36c7da43cbac38f22e6104",
+      "true_leaf": "all_pro",
+      "expected_predicted_leaf": "all_pro",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pro/04.jpg",
+      "source_path": "ALL/all_pro/all_pro_2224.jpg",
+      "sha256": "f64fae574f4f6bc290852a83ffef735e008c175cbe4113498c7f274f6a01df47",
+      "true_leaf": "all_pro",
+      "expected_predicted_leaf": "all_pro",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/all_pro/05.jpg",
+      "source_path": "ALL/all_pro/all_pro_3991.jpg",
+      "sha256": "62284b1d2faf300bf5b806fc10f861f988c13920cc9b0b1e750c99397465a035",
+      "true_leaf": "all_pro",
+      "expected_predicted_leaf": "all_pro",
+      "expected_confidence": 0.9995312690734863
+    },
+    {
+      "file": "bank/brain_glioma/01.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_2750.jpg",
+      "sha256": "59122124b7b08f57be5778db82329aaee304c30b233d124a41f1148f51950b31",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_glioma/02.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_4952.jpg",
+      "sha256": "0fe320080b7588bdb7e15e017ce26ab3fbf89ede9b59f71f98aca5f1832c6d02",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_glioma/03.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_2066.jpg",
+      "sha256": "3f3371cfd5f414716bba82f3f9f06f7a5e6ba5ff06daa986c10246ee2fb381dc",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_glioma/04.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_0220.jpg",
+      "sha256": "31200bac193c5a7e65a57250e74660d7cd76557b97e0cc1af19e6d02da56604d",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_glioma/05.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_4401.jpg",
+      "sha256": "6bc4fb5b3862141cb8ee31eb9a6fae53ddd0a14c4a0a28ac8ada00cf85fa214a",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_menin/01.jpg",
+      "source_path": "Brain Cancer/brain_menin/brain_menin_4446.jpg",
+      "sha256": "4fa5b67da4ee2e92422f675c43273eb5310957051b2c6e1947c2c21b870da245",
+      "true_leaf": "brain_menin",
+      "expected_predicted_leaf": "brain_menin",
+      "expected_confidence": 0.9999997615814209
+    },
+    {
+      "file": "bank/brain_menin/02.jpg",
+      "source_path": "Brain Cancer/brain_menin/brain_menin_2661.jpg",
+      "sha256": "21e625175153533c443251e2b406b28fe10394ad941c5452f6558f859c125490",
+      "true_leaf": "brain_menin",
+      "expected_predicted_leaf": "brain_menin",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_menin/03.jpg",
+      "source_path": "Brain Cancer/brain_menin/brain_menin_3821.jpg",
+      "sha256": "7792c716b54515cb5aef9a7cdd333304b538ec0616cb142cf0f9a220f06eb884",
+      "true_leaf": "brain_menin",
+      "expected_predicted_leaf": "brain_menin",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_menin/04.jpg",
+      "source_path": "Brain Cancer/brain_menin/brain_menin_2701.jpg",
+      "sha256": "55dbe7815bfb136ac828a44b4d10e6feaf13f12121f11d5482d1b73e8d3e8007",
+      "true_leaf": "brain_menin",
+      "expected_predicted_leaf": "brain_menin",
+      "expected_confidence": 0.9998400211334229
+    },
+    {
+      "file": "bank/brain_menin/05.jpg",
+      "source_path": "Brain Cancer/brain_menin/brain_menin_0954.jpg",
+      "sha256": "cfc2d96571f23177c308cf494cf57bd0ad554269d4da14e1407dec47748dacec",
+      "true_leaf": "brain_menin",
+      "expected_predicted_leaf": "brain_menin",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_tumor/01.jpg",
+      "source_path": "Brain Cancer/brain_tumor/brain_tumor_4255.jpg",
+      "sha256": "20a7cbb930198dd6681f43ab3b62b8df75fd71ae606e3b2e5073840524d5f2f5",
+      "true_leaf": "brain_tumor",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_tumor/02.jpg",
+      "source_path": "Brain Cancer/brain_tumor/brain_tumor_2502.jpg",
+      "sha256": "9df032a604e005b1059d0ca6b7d9d9d7d5de9aa1c6ff0f2fdb7ca11799c40c4e",
+      "true_leaf": "brain_tumor",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 0.9999666213989258
+    },
+    {
+      "file": "bank/brain_tumor/03.jpg",
+      "source_path": "Brain Cancer/brain_tumor/brain_tumor_0931.jpg",
+      "sha256": "962c8b4b32fceaf18bc852ea8ebdbfee8d1e1791c441c60585ce33b86e36092d",
+      "true_leaf": "brain_tumor",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_tumor/04.jpg",
+      "source_path": "Brain Cancer/brain_tumor/brain_tumor_1041.jpg",
+      "sha256": "aee500d32e339cbf8534c881df36f12f8f3e4166c225baded4f16e4705d5ca66",
+      "true_leaf": "brain_tumor",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/brain_tumor/05.jpg",
+      "source_path": "Brain Cancer/brain_tumor/brain_tumor_3191.jpg",
+      "sha256": "ca4f8b0e6fb47768c0223b63289f52c1f6dc352f737046ab1f4e31b3328ba01b",
+      "true_leaf": "brain_tumor",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/breast_benign/01.jpg",
+      "source_path": "Breast Cancer/breast_benign/breast_benign_3293.jpg",
+      "sha256": "a5f95229cf30ca8fdc548100a60c9ceae61aeac6f3b847265bc4b95c67647669",
+      "true_leaf": "breast_benign",
+      "expected_predicted_leaf": "breast_benign",
+      "expected_confidence": 0.9996284246444702
+    },
+    {
+      "file": "bank/breast_benign/02.jpg",
+      "source_path": "Breast Cancer/breast_benign/breast_benign_1282.jpg",
+      "sha256": "35150bcf35327165c27b0f5e36872a2a98748870afb1dbe443c31248a8f97d5b",
+      "true_leaf": "breast_benign",
+      "expected_predicted_leaf": "breast_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/breast_benign/03.jpg",
+      "source_path": "Breast Cancer/breast_benign/breast_benign_3726.jpg",
+      "sha256": "e76a4e47f93665485072e0aceeaa0227df4629ccf9e391bb9912530d302783c8",
+      "true_leaf": "breast_benign",
+      "expected_predicted_leaf": "breast_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/breast_benign/04.jpg",
+      "source_path": "Breast Cancer/breast_benign/breast_benign_4719.jpg",
+      "sha256": "f03e096f0695d7b9fffeb47e05b99dac640d5040ea7436b4bea14eea96c7de68",
+      "true_leaf": "breast_benign",
+      "expected_predicted_leaf": "breast_benign",
+      "expected_confidence": 0.9943032264709473
+    },
+    {
+      "file": "bank/breast_benign/05.jpg",
+      "source_path": "Breast Cancer/breast_benign/breast_benign_4860.jpg",
+      "sha256": "1321a3100657bf8293241ed4c8fe382a3f30d0e4cc3b9f30c1c68cf5eb222d32",
+      "true_leaf": "breast_benign",
+      "expected_predicted_leaf": "breast_benign",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/breast_malignant/01.jpg",
+      "source_path": "Breast Cancer/breast_malignant/breast_malignant_3878.jpg",
+      "sha256": "caaf854400a33bccb01e6f85a435d2dfb003e8540ab71111ebb528b7483ac5d2",
+      "true_leaf": "breast_malignant",
+      "expected_predicted_leaf": "breast_malignant",
+      "expected_confidence": 0.9999998807907104
+    },
+    {
+      "file": "bank/breast_malignant/02.jpg",
+      "source_path": "Breast Cancer/breast_malignant/breast_malignant_2768.jpg",
+      "sha256": "ca8f2f06ee9dc27e8164409265161a4fd5b1cc0570acbde8f163802a8f2d1697",
+      "true_leaf": "breast_malignant",
+      "expected_predicted_leaf": "breast_malignant",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/breast_malignant/03.jpg",
+      "source_path": "Breast Cancer/breast_malignant/breast_malignant_0306.jpg",
+      "sha256": "ca263aa73ca93d57aaa9c8be7fa0653d29ca252b6bb47a236825ccc354eb62eb",
+      "true_leaf": "breast_malignant",
+      "expected_predicted_leaf": "breast_malignant",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/breast_malignant/04.jpg",
+      "source_path": "Breast Cancer/breast_malignant/breast_malignant_0756.jpg",
+      "sha256": "080caccae3ba1ddb33710447a86ed30f9b335f2f1ec80c000a9e79182c11df46",
+      "true_leaf": "breast_malignant",
+      "expected_predicted_leaf": "breast_malignant",
+      "expected_confidence": 0.999974250793457
+    },
+    {
+      "file": "bank/breast_malignant/05.jpg",
+      "source_path": "Breast Cancer/breast_malignant/breast_malignant_0709.jpg",
+      "sha256": "7176734c9763a7198a7403dbce2deab46e78e364b56cc9306fb9eed7ee1030f2",
+      "true_leaf": "breast_malignant",
+      "expected_predicted_leaf": "breast_malignant",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_dyk/01.jpg",
+      "source_path": "Cervical Cancer/cervix_dyk/cervix_dyk_3069.jpg",
+      "sha256": "86d8bd18caab3b4a69f7ebc9d4592530cb2ee68dc76b2fd92c051b3418bc6cc3",
+      "true_leaf": "cervix_dyk",
+      "expected_predicted_leaf": "cervix_dyk",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_dyk/02.jpg",
+      "source_path": "Cervical Cancer/cervix_dyk/cervix_dyk_1508.jpg",
+      "sha256": "46e99ce9496104a9925d29f90264f0bd289c87254d89463634be9e78c5b8866f",
+      "true_leaf": "cervix_dyk",
+      "expected_predicted_leaf": "cervix_dyk",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_dyk/03.jpg",
+      "source_path": "Cervical Cancer/cervix_dyk/cervix_dyk_4139.jpg",
+      "sha256": "71c509695a3fce7db121f5f9cc92131f5a194eddee649fb224185608cc3fd6d0",
+      "true_leaf": "cervix_dyk",
+      "expected_predicted_leaf": "cervix_dyk",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_dyk/04.jpg",
+      "source_path": "Cervical Cancer/cervix_dyk/cervix_dyk_1419.jpg",
+      "sha256": "1b379c0cd93e68fc1bd2e7fe56e2f9127aa4107a8f30252159f76ca6a7062687",
+      "true_leaf": "cervix_dyk",
+      "expected_predicted_leaf": "cervix_dyk",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_dyk/05.jpg",
+      "source_path": "Cervical Cancer/cervix_dyk/cervix_dyk_3496.jpg",
+      "sha256": "4f633d195f5e8b81488ee53ba163882edf135c4649d78d2501ed657ee2d5914f",
+      "true_leaf": "cervix_dyk",
+      "expected_predicted_leaf": "cervix_dyk",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_koc/01.jpg",
+      "source_path": "Cervical Cancer/cervix_koc/cervix_koc_2637.jpg",
+      "sha256": "862155dcdf7b6a667feaeb685f2ade646a7f61801513b37a071e5ea0943425a7",
+      "true_leaf": "cervix_koc",
+      "expected_predicted_leaf": "cervix_koc",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_koc/02.jpg",
+      "source_path": "Cervical Cancer/cervix_koc/cervix_koc_0702.jpg",
+      "sha256": "721cd848e76eef45331d9826dc0c150501740b24a9ae07946d0ed087f051cffc",
+      "true_leaf": "cervix_koc",
+      "expected_predicted_leaf": "cervix_koc",
+      "expected_confidence": 0.9990803003311157
+    },
+    {
+      "file": "bank/cervix_koc/03.jpg",
+      "source_path": "Cervical Cancer/cervix_koc/cervix_koc_2530.jpg",
+      "sha256": "ae47562328fe76b1f5182ab34d981df23b4a50b079c9fdadbd70ca5e423f3a49",
+      "true_leaf": "cervix_koc",
+      "expected_predicted_leaf": "cervix_koc",
+      "expected_confidence": 0.9981955885887146
+    },
+    {
+      "file": "bank/cervix_koc/04.jpg",
+      "source_path": "Cervical Cancer/cervix_koc/cervix_koc_0235.jpg",
+      "sha256": "94c164355dcc057df4bda489c7a6cb968eb079a7ce987455b2daf1e319a29989",
+      "true_leaf": "cervix_koc",
+      "expected_predicted_leaf": "cervix_koc",
+      "expected_confidence": 0.9999762773513794
+    },
+    {
+      "file": "bank/cervix_koc/05.jpg",
+      "source_path": "Cervical Cancer/cervix_koc/cervix_koc_0288.jpg",
+      "sha256": "ec7913fe3fd7f1a387192d45c62e77358aea5276699b239cf08a909a646dd3b3",
+      "true_leaf": "cervix_koc",
+      "expected_predicted_leaf": "cervix_koc",
+      "expected_confidence": 0.9993051290512085
+    },
+    {
+      "file": "bank/cervix_mep/01.jpg",
+      "source_path": "Cervical Cancer/cervix_mep/cervix_mep_3978.jpg",
+      "sha256": "226678cb2c6dca9fe009c5c37a1b667a28c0759d92ca361530a514348d77d19e",
+      "true_leaf": "cervix_mep",
+      "expected_predicted_leaf": "cervix_mep",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_mep/02.jpg",
+      "source_path": "Cervical Cancer/cervix_mep/cervix_mep_0405.jpg",
+      "sha256": "e46c0acc3c021c59c116c8835fa3b44f66bb91ad52a63429b5c6d63fb592c74f",
+      "true_leaf": "cervix_mep",
+      "expected_predicted_leaf": "cervix_mep",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_mep/03.jpg",
+      "source_path": "Cervical Cancer/cervix_mep/cervix_mep_3048.jpg",
+      "sha256": "bb37a01ade1113c9ee044ec4ae9c50cbcfcd6a29628d0c0d181fa581e547aa70",
+      "true_leaf": "cervix_mep",
+      "expected_predicted_leaf": "cervix_mep",
+      "expected_confidence": 0.9999903440475464
+    },
+    {
+      "file": "bank/cervix_mep/04.jpg",
+      "source_path": "Cervical Cancer/cervix_mep/cervix_mep_4267.jpg",
+      "sha256": "37f5bd3401710afc46e9d3569e568f828ce2122f0fc7f6dbe720bbefb3c1cbbb",
+      "true_leaf": "cervix_mep",
+      "expected_predicted_leaf": "cervix_mep",
+      "expected_confidence": 0.9999164342880249
+    },
+    {
+      "file": "bank/cervix_mep/05.jpg",
+      "source_path": "Cervical Cancer/cervix_mep/cervix_mep_1236.jpg",
+      "sha256": "3b6b743dbe35ff40474fda55a0d887e012d003fd613176a1e8e7bae6be583d03",
+      "true_leaf": "cervix_mep",
+      "expected_predicted_leaf": "cervix_mep",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_pab/01.jpg",
+      "source_path": "Cervical Cancer/cervix_pab/cervix_pab_2109.jpg",
+      "sha256": "d21ada477b5ef1d949b1fa7972efa464aef158c9cb8b4bf51a42ca559c47eb9d",
+      "true_leaf": "cervix_pab",
+      "expected_predicted_leaf": "cervix_pab",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_pab/02.jpg",
+      "source_path": "Cervical Cancer/cervix_pab/cervix_pab_2604.jpg",
+      "sha256": "ccc4a7aee0848b57336e4c5fcd49c67f6ba58287f4a0d5e1ecaa18e42f5607e9",
+      "true_leaf": "cervix_pab",
+      "expected_predicted_leaf": "cervix_pab",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_pab/03.jpg",
+      "source_path": "Cervical Cancer/cervix_pab/cervix_pab_1007.jpg",
+      "sha256": "090a65be0be56ffbf890b81ee871d668e0f7452e2ff80deccef92a35056c0bd1",
+      "true_leaf": "cervix_pab",
+      "expected_predicted_leaf": "cervix_pab",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_pab/04.jpg",
+      "source_path": "Cervical Cancer/cervix_pab/cervix_pab_0149.jpg",
+      "sha256": "bf26aab0dd46238dc1c82b62c0575ad90f92e13490bf89b9fa5b2dd4afc484a2",
+      "true_leaf": "cervix_pab",
+      "expected_predicted_leaf": "cervix_pab",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_pab/05.jpg",
+      "source_path": "Cervical Cancer/cervix_pab/cervix_pab_2468.jpg",
+      "sha256": "2a4389dadc0fa676c0669001772a9216150a29108977211c7b665eaa52174611",
+      "true_leaf": "cervix_pab",
+      "expected_predicted_leaf": "cervix_pab",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_sfi/01.jpg",
+      "source_path": "Cervical Cancer/cervix_sfi/cervix_sfi_1035.jpg",
+      "sha256": "902c4f055baa37e63eb58108e0c912cc383c1778d4fe282f8babe427f3079195",
+      "true_leaf": "cervix_sfi",
+      "expected_predicted_leaf": "cervix_sfi",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_sfi/02.jpg",
+      "source_path": "Cervical Cancer/cervix_sfi/cervix_sfi_0946.jpg",
+      "sha256": "24fffbd1f7640d9e0aba75d391a5e174a2d7c8a23a71c1690894e889fc1782cd",
+      "true_leaf": "cervix_sfi",
+      "expected_predicted_leaf": "cervix_sfi",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_sfi/03.jpg",
+      "source_path": "Cervical Cancer/cervix_sfi/cervix_sfi_2970.jpg",
+      "sha256": "0b0dcf8fca0a445630d3fe04ae613cdbdfab2c81d73f484e23cba5376f5a687c",
+      "true_leaf": "cervix_sfi",
+      "expected_predicted_leaf": "cervix_sfi",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_sfi/04.jpg",
+      "source_path": "Cervical Cancer/cervix_sfi/cervix_sfi_3052.jpg",
+      "sha256": "ca207f5392f8cb5be399b1e96e769d9e857528ba9192ef3e3c394d37d5679ce1",
+      "true_leaf": "cervix_sfi",
+      "expected_predicted_leaf": "cervix_sfi",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/cervix_sfi/05.jpg",
+      "source_path": "Cervical Cancer/cervix_sfi/cervix_sfi_1149.jpg",
+      "sha256": "12b20cc2603e457c292ba1addaa3929173ab56cf6cf089f44c3f266802acb95d",
+      "true_leaf": "cervix_sfi",
+      "expected_predicted_leaf": "cervix_sfi",
+      "expected_confidence": 0.9999918937683105
+    },
+    {
+      "file": "bank/colon_aca/01.jpg",
+      "source_path": "Lung and Colon Cancer/colon_aca/colon_aca_3085.jpg",
+      "sha256": "74a60dcc2c2e23d9fabae27f93bbaf97b9073519c12f1e01a21b37137b52ec6a",
+      "true_leaf": "colon_aca",
+      "expected_predicted_leaf": "colon_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_aca/02.jpg",
+      "source_path": "Lung and Colon Cancer/colon_aca/colon_aca_3210.jpg",
+      "sha256": "c2b40471501adaac53c093aa2be5a7685bb46c21967cddac1d9ad373b33f5a8a",
+      "true_leaf": "colon_aca",
+      "expected_predicted_leaf": "colon_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_aca/03.jpg",
+      "source_path": "Lung and Colon Cancer/colon_aca/colon_aca_3094.jpg",
+      "sha256": "39bca4f1650743d999a4421b0da06b49bac151973de9a2794be2822891aa4dc3",
+      "true_leaf": "colon_aca",
+      "expected_predicted_leaf": "colon_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_aca/04.jpg",
+      "source_path": "Lung and Colon Cancer/colon_aca/colon_aca_2710.jpg",
+      "sha256": "b565645d3c584154374ae430e12b51464b810f666d1848f58600afd646cede3c",
+      "true_leaf": "colon_aca",
+      "expected_predicted_leaf": "colon_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_aca/05.jpg",
+      "source_path": "Lung and Colon Cancer/colon_aca/colon_aca_3620.jpg",
+      "sha256": "1eb377cffcd36859a41ae26f9e7ae3f70ec53b3fd4d5ecf6a177445c042d1ecd",
+      "true_leaf": "colon_aca",
+      "expected_predicted_leaf": "colon_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_bnt/01.jpg",
+      "source_path": "Lung and Colon Cancer/colon_bnt/colon_bnt_1440.jpg",
+      "sha256": "639eaf090c2ce76c66abe68eda7b8d48f0da0183735b674f4e31c19d8ca1bc40",
+      "true_leaf": "colon_bnt",
+      "expected_predicted_leaf": "colon_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_bnt/02.jpg",
+      "source_path": "Lung and Colon Cancer/colon_bnt/colon_bnt_3695.jpg",
+      "sha256": "5f416396006017b4d588a812690a18514abff038c0046b189af4f5d39056df00",
+      "true_leaf": "colon_bnt",
+      "expected_predicted_leaf": "colon_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_bnt/03.jpg",
+      "source_path": "Lung and Colon Cancer/colon_bnt/colon_bnt_3926.jpg",
+      "sha256": "8a698e157fd436ca42aac8d24ebbaafbd5574eae9fc66fb5e9fcccf0fc9ed0a2",
+      "true_leaf": "colon_bnt",
+      "expected_predicted_leaf": "colon_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_bnt/04.jpg",
+      "source_path": "Lung and Colon Cancer/colon_bnt/colon_bnt_0058.jpg",
+      "sha256": "6129e42c6fe9875ec30c6bf166daa9b9cff7228b23c72057db6567a92141fe5b",
+      "true_leaf": "colon_bnt",
+      "expected_predicted_leaf": "colon_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/colon_bnt/05.jpg",
+      "source_path": "Lung and Colon Cancer/colon_bnt/colon_bnt_0445.jpg",
+      "sha256": "14b55f84bff6d9996973b93f8dfb7bf581bf59a3270e40aa13c29e789da36cc5",
+      "true_leaf": "colon_bnt",
+      "expected_predicted_leaf": "colon_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_normal/01.jpg",
+      "source_path": "Kidney Cancer/kidney_normal/kidney_normal_2681.jpg",
+      "sha256": "613c1fe4c5269c70c4d15ac29e9872cdbcc4276df7e256f308e2757cef819a25",
+      "true_leaf": "kidney_normal",
+      "expected_predicted_leaf": "kidney_normal",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_normal/02.jpg",
+      "source_path": "Kidney Cancer/kidney_normal/kidney_normal_1034.jpg",
+      "sha256": "568e79760c66963fda91d003808fa6a01a9a5e00741ae2587826d89480e7c986",
+      "true_leaf": "kidney_normal",
+      "expected_predicted_leaf": "kidney_normal",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_normal/03.jpg",
+      "source_path": "Kidney Cancer/kidney_normal/kidney_normal_4710.jpg",
+      "sha256": "063114aabedba0f4c180d11588391cfdb0c5fceb0b270468574bbf9cae516798",
+      "true_leaf": "kidney_normal",
+      "expected_predicted_leaf": "kidney_normal",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_normal/04.jpg",
+      "source_path": "Kidney Cancer/kidney_normal/kidney_normal_1208.jpg",
+      "sha256": "4370e80a7754db10a66de0194d9156eadf91c38ed8efaf952590874d8b6d2621",
+      "true_leaf": "kidney_normal",
+      "expected_predicted_leaf": "kidney_normal",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_normal/05.jpg",
+      "source_path": "Kidney Cancer/kidney_normal/kidney_normal_4838.jpg",
+      "sha256": "77915cc1177b4d61c9023b3a744dab5c318aca193a84dd8b52afad6bbf9445f6",
+      "true_leaf": "kidney_normal",
+      "expected_predicted_leaf": "kidney_normal",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_tumor/01.jpg",
+      "source_path": "Kidney Cancer/kidney_tumor/kidney_tumor_1437.jpg",
+      "sha256": "a80fbe75d3a16205b1fab848ebb9d796fa1d9a40fefde911eed92b3c9a5a06d8",
+      "true_leaf": "kidney_tumor",
+      "expected_predicted_leaf": "kidney_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_tumor/02.jpg",
+      "source_path": "Kidney Cancer/kidney_tumor/kidney_tumor_1881.jpg",
+      "sha256": "a4f7cca69d0db9cc52a340913c63143675ca5f3d20f124fce8a2603bfa4b891f",
+      "true_leaf": "kidney_tumor",
+      "expected_predicted_leaf": "kidney_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_tumor/03.jpg",
+      "source_path": "Kidney Cancer/kidney_tumor/kidney_tumor_3073.jpg",
+      "sha256": "a4564cb2098d240e0dfb5311420df9a7b2f9c0769d93e8a210d7ac05ab96a9f2",
+      "true_leaf": "kidney_tumor",
+      "expected_predicted_leaf": "kidney_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_tumor/04.jpg",
+      "source_path": "Kidney Cancer/kidney_tumor/kidney_tumor_0928.jpg",
+      "sha256": "7c2a66a8a8c7eb6d4583ab8e948ef0bccf424b03fb4b6a138645eae7f98f8505",
+      "true_leaf": "kidney_tumor",
+      "expected_predicted_leaf": "kidney_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/kidney_tumor/05.jpg",
+      "source_path": "Kidney Cancer/kidney_tumor/kidney_tumor_2420.jpg",
+      "sha256": "4f6dc749f312344bfe25ca82bcdf9faa41cfa9485146d3a7e232f15b5022bc22",
+      "true_leaf": "kidney_tumor",
+      "expected_predicted_leaf": "kidney_tumor",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_aca/01.jpg",
+      "source_path": "Lung and Colon Cancer/lung_aca/lung_aca_1408.jpg",
+      "sha256": "25894056df82042b6044e77872d6b3d4b10e74997529b573c82f9060723e324d",
+      "true_leaf": "lung_aca",
+      "expected_predicted_leaf": "lung_aca",
+      "expected_confidence": 0.9995757937431335
+    },
+    {
+      "file": "bank/lung_aca/02.jpg",
+      "source_path": "Lung and Colon Cancer/lung_aca/lung_aca_4211.jpg",
+      "sha256": "6db2a93aaad003c1514e1426d77c19010283b3a218adb8814c1d85b964cec732",
+      "true_leaf": "lung_aca",
+      "expected_predicted_leaf": "lung_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_aca/03.jpg",
+      "source_path": "Lung and Colon Cancer/lung_aca/lung_aca_3567.jpg",
+      "sha256": "4d5814316b645c15c7c86b69cc85b900bcfd4f97696427b1a7d7205c2cde305b",
+      "true_leaf": "lung_aca",
+      "expected_predicted_leaf": "lung_aca",
+      "expected_confidence": 0.9999996423721313
+    },
+    {
+      "file": "bank/lung_aca/04.jpg",
+      "source_path": "Lung and Colon Cancer/lung_aca/lung_aca_4073.jpg",
+      "sha256": "bedd59574de9aa7e8c68869e02a8c7e2fc5baad3683e2ec6228a8668183c1346",
+      "true_leaf": "lung_aca",
+      "expected_predicted_leaf": "lung_aca",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_aca/05.jpg",
+      "source_path": "Lung and Colon Cancer/lung_aca/lung_aca_4952.jpg",
+      "sha256": "392ca56dd6836858b84202a216579813a38267ec4effb72d1bc7dd5238e3d960",
+      "true_leaf": "lung_aca",
+      "expected_predicted_leaf": "lung_aca",
+      "expected_confidence": 0.9999924898147583
+    },
+    {
+      "file": "bank/lung_bnt/01.jpg",
+      "source_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_2725.jpg",
+      "sha256": "c6aa4c7397fe66d5307ac414c925eb13d4f24166d996c3a99a131df14a97ed11",
+      "true_leaf": "lung_bnt",
+      "expected_predicted_leaf": "lung_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_bnt/02.jpg",
+      "source_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_1862.jpg",
+      "sha256": "2d93e25bd1562211e1f69ad7d2c43ed582fd6ba94bee4fc126c753f7782d7ebc",
+      "true_leaf": "lung_bnt",
+      "expected_predicted_leaf": "lung_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_bnt/03.jpg",
+      "source_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_0095.jpg",
+      "sha256": "291851739c5807fbb6641682e7ee38d09c7f431546d0afea34488e3686a41939",
+      "true_leaf": "lung_bnt",
+      "expected_predicted_leaf": "lung_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_bnt/04.jpg",
+      "source_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_3561.jpg",
+      "sha256": "4fb5d99e3f0c596da3e8c5e3e9bc09bd9ef4f586c0cc6bbeb14fc7ecb1312a00",
+      "true_leaf": "lung_bnt",
+      "expected_predicted_leaf": "lung_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_bnt/05.jpg",
+      "source_path": "Lung and Colon Cancer/lung_bnt/lung_bnt_4467.jpg",
+      "sha256": "5935430ad0b721082e7608a2d7adef53e3320d7b2b6fb0401ee77c3761f0a16b",
+      "true_leaf": "lung_bnt",
+      "expected_predicted_leaf": "lung_bnt",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_scc/01.jpg",
+      "source_path": "Lung and Colon Cancer/lung_scc/lung_scc_0772.jpg",
+      "sha256": "6da1df588506287c9753f5cdaf52cf528d3bd48a90f2d3a84755b98b42fc5218",
+      "true_leaf": "lung_scc",
+      "expected_predicted_leaf": "lung_scc",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_scc/02.jpg",
+      "source_path": "Lung and Colon Cancer/lung_scc/lung_scc_1133.jpg",
+      "sha256": "b6e19c104e0db9048ee908baa60cd8651af4aad27ae41f1c998e771ed7303bd0",
+      "true_leaf": "lung_scc",
+      "expected_predicted_leaf": "lung_scc",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lung_scc/03.jpg",
+      "source_path": "Lung and Colon Cancer/lung_scc/lung_scc_1103.jpg",
+      "sha256": "52f5eee31b9d6cf76b2bd2e2fd3d3c39444d8af98edf6d250968e66069013b80",
+      "true_leaf": "lung_scc",
+      "expected_predicted_leaf": "lung_scc",
+      "expected_confidence": 0.9998692274093628
+    },
+    {
+      "file": "bank/lung_scc/04.jpg",
+      "source_path": "Lung and Colon Cancer/lung_scc/lung_scc_0054.jpg",
+      "sha256": "11b4e72acd832fafb2c9e2a89a58d976b2ed3627b02efd0be1a887768374862c",
+      "true_leaf": "lung_scc",
+      "expected_predicted_leaf": "lung_scc",
+      "expected_confidence": 0.9999997615814209
+    },
+    {
+      "file": "bank/lung_scc/05.jpg",
+      "source_path": "Lung and Colon Cancer/lung_scc/lung_scc_1956.jpg",
+      "sha256": "9423deda0bc23ab913e0e6a95a50fc172b07e3e07a6ace03f618b9b756e43f2f",
+      "true_leaf": "lung_scc",
+      "expected_predicted_leaf": "lung_scc",
+      "expected_confidence": 0.9999822378158569
+    },
+    {
+      "file": "bank/lymph_cll/01.jpg",
+      "source_path": "Lymphoma/lymph_cll/lymph_cll_1542.jpg",
+      "sha256": "62465f49ecd11388e3b620126dd62744eebb8b9b7024560a3a6fb1ccd33c318f",
+      "true_leaf": "lymph_cll",
+      "expected_predicted_leaf": "lymph_cll",
+      "expected_confidence": 0.9999977350234985
+    },
+    {
+      "file": "bank/lymph_cll/02.jpg",
+      "source_path": "Lymphoma/lymph_cll/lymph_cll_3948.jpg",
+      "sha256": "52819aebc7a8d3b6069c71d972754dcc972bd98dbd6a31cfeee80c76cc10b1ce",
+      "true_leaf": "lymph_cll",
+      "expected_predicted_leaf": "lymph_cll",
+      "expected_confidence": 0.9992707371711731
+    },
+    {
+      "file": "bank/lymph_cll/03.jpg",
+      "source_path": "Lymphoma/lymph_cll/lymph_cll_3272.jpg",
+      "sha256": "3ce6144417b052af2d070f257053c7a075eb252cea8e67b6cacc0213b701b832",
+      "true_leaf": "lymph_cll",
+      "expected_predicted_leaf": "lymph_cll",
+      "expected_confidence": 0.9999735355377197
+    },
+    {
+      "file": "bank/lymph_cll/04.jpg",
+      "source_path": "Lymphoma/lymph_cll/lymph_cll_3168.jpg",
+      "sha256": "949db8e98b8b7ce0657e0bf5f3ea078f8620baf2732b2c49fa06364e35f9f77e",
+      "true_leaf": "lymph_cll",
+      "expected_predicted_leaf": "lymph_cll",
+      "expected_confidence": 0.9999977350234985
+    },
+    {
+      "file": "bank/lymph_cll/05.jpg",
+      "source_path": "Lymphoma/lymph_cll/lymph_cll_0421.jpg",
+      "sha256": "30e84a47c739990fb21305759ba9f1e45da9e7e5a90bf38fa7d0a2739ca13ef4",
+      "true_leaf": "lymph_cll",
+      "expected_predicted_leaf": "lymph_cll",
+      "expected_confidence": 0.9999996423721313
+    },
+    {
+      "file": "bank/lymph_fl/01.jpg",
+      "source_path": "Lymphoma/lymph_fl/lymph_fl_1688.jpg",
+      "sha256": "f0e02474c7780d833aefd00eddd2cb2a60c3d494aeba0c9dc54ee693d9e220e4",
+      "true_leaf": "lymph_fl",
+      "expected_predicted_leaf": "lymph_fl",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lymph_fl/02.jpg",
+      "source_path": "Lymphoma/lymph_fl/lymph_fl_0891.jpg",
+      "sha256": "667ef298698f79f991efb6112e204abb527a3c9a2c3553a4a1ae93a8a52537f1",
+      "true_leaf": "lymph_fl",
+      "expected_predicted_leaf": "lymph_fl",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lymph_fl/03.jpg",
+      "source_path": "Lymphoma/lymph_fl/lymph_fl_1286.jpg",
+      "sha256": "63b9da4c474465e1300bbf4615b2c5026e68585fbb8f4004d238aad27dd6ba68",
+      "true_leaf": "lymph_fl",
+      "expected_predicted_leaf": "lymph_fl",
+      "expected_confidence": 0.9994310736656189
+    },
+    {
+      "file": "bank/lymph_fl/04.jpg",
+      "source_path": "Lymphoma/lymph_fl/lymph_fl_3184.jpg",
+      "sha256": "a46b2fb6f3405b4db5f84606ab5513c8355a98b8493f869c41376c9e49c70e53",
+      "true_leaf": "lymph_fl",
+      "expected_predicted_leaf": "lymph_fl",
+      "expected_confidence": 0.9999995231628418
+    },
+    {
+      "file": "bank/lymph_fl/05.jpg",
+      "source_path": "Lymphoma/lymph_fl/lymph_fl_3505.jpg",
+      "sha256": "4055e7a9845f9d24936777fdd2a96fed621118d8a1d3667e54c1c7e9cef4bbcd",
+      "true_leaf": "lymph_fl",
+      "expected_predicted_leaf": "lymph_fl",
+      "expected_confidence": 0.9999983310699463
+    },
+    {
+      "file": "bank/lymph_mcl/01.jpg",
+      "source_path": "Lymphoma/lymph_mcl/lymph_mcl_3274.jpg",
+      "sha256": "2bdef8a6f422652f20c8a9c73f5b4eee8ab2c60f27314e75544abc50ee384ed0",
+      "true_leaf": "lymph_mcl",
+      "expected_predicted_leaf": "lymph_mcl",
+      "expected_confidence": 0.9999997615814209
+    },
+    {
+      "file": "bank/lymph_mcl/02.jpg",
+      "source_path": "Lymphoma/lymph_mcl/lymph_mcl_3025.jpg",
+      "sha256": "34a45600c95280a6336596acb8eb947a7b653b6ef441e71b677c43090dfeef99",
+      "true_leaf": "lymph_mcl",
+      "expected_predicted_leaf": "lymph_mcl",
+      "expected_confidence": 0.9999986886978149
+    },
+    {
+      "file": "bank/lymph_mcl/03.jpg",
+      "source_path": "Lymphoma/lymph_mcl/lymph_mcl_0679.jpg",
+      "sha256": "6584363e58ca8ed1eaf116ad0768ac22f84d31a2bfd37d517afc6ce5889479b0",
+      "true_leaf": "lymph_mcl",
+      "expected_predicted_leaf": "lymph_mcl",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/lymph_mcl/04.jpg",
+      "source_path": "Lymphoma/lymph_mcl/lymph_mcl_0170.jpg",
+      "sha256": "10398b91a61d4635fb6b26ed337961395933217de96a875e79a9526188153dd0",
+      "true_leaf": "lymph_mcl",
+      "expected_predicted_leaf": "lymph_mcl",
+      "expected_confidence": 0.9999984502792358
+    },
+    {
+      "file": "bank/lymph_mcl/05.jpg",
+      "source_path": "Lymphoma/lymph_mcl/lymph_mcl_1393.jpg",
+      "sha256": "c36206a605285f7748942a6c64f77a2db82708d74e900878bea6322dd4311df1",
+      "true_leaf": "lymph_mcl",
+      "expected_predicted_leaf": "lymph_mcl",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/oral_normal/01.jpg",
+      "source_path": "Oral Cancer/oral_normal/oral_normal_3989.jpg",
+      "sha256": "9480d724d09807d355f972f671980444fd91104c1656c8f1ff962b4a25c4ace0",
+      "true_leaf": "oral_normal",
+      "expected_predicted_leaf": "oral_normal",
+      "expected_confidence": 0.7086621522903442
+    },
+    {
+      "file": "bank/oral_normal/02.jpg",
+      "source_path": "Oral Cancer/oral_normal/oral_normal_0885.jpg",
+      "sha256": "70e5a06a715a3f0bb674138e931d95aff9efc9f0a8a16b505718a1e563129cc0",
+      "true_leaf": "oral_normal",
+      "expected_predicted_leaf": "oral_normal",
+      "expected_confidence": 0.999998927116394
+    },
+    {
+      "file": "bank/oral_normal/03.jpg",
+      "source_path": "Oral Cancer/oral_normal/oral_normal_0877.jpg",
+      "sha256": "e68020178949f4c69fba5bf34f2c1bab38f2b8c03e0f3f4ec1a448f9d83e0c96",
+      "true_leaf": "oral_normal",
+      "expected_predicted_leaf": "oral_normal",
+      "expected_confidence": 0.999504804611206
+    },
+    {
+      "file": "bank/oral_normal/04.jpg",
+      "source_path": "Oral Cancer/oral_normal/oral_normal_1286.jpg",
+      "sha256": "93e93b4aab672487d685f9280f2539175e88355bec2dc83b5b046149524e740b",
+      "true_leaf": "oral_normal",
+      "expected_predicted_leaf": "oral_normal",
+      "expected_confidence": 0.9999921321868896
+    },
+    {
+      "file": "bank/oral_normal/05.jpg",
+      "source_path": "Oral Cancer/oral_normal/oral_normal_3872.jpg",
+      "sha256": "ce5b3e21329b55d034c0b844d3cd0ef2fd9fe64d17ce6cdb4d7c5b84a49ff25b",
+      "true_leaf": "oral_normal",
+      "expected_predicted_leaf": "oral_normal",
+      "expected_confidence": 0.9874964952468872
+    },
+    {
+      "file": "bank/oral_scc/01.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_4533.jpg",
+      "sha256": "9728ed6937183ea4082c9067997fc46634cc43f4226a32733815afea1db9e368",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_scc",
+      "expected_confidence": 0.9998775720596313
+    },
+    {
+      "file": "bank/oral_scc/02.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_1679.jpg",
+      "sha256": "ad51aed789ed9ceca1b7cbb827c60e6a4a619e42109735bb119e860480d7eb78",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_scc",
+      "expected_confidence": 0.9998001456260681
+    },
+    {
+      "file": "bank/oral_scc/03.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_0783.jpg",
+      "sha256": "2e1ab64aef9be9d33272d5875605d3db56587c70dd09085d2cc2c3e7c2257c3c",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_scc",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/oral_scc/04.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_3053.jpg",
+      "sha256": "e27b2410265a49ebb0f46d4cca2738d36a4df21eb3aa3580dc66a88204f1e18f",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_scc",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "bank/oral_scc/05.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_3963.jpg",
+      "sha256": "961cc87551df93b3eb2efb33848affe7c717515ccf4a2d596b0a9505536f2592",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_scc",
+      "expected_confidence": 0.9999010562896729
+    }
+  ]
+}

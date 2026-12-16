@@ -4,6 +4,13 @@ Bu klasör ana rapordan ayrıdır. Yeni deney veya eğitim yapılmadı; önceki 
 
 ## İlk açılacak dosyalar
 
+**Yan yana fotoğraf karşılaştırması:** `source_vs_external/OPEN_COMPARISON.html`.
+Üç aynı akciğer sınıfı için bizim veri ve dış veri birlikte gösterilir. Her satırda
+sabit rastgele kaynak referansı da vardır; ikinci kaynak örneği renk farkını göstermek
+için özellikle seçilmiştir. Bu seçim tipik dağılım veya başarısızlığın nedeni için
+kanıt değildir. Dış görüntüler mevcut inceleme sayfasından çıkarılmış küçük görüntülerdir;
+ham çözünürlük/çekim kalitesi karşılaştırması yapmak için kullanılmamalıdır.
+
 1. `results/best_observed_native26.json`: en yüksek gözlenen serbest 26-sınıf akciğer sonucu.
 2. `results/lung_comparison_all_protocols.png`: orijinal, eşit bütçeli kontroller ve modeller.
 3. `example_images/LungHist700_original_model_frozen_examples.jpg`: aynı dış veri setinden birkaç gerçek görüntüyü içeren kayıtlı inceleme sayfası.

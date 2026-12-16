@@ -23,6 +23,13 @@ def sha(path):
 
 def metrics(rows, classes):
     import numpy as np
+    labelled=[r for r in rows if r['true_leaf'] in classes]
+    if not labelled:
+        return {'support':0,'accuracy':None,'macro_precision':None,'macro_recall':None,
+                'macro_f1':None,'balanced_accuracy':None,'mean_loss':None,
+                'macro_scope':'No ground-truth labels supplied',
+                'confusion_matrix':np.zeros((len(classes),len(classes)),dtype=int).tolist()}
+    rows=labelled
     y = [r['true_leaf'] for r in rows]
     p = [r['predicted_leaf'] for r in rows]
     supported = [c for c in classes if c in y]
@@ -42,14 +49,43 @@ def metrics(rows, classes):
             'confusion_matrix':matrix.tolist()}
 
 
-def compute(device):
+def select_samples(args):
+    default=load_json(BASE/'config/samples.json')
+    bank=load_json(BASE/'config/bank.json')
+    if args.bank_class:
+        candidates=[r for r in bank['samples'] if r['true_leaf']==args.bank_class]
+        if not candidates:raise ValueError('Unknown bank class; see bank/ or --list-classes')
+        if not 1<=args.count<=5:raise ValueError('--count must be 1..5')
+        return {'selection':f'First {args.count} predetermined bank images for {args.bank_class}; class is not model input',
+                'samples':candidates[:args.count],'strict_replay':False}
+    if args.all_bank:return {**bank,'strict_replay':False}
+    if not args.images:return {**default,'strict_replay':True}
+    known={r['sha256']:r for r in default['samples']+bank['samples']}
+    if args.true_labels and len(args.true_labels)!=len(args.images):raise ValueError('One --true-labels value per image is required')
+    rows=[]
+    for i,value in enumerate(args.images):
+        path=Path(value).expanduser()
+        if not path.is_file():path=BASE/path
+        if not path.is_file():raise FileNotFoundError(value)
+        path=path.resolve();digest=sha(path)
+        record={**known[digest]} if digest in known else {'sha256':digest,'true_leaf':None}
+        if args.true_labels:
+            supplied=args.true_labels[i]
+            if digest in known and supplied!=record['true_leaf']:raise ValueError('Supplied label conflicts with known image label')
+            record['true_leaf']=supplied
+        record['file']=str(path);rows.append(record)
+    return {'selection':'User-supplied image paths; labels are known bank metadata or explicitly supplied, never inferred from prediction',
+            'samples':rows,'strict_replay':False}
+
+
+def compute(device,manifest=None):
     import numpy as np
     import torch
     from torch import nn
     from torchvision import models, transforms
     from PIL import Image
     contract=load_json(BASE/'config/model_contract.json')
-    manifest=load_json(BASE/'config/samples.json')
+    if manifest is None:manifest=load_json(BASE/'config/samples.json')
     weight=BASE/'model/best_model.pth'
     if not weight.is_file():
         raise FileNotFoundError('Put the original best_model.pth in NNGA_Demo/model/. See README_TR.md.')
@@ -91,28 +127,29 @@ def compute(device):
             model.zero_grad(set_to_none=True)
             logits=model(tensor);probability=logits.softmax(1).detach()[0]
             assert torch.isfinite(probability).all()
-            pred=int(probability.argmax());truth=classes.index(entry['true_leaf'])
-            logits[0,pred].backward(retain_graph=pred!=truth)
+            pred=int(probability.argmax());truth=classes.index(entry['true_leaf']) if entry.get('true_leaf') in classes else None
+            logits[0,pred].backward(retain_graph=truth is not None and pred!=truth)
             predicted_cam=cam()
             true_cam=None
-            if pred!=truth:
+            if truth is not None and pred!=truth:
                 logits[0,truth].backward();true_cam=cam()
             confidence=float(probability[pred].item())
-            expected=entry['expected_predicted_leaf']
-            if classes[pred]!=expected or abs(confidence-entry['expected_confidence'])>contract['confidence_absolute_tolerance']:
+            expected=entry.get('expected_predicted_leaf')
+            reproduced=(classes[pred]==expected and abs(confidence-entry['expected_confidence'])<=contract['confidence_absolute_tolerance']) if expected else None
+            if manifest.get('strict_replay',True) and reproduced is False:
                 raise ValueError(f'Frozen replay failed for {image.name}: actual={classes[pred]} {confidence:.9f}, expected={expected} {entry["expected_confidence"]:.9f}')
-            loss=float(torch.nn.functional.cross_entropy(logits.detach(),torch.tensor([truth],device=device)).item())
+            loss=float(torch.nn.functional.cross_entropy(logits.detach(),torch.tensor([truth],device=device)).item()) if truth is not None else None
             rows.append({'file':entry['file'],'true_leaf':entry['true_leaf'],'predicted_leaf':classes[pred],
-                         'correct':pred==truth,'confidence':confidence,'true_class_probability':float(probability[truth].item()),
-                         'loss':loss,'probabilities':probability.cpu().tolist(),'prediction_reproduced':True})
+                         'correct':pred==truth if truth is not None else None,'confidence':confidence,'true_class_probability':float(probability[truth].item()) if truth is not None else None,
+                         'loss':loss,'probabilities':probability.cpu().tolist(),'prediction_reproduced':reproduced})
             panels.append({'raw':raw,'predicted_cam':predicted_cam,'true_cam':true_cam})
-            print(f'Prediction + Grad-CAM {i}/{len(manifest["samples"])}: {classes[pred]} | true={entry["true_leaf"]}',flush=True)
+            print(f'Prediction + Grad-CAM {i}/{len(manifest["samples"])}: {classes[pred]} | true={entry["true_leaf"]} | {image}',flush=True)
     finally:handle.remove()
     scores=metrics(rows,classes)
     result={'status':'local_demo_verified','checkpoint_sha256':sha(weight),'device':device,
-            'seconds':time.monotonic()-started,'reproduced':sum(r['prediction_reproduced'] for r in rows),
+            'seconds':time.monotonic()-started,'reproduced':sum(r['prediction_reproduced'] is True for r in rows),
             'sample_selection':manifest['selection'],'metrics':scores,'predictions':rows,
-            'note':'Ten historically correct and two historically incorrect selected examples; not a new general performance estimate.'}
+            'note':'Selected demonstration images; these metrics are not a new full-test or independent-source performance estimate.'}
     output=BASE/'output';output.mkdir(exist_ok=True)
     (output/'verification.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     return result,panels,classes
@@ -145,23 +182,27 @@ def show(result,panels,classes,verify=False):
             axes[2].imshow(overlay(panel['raw'],panel['true_cam']));axes[2].set_title('Grad-CAM: true class\n'+r['true_leaf'])
         else:
             axes[2].imshow(panel['predicted_cam'],cmap='jet',vmin=0,vmax=1);axes[2].set_title('Raw predicted-class heatmap\nCoarse layer4.1.conv2 localization')
-        fig.suptitle(f'NNGA | Mehmet Yusuf Ocak - Erasmus | {index+1}/{len(rows)} | '+('CORRECT' if r['correct'] else 'INCORRECT'),
-                     fontsize=17,color='#177245' if r['correct'] else '#b22222')
+        status='UNKNOWN TRUTH' if r['correct'] is None else 'CORRECT' if r['correct'] else 'INCORRECT'
+        fig.suptitle(f'NNGA | Mehmet Yusuf Ocak - Erasmus | {index+1}/{len(rows)} | '+status,
+                     fontsize=17,color='#555555' if r['correct'] is None else '#177245' if r['correct'] else '#b22222')
+        def percent(value):return 'N/A' if value is None else f'{value:.2%}'
+        def number(value):return 'N/A' if value is None else f'{value:.6f}'
         top=sorted(zip(classes,r['probabilities']),key=lambda x:x[1],reverse=True)[:3]
         text=[f'True leaf: {r["true_leaf"]}    Predicted leaf: {r["predicted_leaf"]}',
-              f'Confidence: {r["confidence"]:.6f}    P(true): {r["true_class_probability"]:.6f}    Image loss: {r["loss"]:.6f}',
+              f'Confidence: {r["confidence"]:.6f}    P(true): {number(r["true_class_probability"])}    Image loss: {number(r["loss"])}',
               'Top 3: '+ ' | '.join(f'{name}: {p:.4f}' for name,p in top),'',
-              'SELECTED 12-IMAGE DEMO (10 correct + 2 incorrect by design)',
-              f'Accuracy {scores["accuracy"]:.2%} | Macro-F1 {scores["macro_f1"]:.2%} | Balanced acc. {scores["balanced_accuracy"]:.2%}',
-              f'Macro precision {scores["macro_precision"]:.2%} | Macro recall {scores["macro_recall"]:.2%} | Mean loss {scores["mean_loss"]:.6f}',
-              'Macro averages: classes with true support in these 12 selected images.','',
+              f'CURRENT DEMO: {len(rows)} images / {scores["support"]} with known labels (not a general benchmark)',
+              f'Accuracy {percent(scores["accuracy"])} | Macro-F1 {percent(scores["macro_f1"])} | Balanced acc. {percent(scores["balanced_accuracy"])}',
+              f'Macro precision {percent(scores["macro_precision"])} | Macro recall {percent(scores["macro_recall"])} | Mean loss {number(scores["mean_loss"])}',
+              'Macro averages: truth-supported classes among the currently loaded labelled images.','',
               'RECORDED FULL TEST (19,500 images; original last-block model)',
               f'Accuracy {full["leaf_metrics"]["accuracy"]:.4%} | Macro-F1 {full["leaf_metrics"]["macro_f1"]:.4%} | Balanced acc. {full["leaf_metrics"]["balanced_accuracy"]:.4%}',
               f'Test loss {full["loss"]:.6f} | Parent accuracy {full["parent_metrics"]["accuracy"]:.4%}',
-              'Full-test evidence is stored; only the 12-image demo is recomputed here.',
+              'Full-test evidence is stored; only the loaded demonstration images are recomputed.',
               'Grad-CAM shows score influence, not a medically verified tumor boundary.']
         info.clear();info.axis('off');info.text(0,1,'\n'.join(text),va='top',fontsize=9.6,linespacing=1.5)
         matrix=np.asarray(scores['confusion_matrix']);used=np.flatnonzero(matrix.sum(0)+matrix.sum(1))
+        if not len(used):used=np.array([classes.index(r['predicted_leaf'])])
         cm_axis.clear();small=matrix[np.ix_(used,used)];cm_axis.imshow(small,cmap='Blues',vmin=0,vmax=max(1,small.max()))
         cm_axis.set_xticks(range(len(used)),[classes[j] for j in used],rotation=65,ha='right',fontsize=6)
         cm_axis.set_yticks(range(len(used)),[classes[j] for j in used],fontsize=6)
@@ -178,14 +219,14 @@ def show(result,panels,classes,verify=False):
     fig.canvas.mpl_connect('key_press_event',key)
     if verify:
         from matplotlib.backend_bases import KeyEvent
-        for pressed,expected in [('right',1),('left',0),('left',len(rows)-1),('right',0)]:
+        for pressed,expected in [('right',1%len(rows)),('left',0),('left',len(rows)-1),('right',0)]:
             fig.canvas.callbacks.process('key_press_event',KeyEvent('key_press_event',fig.canvas,key=pressed))
             assert state['index']==expected
         result['navigation_callbacks_verified_without_window']=True
         result['desktop_event_loop_tested']=False
         (BASE/'output/verification.json').write_text(json.dumps(result,indent=2)+'\n')
         fig.savefig(BASE/'output/demo_preview.png',dpi=110)
-        wrong_index=next(i for i,row in enumerate(rows) if not row['correct'])
+        wrong_index=next((i for i,row in enumerate(rows) if row['correct'] is False),0)
         draw(wrong_index);fig.savefig(BASE/'output/demo_error_preview.png',dpi=110)
         plt.close(fig);return
     prev=Button(fig.add_axes([.32,.025,.13,.04]),'< Previous')
@@ -201,8 +242,17 @@ def show(result,panels,classes,verify=False):
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--verify',action='store_true')
-    parser.add_argument('--device',choices=['auto','cpu','cuda'],default='auto');args=parser.parse_args()
-    result,panels,classes=compute(args.device)
+    parser.add_argument('--device',choices=['auto','cpu','cuda'],default='auto')
+    group=parser.add_mutually_exclusive_group();group.add_argument('--images',nargs='+')
+    group.add_argument('--class',dest='bank_class');group.add_argument('--all-bank',action='store_true')
+    parser.add_argument('--count',type=int,default=3);parser.add_argument('--list-classes',action='store_true')
+    parser.add_argument('--true-labels',nargs='+',choices=load_json(BASE/'config/model_contract.json')['class_names'])
+    args=parser.parse_args()
+    if args.list_classes:
+        print('\n'.join(load_json(BASE/'config/model_contract.json')['class_names']));return
+    if args.true_labels and not args.images:parser.error('--true-labels requires --images')
+    manifest=select_samples(args)
+    result,panels,classes=compute(args.device,manifest)
     show(result,panels,classes,args.verify)
     print('Verified replay:',result['reproduced'],'/',len(result['predictions']))
 
