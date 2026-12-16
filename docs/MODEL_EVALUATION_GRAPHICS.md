@@ -104,6 +104,24 @@ The professor-facing summary is
 
 ## Completeness statement
 
+## Controlled-corruption and matched robustness figures
+
+Report figures 23–28 are stored in [source_scope_figures](../research/final_report/source_scope_figures/):
+
+- [All 16 conditions: accuracy and macro-F1](../research/final_report/source_scope_figures/23_degradation_and_recovery.png)
+- [Original clean confusion](../research/final_report/source_scope_figures/24_clean_confusion.png)
+- [Resolution-64 confusion and recovery](../research/final_report/source_scope_figures/25_resolution64_confusion.png)
+- [Grayscale confusion and recovery](../research/final_report/source_scope_figures/26_grayscale_confusion.png)
+- [Per-class recall](../research/final_report/source_scope_figures/27_perclass_recall.png)
+- [Input examples, recoveries and residual failures](../research/final_report/source_scope_figures/28_corruption_examples.png)
+
+The [complete comparison CSV](../research/model_results/resnet18_controlled_robustness_internal_v1/comparison_metrics.csv)
+contains every condition. [Training records](../research/model_results/resnet18_controlled_robustness_training_v1/)
+include both arms and their validation selection. The original model and the matched control/robust
+pair are different checkpoints. Figure 29 is a raw-history zoom, not another experiment.
+
+## Overall coverage
+
 All three primary architecture experiments have accuracy, macro-F1, balanced accuracy,
 epoch-by-epoch learning evidence, per-class precision/recall/F1, and both leaf and parent confusion
 matrices. The GA/random experiment has proxy-search evidence, full-validation learning curves for

@@ -1,5 +1,22 @@
 # Approved course scope — 16 December 2026
 
+## Final delivery polish — later 16 December
+
+The same Updated.docx is now polished from an immutable backup in
+`artifacts/report_final_delivery_20261216/before_final_polish.docx`.
+It retains 29 figures and 22 physical tables, with 19 explicitly numbered data-table
+captions (cover identity and two prose callout boxes are not numbered data tables).
+Bookmarked contents, a figure list and a table list provide 107 verified internal links.
+Stale external-section wording, the macro-F1/balanced-accuracy explanation, a missing
+Appendix D.2 and McNemar's bibliography initials were corrected. The oral confusion
+example was added with verified counts. The Turkish guide uses the new caption numbers.
+Meeting paths: `docs/HOCAYA_GOSTERILECEK_DOSYALAR_TR.md`.
+Recovery: `scripts/polish_submission_report.py` and the new artifact checkpoint.
+Bundled render was attempted and failed because soffice.exe is unavailable. Native Word
+pagination remains unverified; no GUI, training, new evaluation, PDF or ZIP was used.
+
+## Previous scope record
+
 Current submission is the existing `deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx`,
 edited directly after an immutable backup. It contains 29 figures and 22 tables. External
 cohort sections, stain follow-up and their bibliography entries were removed from the

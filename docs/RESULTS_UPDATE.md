@@ -1,20 +1,20 @@
 # Report status — course scope revision, 16 December 2026
 
-**Current submission is DOCX only:** [source-classification and controlled-corruption report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx).
+**Current editable submission:** [source-classification and controlled-corruption report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx).
 It now contains 29 figures. Independent-source experiments have been removed from the
 main report per the course meeting scope; their research records are preserved separately.
 Use the [current Turkish study guide](RAPOR_CALISMA_REHBERI_TR.md) and
 [offline demonstration](../NNGA_Demo/README_TR.md). Native Word pagination has not been
-verified in this headless environment. No new PDF, ZIP or slide deck was generated.
+verified in this headless environment. A [user-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+is also retained. Old delivery archives and report drafts were deleted during cleanup.
 
 The following describes the **archived earlier integration**, including its old PDF;
 its page numbers and outside-cohort contents do not describe the current DOCX.
 
 ## Archived integration notes
 
-Use the **single complete report**: [editable Word](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
-or [43-page PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf).
-These supersede the earlier separate five-page companion. The source Word file was locked
+The earlier integration used an editable Word report and a 43-page PDF; that historical
+PDF and the separate five-page companion were removed during cleanup. The source Word file was locked
 during publication, so the complete revision uses `Updated`; the open file and any unsaved
 user edits were preserved.
 

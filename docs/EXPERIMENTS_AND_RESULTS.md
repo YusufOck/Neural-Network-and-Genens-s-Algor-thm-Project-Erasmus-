@@ -174,7 +174,7 @@ modality and data source, and the dataset was already augmented. The practical s
 known exact and reviewed relations, but unknown near relatives may remain. Results therefore
 demonstrate strong performance on this controlled dataset benchmark, not clinical generalization.
 
-## Controlled robustness training: validation verified, comparison pending
+## Controlled robustness training: completed and verified
 
 After the completed internal corruption and external source audits, a matched augmentation
 ablation was prepared. Control and robust ResNet18 arms start from the same head-only epoch-9

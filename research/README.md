@@ -12,6 +12,11 @@ English summaries are available in:
 
 ## Primary evidence
 
+Current review: [English examiner guide](../docs/EXAMINER_GUIDE.md) and
+[offline demo](../NNGA_Demo/README.md). Updated robustness figures are in
+[final_report/source_scope_figures](final_report/source_scope_figures/).
+
+
 | Area | Location |
 |---|---|
 | Fixed split | [`splits/practical_leakage_reduced_split_v1.csv`](splits/practical_leakage_reduced_split_v1.csv) |

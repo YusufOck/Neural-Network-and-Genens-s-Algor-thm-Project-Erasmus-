@@ -1,5 +1,9 @@
 # Live Inference Demonstration
 
+**Current meeting entrypoint:** [offline desktop demonstration](../NNGA_Demo/README.md).
+It includes image selection, keyboard navigation and Grad-CAM. This document describes the
+retained optional Colab replay workflow, which requires Drive access.
+
 The live demonstration classifies one selected dataset image with the completed best model. It is
 an inference-only workflow: it does not train, fine-tune, select, or modify a model.
 

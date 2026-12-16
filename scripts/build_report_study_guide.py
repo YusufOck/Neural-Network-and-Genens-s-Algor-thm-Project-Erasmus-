@@ -58,7 +58,7 @@ def main():
            '## 1. Rapor boyunca kullanacağın zihinsel harita\n',
            'Veri/etiket → kopya denetimi → aileleri bölmeden split → üç baseline → hata ve Grad-CAM → eşit bütçeli GA/random → kaynak bozulmaları → matched robust eğitim → aynı bozulmalarda karşılaştırma. Train öğrenir, validation seçer, test değerlendirir.\n']
     heading_keys=list(SECTIONS)
-    units=[];current=None;table_no=0
+    units=[];current=None;table_no=0;pending_table_number=None
     for element in doc.element.body:
         if element.tag==qn('w:p'):
             p=Paragraph(element,doc._body);text=p.text.strip()
@@ -66,9 +66,13 @@ def main():
                 current={'title':text,'headings':[],'captions':[],'tables':[]};units.append(current)
             elif current and p.style.name.lower().startswith('heading') and not text.startswith('Figure '):current['headings'].append(text)
             elif current and p.style.name.lower()=='caption' and text.startswith('Figure '):current['captions'].append(text)
+            elif p.style.name.lower()=='caption' and text.startswith('Table '):
+                pending_table_number=int(re.match(r'Table (\d+)',text)[1])
         elif element.tag==qn('w:tbl') and current:
             table_no+=1;t=Table(element,doc._body)
-            current['tables'].append((table_no,[[c.text for c in r.cells] for r in t.rows]))
+            if pending_table_number is not None:
+                current['tables'].append((pending_table_number,[[c.text for c in r.cells] for r in t.rows]))
+                pending_table_number=None
     for index,u in enumerate(units,1):
         key=next((k for k in heading_keys if u['title']==k or u['title'].startswith(k+' ') or (k.endswith('.') and u['title'].startswith(k))),None)
         values=SECTIONS.get(key,('Bölüm açıklaması','Bu bölümdeki gerçek kayıtları ve şekilleri aşağıdaki okuma haritasıyla eşleştir.','Ne gösteriliyor?','İlgili başlık ve şekil açıklamasına bak.'))

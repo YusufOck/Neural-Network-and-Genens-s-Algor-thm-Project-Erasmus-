@@ -144,6 +144,10 @@ excluded from Git. Compact verified metrics, figures, and audit summaries are tr
 
 ## Live inference demonstration
 
+For the current offline meeting workflow, use the [English local demo instructions](../NNGA_Demo/README.md).
+The prepared Windows installation runs without Colab; a fresh clone requires the checkpoint
+separately. The following Colab workflow remains an optional recorded replay method.
+
 Use [`notebooks/resnet18_live_demo_colab.ipynb`](../notebooks/resnet18_live_demo_colab.ipynb).
 It verifies the best checkpoint hash, replays 37 frozen samples, runs one selected-image prediction,
 and creates a hash-manifested evidence ZIP. It does not call the trainer or alter checkpoints. See

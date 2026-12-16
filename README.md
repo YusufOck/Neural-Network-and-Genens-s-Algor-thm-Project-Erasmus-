@@ -5,14 +5,23 @@
 **Institution:** National University of Science and Technology POLITEHNICA Bucharest<br>
 **Project type:** Educational image-classification research project
 
-**Current course submission (16 December):** the [English DOCX](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
-now focuses on source-data classification and controlled-corruption robustness, as requested
-for the course meeting. It contains 29 figures. The [Turkish study guide](docs/RAPOR_CALISMA_REHBERI_TR.md)
-follows every report section, table and figure. Run the offline [local demo](NNGA_Demo/README_TR.md)
-with `py -3.10 NNGA_Demo/demo.py`; model weights are required locally and excluded from Git.
-Prior external studies remain archived in the repository and the optional
-[examiner evidence folder](External_Test_Evidence/OPEN_FIRST_TR.md); they are outside the current report scope.
-Earlier PDF/ZIP submissions are historical and have not been regenerated.
+## Final submission and examiner navigation
+
+**Updated 17 December 2026. All review entrypoints below are in English.**
+
+| Open | Contents |
+|---|---|
+| **[Final report — PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)** | User-exported report for reading and discussion |
+| **[Final report — Word](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)** | Editable English report: 29 figures, 19 numbered data tables, 18 references |
+| **[Examiner guide](docs/EXAMINER_GUIDE.md)** | Questions, numerical evidence, visuals, code and notebook locations |
+| **[Offline demonstration](NNGA_Demo/README.md)** | Setup, image selection, keyboard controls, metrics and Grad-CAM |
+| [Repository guide](docs/REPOSITORY_GUIDE.md) | Detailed code and evidence directory map |
+| [Reproducibility](docs/REPRODUCIBILITY.md) | Environments, data placement and experiment commands |
+
+The current report covers source-dataset classification and controlled-corruption robustness.
+Obsolete report drafts and delivery archives were removed from the current tree. Historical
+research evidence remains available; original development logs and personal study notes retain
+their original language and are not required for examiner review.
 
 This repository contains a reproducible study of the Kaggle **Multi Cancer** image dataset. The
 system predicts one of **26 detailed dataset leaf classes** and then deterministically maps that
@@ -26,16 +35,6 @@ random-search comparison.
 > predict cancer stage.
 
 ## Project at a glance
-
-**Current follow-up — 15 December 2026:** both source-only H&E training arms completed six
-epochs. The [verified training evidence](research/model_results/resnet18_source_only_stain_training_v1/README.md)
-shows mean stain-proxy validation macro-F1 of 99.1457% versus 98.8336% for the matched control,
-with a small clean-validation tradeoff. All 26 prediction choices remain active, without external
-training data or supplied organ. **All three comparison stages are now complete and verified**:
-clean test accuracy is 99.8051% for stain versus 99.8000% for control, while external native26
-accuracy remains limited. Stain improves all four LungHist700 input protocols (13.02–37.63%),
-but its CRC accuracy of 16.87% remains below the original model's 20.57%.
-[Full outcomes and verification](research/SOURCE_ONLY_STAIN_COMPARISON_V1_RESULT_TR.md).
 
 | Item | Verified value |
 |---|---:|
@@ -97,40 +96,42 @@ also providing the professor-requested eight-group evaluation.
 See [Dataset Taxonomy](docs/DATASET_TAXONOMY.md) for the full semantic interpretation and safe
 wording for every leaf.
 
-The [internal robustness audit](docs/INTERNAL_ROBUSTNESS_AUDIT.md) evaluated the fixed model on
-all 19,500 test images under 16 clean/corrupted input conditions. All 312,000 predictions were
-independently verified. Clean accuracy is 99.6462%, falling to 67.5538% at 64px resolution and
-55.0051% under grayscale. JPEG quality 70 leaves only 0.8% MCL recall despite 94.9026% overall
-accuracy. [Results, curves and image comparisons](research/model_results/resnet18_internal_robustness_v1/README.md)
-complement the completed LungHist700 external source and scale-sensitivity audits.
+## Controlled source-image robustness
 
-A [controlled robustness-training follow-up](docs/CONTROLLED_ROBUSTNESS_TRAINING.md) completed
-both matched 12-epoch arms. Corrupted-validation macro-F1 improves from 93.6607% to 99.0466%,
-while clean validation changes from 99.3273% to 99.4625%. Both arms share initialization,
-split, budget and selection. The [verified internal comparison](research/model_results/resnet18_controlled_robustness_internal_v1/README.md)
-shows robust outperforming matched control in all 16 conditions. Robust accuracy is 99.5282%
-clean, 94.6974% at resolution64 and 84.5487% grayscale. The historical clean model remains
-slightly higher at 99.6462%. The [completed external comparison](research/model_results/resnet18_controlled_robustness_external_v1/README.md)
-does not show a corresponding generalization gain: with five crops, native accuracy is
-27.7858% historical, 30.9696% matched control and 18.3792% robust. All four variants and both
-the internal gains and external limitations are retained.
+The initial audit evaluated the same 19,500 test images under 16 conditions: clean plus
+three severities each of blur, resolution reduction, JPEG compression, darkening and
+desaturation. This is 312,000 image-condition predictions per model, not new independent
+images. Labels remain unchanged and each condition applies one corruption.
 
-A subsequent [CRC-VAL-HE-7K input compatibility audit](research/dataset_audits/crc_val_he_7k_v1/README.md)
-verified a 1,974-image known-label colon subset (1,233 tumor epithelium, 741 normal
-mucosa) and compared its images with the local source. After that screening, the
-[five-cell CRC Colab evaluation](docs/EXTERNAL_CRC7K_EVALUATION.md) completed.
-[Verified results and real prediction panels](research/model_results/resnet18_external_crc7k_v1/README.md)
-show 20.5674% native26 accuracy and 81.9149% conditional known-colon2 accuracy, with
-macro-F1 of 29.3846% and 77.8810%, respectively. These are different tasks: conditional
-organ information improves discrimination but does not establish free26-way generalization.
+Two matched ResNet18 arms start from the same **frozen-head epoch-9 checkpoint**, train
+layer4 and the classifier for 12 epochs, and use the same optimizer and validation rule.
+Only the robust arm adds one random corruption to 50% of training inputs. Selection
+averages clean and stress-validation macro-F1 with a 98.5% clean macro-F1 floor.
+Control epoch 7 and robust epoch 12 were selected; both arms completed 12 epochs.
 
-The current requirement is to retain the original training dataset and unrestricted
-26-leaf prediction, without asking the user for the organ. An organ-specified
-prototype was prepared following a misunderstanding and is now an
-[inactive historical prototype](docs/ORGAN_AWARE_DEMO.md), not the active solution.
-The [source-only generalization proposal](research/SOURCE_ONLY_GENERALIZATION_PROPOSAL.md)
-describes a bounded next experiment; it has not been implemented or run and does
-not promise a particular external accuracy. All completed results remain preserved.
+| Test condition | Original last-block | Matched control | Robust |
+|---|---:|---:|---:|
+| Clean | 99.6462% | 99.2615% | 99.5282% |
+| Blur sigma 2 | 72.3897% | 77.8821% | **95.2974%** |
+| Resolution 64 | 67.5538% | 74.7949% | **94.6974%** |
+| JPEG quality 15 | 77.1538% | 82.2462% | **93.3692%** |
+| Brightness 0.45 | 88.9333% | 86.4000% | **98.1436%** |
+| Grayscale | 55.0051% | 65.5282% | **84.5487%** |
+
+![All 16 conditions](research/final_report/source_scope_figures/23_degradation_and_recovery.png)
+
+Robust exceeds its matched control in accuracy and macro-F1 in **all 16 conditions**.
+Its clean score remains slightly below the original baseline. The matched pair is the
+primary augmentation comparison; the historical baseline uses a different selection rule.
+This follow-up was designed after observing initial test failures and is exploratory.
+
+![Recovery and remaining-error examples](research/final_report/source_scope_figures/28_corruption_examples.png)
+
+[All 16 numeric conditions](research/model_results/resnet18_controlled_robustness_internal_v1/comparison_metrics.csv),
+[training evidence](research/model_results/resnet18_controlled_robustness_training_v1/),
+[comparison evidence](research/model_results/resnet18_controlled_robustness_internal_v1/),
+[image panels](research/model_results/resnet18_controlled_robustness_internal_v1/before_after_panels/),
+[training protocol](docs/CONTROLLED_ROBUSTNESS_TRAINING.md).
 
 ## Data audit and fixed split
 
@@ -169,7 +170,7 @@ patient or scan-series identifiers.
 
 ## Neural-network experiments
 
-All reportable runs used the same split, seed 42, 224×224 inputs, validation macro-F1 checkpoint
+All baseline and search runs used the same split, seed 42, 224×224 inputs, validation macro-F1 checkpoint
 selection, and the identical 19,500-image test set.
 
 | Model | Training strategy | Best epoch | Leaf accuracy | Leaf macro-F1 | Parent accuracy |
@@ -182,12 +183,25 @@ selection, and the identical 19,500-image test set.
 
 ![Model comparison](research/final_report/figures/09_model_comparison.png)
 
-The manually configured last-block fine-tuned ResNet18 remains the strongest test result. Its
+Among the three original baselines, the manually configured last-block ResNet18 has the highest test accuracy. Its
 19,500 test predictions contain 19,431 correct leaf predictions and 69 leaf errors. Sixty-seven
 of those leaf errors remain inside the correct parent group, explaining why parent accuracy is
 higher than leaf accuracy.
 
 ![Best-model training curves](research/final_report/figures/10_best_training_curves.png)
+
+### Reading the learning curves
+
+Online training measurements include random flip/rotation, active dropout and weights
+changing within each epoch. Validation uses the end-of-epoch model with deterministic
+preprocessing and dropout disabled. These differences can explain validation exceeding
+online training; their individual effects were not isolated by an ablation. Validation loss
+increases at epochs 6, 10 and 12; the raw curves are not smoothed. The first point follows
+training from a pretrained, head-adapted model, not a random network.
+
+Balanced leaf support makes accuracy equal balanced accuracy. Macro-F1 is computed separately
+and happens to be close because of the class-wise error pattern; balance does not make it
+identical to accuracy. Curve shape alone does not establish absence of data leakage.
 
 ## Best-model evidence
 
@@ -263,6 +277,7 @@ does not demonstrate a statistically distinguishable GA advantage.
 
 | Path | Purpose |
 |---|---|
+| [`NNGA_Demo/`](NNGA_Demo/) | Offline inference app, 130-image bank and English instructions |
 | [`src/`](src/) | Training, evaluation, duplicate auditing, Grad-CAM, GA, and split code |
 | [`notebooks/`](notebooks/) | Locked Google Colab entrypoints for reportable runs |
 | [`config/`](config/) | Label taxonomy and hash-frozen experiment contracts |
@@ -300,12 +315,17 @@ Main reportable Colab notebooks:
 - [`notebooks/ga_resnet18_lastblock_search_colab.ipynb`](notebooks/ga_resnet18_lastblock_search_colab.ipynb)
 - [`notebooks/ga_random_full_confirmation_colab.ipynb`](notebooks/ga_random_full_confirmation_colab.ipynb)
 - [`notebooks/ga_random_shared_test_colab.ipynb`](notebooks/ga_random_shared_test_colab.ipynb)
-- [`notebooks/resnet18_live_demo_colab.ipynb`](notebooks/resnet18_live_demo_colab.ipynb) — inference-only professor demo
+- [`notebooks/resnet18_internal_robustness_colab.ipynb`](notebooks/resnet18_internal_robustness_colab.ipynb)
+- [`notebooks/resnet18_controlled_robustness_training_colab.ipynb`](notebooks/resnet18_controlled_robustness_training_colab.ipynb)
+- [Offline professor demo](NNGA_Demo/README.md) — local inference; no Colab required
 
 See [Reproducibility Guide](docs/REPRODUCIBILITY.md) before running a notebook. Existing result
 directories and Drive checkpoints must not be overwritten.
 
 ## Documentation
+
+- [English examiner guide](docs/EXAMINER_GUIDE.md)
+- [English offline demo instructions](NNGA_Demo/README.md)
 
 - [Repository and Evidence Guide](docs/REPOSITORY_GUIDE.md)
 - [Dataset Taxonomy](docs/DATASET_TAXONOMY.md)
@@ -318,21 +338,9 @@ directories and Drive checkpoints must not be overwritten.
 - [Current Project Plan](PROJECT_PLAN.md)
 - [Research Evidence Index](research/README.md)
 - [Current complete English report (Word)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
-- [Archived prior-scope PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf): historical layout, not the current DOCX submission. No new PDF was requested or generated.
+- [User-exported final PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf). The editable DOCX above remains the source document. Obsolete report drafts and delivery archives were removed during the final cleanup.
 - [Report contents and verification notes](docs/RESULTS_UPDATE.md)
-- [Current Turkish report study guide](docs/RAPOR_CALISMA_REHBERI_TR.md)
-- [Archived prior-scope defense notes](research/DEFENSE_GUIDE_TR.md)
-- [Meeting quick guide (Turkish, personal preparation)](docs/MEETING_QUICK_GUIDE_TR.md)
 - [Submission contents and demo requirements (English)](docs/SUBMISSION_README_EN.md)
-- [New external-cohort screening: oral/BACH, not yet evaluated](research/EXTERNAL_DATASET_CANDIDATES_20261216.md)
-
-### A source/external image comparison
-
-![Two images with the same colon_aca label from different sources](research/dataset_audits/external_search_20261216/source_vs_crc_colon_aca.png)
-
-This pair was frozen before CRC inference. It illustrates appearance differences, not a
-causal explanation of the full transfer gap. The original model correctly classified this
-external example. [Selection, dimensions, hashes and stored predictions](research/dataset_audits/external_search_20261216/example_provenance.json).
 
 ## Scope and limitations
 
