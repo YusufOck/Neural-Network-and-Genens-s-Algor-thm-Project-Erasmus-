@@ -1,6 +1,18 @@
 # NNGA yerel demo
 
+**Terminal açmadan başlat:** Windows'ta `Demo_Ac.vbs` dosyasına çift tıkla.
+Python 3.10 `pyw` ile açılır; hata varsa mesaj ve `output/window.log` kaydı gösterilir.
+Ardından demo penceresindeki **Fotoğraf seç...** düğmesini kullan.
+
 ## Yeni: hocanın istediği fotoğrafları dosya yoluyla yükle
+
+**Pencereden seçim:** normal `py -3.10 demo.py` ile aç. Alttaki **Fotoğraf seç...**
+düğmesine bas (veya `O` tuşu). Açılan pencere doğrudan `bank` klasöründen başlar.
+Sınıf klasörüne gir, Ctrl ile birden fazla fotoğraf seç ve Aç'a bas. Seçimin yeni
+gösterim grubu olur; tahmin/Grad-CAM arka planda yeniden hesaplanır. Sonra oklarla gez.
+Vazgeçersen mevcut görüntüler korunur. Hesaplanırken kısa durum mesajı gösterilir;
+başarısız dosyada önceki grup korunur. Banka dışındaki görüntünün etiketi bilinmiyorsa
+doğruluk ve loss N/A olur. Bu işlem için terminale yeni komut yazman gerekmez.
 
 `bank/` altında **26 sınıfın her birinden 5, toplam 130 gerçek test fotoğrafı** bulunur.
 Seçim seed 20261216 ile, doğru/yanlış veya confidence'a göre filtrelenmeden yapıldı.

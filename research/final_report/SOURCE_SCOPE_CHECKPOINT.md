@@ -52,3 +52,10 @@ External PNGs are extracted saved review thumbnails, not raw full-resolution pho
 no acquisition-resolution comparison is claimed. Provenance records paths, hashes,
 fixed crop coordinates and the 24-source-candidate contrast-selection rule. New builder:
 `scripts/add_source_external_visuals.py`. No new full-cohort experiment/training/report.
+
+GUI app follow-up: the demo now has a `Fotoğraf seç...` button and O shortcut.
+The native multiselect dialog starts in bank/. New groups are computed on a background
+thread; Matplotlib/Tk updates occur on the main timer thread. Cancel preserves current
+results; a load error keeps the previous group and shows an error dialog. A console-free
+Windows launcher is `NNGA_Demo/Demo_Ac.vbs` (pyw -3.10 → launch.pyw, error log in output/).
+The actual native dialog was not opened by automation, respecting the no-GUI preference.

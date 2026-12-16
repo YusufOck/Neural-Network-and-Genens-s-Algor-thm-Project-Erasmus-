@@ -168,7 +168,7 @@ def show(result,panels,classes,verify=False):
     fig=plt.figure(figsize=(15,8.5),facecolor='white')
     grid=fig.add_gridspec(2,3,height_ratios=[1.15,1],left=.04,right=.98,top=.9,bottom=.12,wspace=.18,hspace=.25)
     axes=[fig.add_subplot(grid[0,i]) for i in range(3)]
-    info=fig.add_subplot(grid[1,:2]);cm_axis=fig.add_subplot(grid[1,2]);state={'index':0}
+    info=fig.add_subplot(grid[1,:2]);cm_axis=fig.add_subplot(grid[1,2]);state={'index':0,'busy':False,'closed':False}
     def overlay(raw,map_):
         model_rgb=np.asarray(Image.fromarray(raw).resize((224,224),Image.Resampling.BILINEAR))/255.0
         heat=np.asarray(Image.fromarray(map_.astype('float32')).resize((224,224),Image.Resampling.BILINEAR))
@@ -213,9 +213,11 @@ def show(result,panels,classes,verify=False):
         fig.canvas.draw_idle()
     draw(0)
     def key(event):
-        if event.key in ('right','down',' '):draw(state['index']+1)
-        elif event.key in ('left','up'):draw(state['index']-1)
-        elif event.key=='escape':plt.close(fig)
+        if event.key=='escape':plt.close(fig)
+        elif not state['busy']:
+            if event.key in ('right','down',' '):draw(state['index']+1)
+            elif event.key in ('left','up'):draw(state['index']-1)
+            elif event.key in ('o','O') and 'picker' in state:state['picker'](None)
     fig.canvas.mpl_connect('key_press_event',key)
     if verify:
         from matplotlib.backend_bases import KeyEvent
@@ -229,11 +231,56 @@ def show(result,panels,classes,verify=False):
         wrong_index=next((i for i,row in enumerate(rows) if row['correct'] is False),0)
         draw(wrong_index);fig.savefig(BASE/'output/demo_error_preview.png',dpi=110)
         plt.close(fig);return
-    prev=Button(fig.add_axes([.32,.025,.13,.04]),'< Previous')
-    nxt=Button(fig.add_axes([.55,.025,.13,.04]),'Next >')
+    prev=Button(fig.add_axes([.22,.025,.14,.04]),'< Önceki')
+    nxt=Button(fig.add_axes([.40,.025,.14,.04]),'Sonraki >')
+    choose=Button(fig.add_axes([.58,.025,.19,.04]),'Fotoğraf seç...')
     prev.on_clicked(lambda _:draw(state['index']-1));nxt.on_clicked(lambda _:draw(state['index']+1))
-    fig.text(.5,.085,'Left / Right arrows: navigate     Esc: exit     Inference and heatmaps computed at startup',ha='center',fontsize=10)
+    fig.text(.45,.085,'← / →: gez     O: fotoğraf seç     Esc: çıkış',ha='center',fontsize=10)
+    progress=fig.text(.45,.065,'',ha='center',fontsize=9,color='#245b87')
     manager=plt.get_current_fig_manager()
+    from tkinter import filedialog, messagebox
+    import argparse as _argparse
+    import queue
+    import threading
+    completed=queue.Queue()
+    def pick(_event):
+        if state['busy']:return
+        paths=filedialog.askopenfilenames(parent=manager.window,initialdir=str(BASE/'bank'),
+            title='Fotoğraf seç — Ctrl ile birden fazla seçebilirsin',
+            filetypes=[('Görüntüler','*.jpg *.jpeg *.png *.tif *.tiff *.bmp'),('Tüm dosyalar','*.*')])
+        if not paths:return  # Cancel keeps the current images and metrics unchanged.
+        state['busy']=True
+        for button in (prev,nxt,choose):button.set_active(False)
+        progress.set_text(f'{len(paths)} fotoğraf: model tahmini ve Grad-CAM hesaplanıyor...')
+        fig.canvas.draw_idle()
+        def worker():
+            try:
+                args=_argparse.Namespace(bank_class=None,all_bank=False,images=list(paths),true_labels=None,count=3)
+                completed.put(('ok',compute(result['device'],select_samples(args))))
+            except Exception as exc:completed.put(('error',str(exc)))
+        threading.Thread(target=worker,daemon=True).start()
+        timer.start()
+    def poll():
+        nonlocal result,panels,classes,rows,scores
+        if state['closed']:return False
+        try:kind,payload=completed.get_nowait()
+        except queue.Empty:return True
+        timer.stop();state['busy']=False
+        for button in (prev,nxt,choose):button.set_active(True)
+        if kind=='error':
+            progress.set_text('Yükleme başarısız; önceki görüntüler korundu.')
+            messagebox.showerror('Fotoğraf yüklenemedi',payload,parent=manager.window)
+        else:
+            result,panels,classes=payload;rows=result['predictions'];scores=result['metrics']
+            draw(0)
+            progress.set_text(f'{len(rows)} fotoğraf yüklendi; etiketli: {scores["support"]}.')
+        fig.canvas.draw_idle()
+        return True
+    timer=fig.canvas.new_timer(interval=150);timer.add_callback(poll)
+    choose.on_clicked(pick);state['picker']=pick
+    def close(_event):
+        state['closed']=True;timer.stop()
+    fig.canvas.mpl_connect('close_event',close)
     if hasattr(manager,'window'):
         manager.resize(min(1500,manager.window.winfo_screenwidth()-60),
                        min(850,manager.window.winfo_screenheight()-120))
