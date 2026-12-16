@@ -312,6 +312,17 @@ directories and Drive checkpoints must not be overwritten.
 - [Current complete English report (43-page PDF)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf): includes all completed follow-ups, external-transfer limitations, empirical validation-curve checks and interpretation/questions for all 26 figures. This supersedes the earlier separate results companion.
 - [Report contents and verification notes](docs/RESULTS_UPDATE.md)
 - [Turkish defense study guide](research/DEFENSE_GUIDE_TR.md)
+- [Meeting quick guide (Turkish, personal preparation)](docs/MEETING_QUICK_GUIDE_TR.md)
+- [Submission contents and demo requirements (English)](docs/SUBMISSION_README_EN.md)
+- [New external-cohort screening: oral/BACH, not yet evaluated](research/EXTERNAL_DATASET_CANDIDATES_20261216.md)
+
+### A source/external image comparison
+
+![Two images with the same colon_aca label from different sources](research/dataset_audits/external_search_20261216/source_vs_crc_colon_aca.png)
+
+This pair was frozen before CRC inference. It illustrates appearance differences, not a
+causal explanation of the full transfer gap. The original model correctly classified this
+external example. [Selection, dimensions, hashes and stored predictions](research/dataset_audits/external_search_20261216/example_provenance.json).
 
 ## Scope and limitations
 

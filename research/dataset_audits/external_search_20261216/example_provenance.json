@@ -1,0 +1,47 @@
+{
+  "selection": "First row of the previously frozen seed42 visual comparison manifest; not selected by prediction",
+  "true_leaf": "colon_aca",
+  "raw_paths": {
+    "figure": "source_comparison_colon_aca.jpg",
+    "row": "1",
+    "local_path": "Lung and Colon Cancer/colon_aca/colon_aca_0913.jpg",
+    "external_path": "CRC-VAL-HE-7K/TUM/TUM-TCGA-IFFKSDVE.tif"
+  },
+  "dimensions": [
+    [
+      512,
+      512
+    ],
+    [
+      224,
+      224
+    ]
+  ],
+  "raw_sha256": {
+    "colon_aca_0913.jpg": "888abee0a2a44e14d519ee9793f0a1a0deaad62a7ed7bf3ff3d570cba0c17851",
+    "TUM-TCGA-IFFKSDVE.tif": "18e8c217b6fba359bbd6ade605264f7f6293710dab5d3f03ea358614716d8b52"
+  },
+  "external_previous_predictions": {
+    "original": {
+      "true_leaf": "colon_aca",
+      "native_predicted_leaf": "colon_aca",
+      "native_correct": "True",
+      "native_confidence": "0.994201123714447"
+    },
+    "stain_control": {
+      "true_leaf": "colon_aca",
+      "native_predicted_leaf": "lymph_mcl",
+      "native_correct": "False",
+      "native_confidence": "0.4663301706314087"
+    },
+    "stain": {
+      "true_leaf": "colon_aca",
+      "native_predicted_leaf": "lymph_mcl",
+      "native_correct": "False",
+      "native_confidence": "0.82856684923172"
+    }
+  },
+  "new_inference_started": false,
+  "no_recolouring_cropping_or_stain_normalization": true,
+  "not_a_causal_explanation": true
+}
