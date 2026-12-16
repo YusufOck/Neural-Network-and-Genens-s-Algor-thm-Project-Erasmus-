@@ -5,6 +5,15 @@
 **Institution:** National University of Science and Technology POLITEHNICA Bucharest<br>
 **Project type:** Educational image-classification research project
 
+**Current course submission (16 December):** the [English DOCX](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
+now focuses on source-data classification and controlled-corruption robustness, as requested
+for the course meeting. It contains 29 figures. The [Turkish study guide](docs/RAPOR_CALISMA_REHBERI_TR.md)
+follows every report section, table and figure. Run the offline [local demo](NNGA_Demo/README_TR.md)
+with `py -3.10 NNGA_Demo/demo.py`; model weights are required locally and excluded from Git.
+Prior external studies remain archived in the repository and the optional
+[examiner evidence folder](External_Test_Evidence/OPEN_FIRST_TR.md); they are outside the current report scope.
+Earlier PDF/ZIP submissions are historical and have not been regenerated.
+
 This repository contains a reproducible study of the Kaggle **Multi Cancer** image dataset. The
 system predicts one of **26 detailed dataset leaf classes** and then deterministically maps that
 prediction to one of the dataset's **eight parent groups**. The work includes a full dataset audit,
@@ -309,9 +318,10 @@ directories and Drive checkpoints must not be overwritten.
 - [Current Project Plan](PROJECT_PLAN.md)
 - [Research Evidence Index](research/README.md)
 - [Current complete English report (Word)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
-- [Current complete English report (43-page PDF)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf): includes all completed follow-ups, external-transfer limitations, empirical validation-curve checks and interpretation/questions for all 26 figures. This supersedes the earlier separate results companion.
+- [Archived prior-scope PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf): historical layout, not the current DOCX submission. No new PDF was requested or generated.
 - [Report contents and verification notes](docs/RESULTS_UPDATE.md)
-- [Turkish defense study guide](research/DEFENSE_GUIDE_TR.md)
+- [Current Turkish report study guide](docs/RAPOR_CALISMA_REHBERI_TR.md)
+- [Archived prior-scope defense notes](research/DEFENSE_GUIDE_TR.md)
 - [Meeting quick guide (Turkish, personal preparation)](docs/MEETING_QUICK_GUIDE_TR.md)
 - [Submission contents and demo requirements (English)](docs/SUBMISSION_README_EN.md)
 - [New external-cohort screening: oral/BACH, not yet evaluated](research/EXTERNAL_DATASET_CANDIDATES_20261216.md)

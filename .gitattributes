@@ -28,3 +28,4 @@ research/model_results/resnet18_external_crc7k_v1/logs/*.log binary
 *.md text eol=lf
 *.pdf binary
 *.png binary
+External_Test_Evidence/** binary

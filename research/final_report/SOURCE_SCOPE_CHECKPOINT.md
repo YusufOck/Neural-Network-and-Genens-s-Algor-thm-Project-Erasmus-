@@ -1,0 +1,36 @@
+# Approved course scope — 16 December 2026
+
+Current submission is the existing `deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx`,
+edited directly after an immutable backup. It contains 29 figures and 22 tables. External
+cohort sections, stain follow-up and their bibliography entries were removed from the
+main report per the student's reported professor instruction. Original research records
+are retained. The source corruption audit and matched generic-robustness experiment are
+expanded with parameters, degradation/recovery, confusion matrices and class recall.
+
+Personal study guide: `docs/RAPOR_CALISMA_REHBERI_TR.md`, approximately 9,100 words,
+19 report reading units and all 29 figures/tables. Physical page numbers are not claimed;
+native Word layout cannot be verified without a renderer in this environment. No GUI
+was used, and no new PDF, ZIP or PPTX was created. Older PDF/ZIP records are historical.
+
+Offline app: `NNGA_Demo/demo.py`, Python 3.10, original checkpoint SHA-256
+538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d.
+The student downloaded the actual weights into `NNGA_Demo/model/best_model.pth`.
+Twelve predictions match historical records on both CPU and local CUDA. Grad-CAM
+uses layer4.1.conv2 and prediction/true-class targets; local TF32 is disabled to match
+the T4 FP32 reference. Ten correct and two incorrect examples were selected deliberately;
+demo metrics are separate from stored 19,500-image test metrics. Arrow callbacks and
+image rendering were tested without opening a desktop window; the live window event
+loop was not tested. No model training or new full-cohort evaluation was performed.
+
+Optional examiner folder: `External_Test_Evidence/OPEN_FIRST_TR.md` explains all model
+identities and keeps all four lung protocols. Best observed native-26 result is the
+separate stain model/five-crop protocol (37.6266% accuracy, 691 images); not the original
+demo checkpoint. Example JPGs are archived review sheets with original-model predictions,
+not newly inferred stain panels or raw full-resolution image archives. CRC/BACH summaries
+are retained; no restricted-organ score substitutes for native-26 accuracy.
+
+Detailed local verification and recovery: `artifacts/report_scope_20261216/completion.json`.
+Immutable base: `artifacts/report_scope_20261216/report_before_scope_change.docx`.
+Builders: `scripts/finalize_source_report.py`, `scripts/build_report_study_guide.py`,
+`scripts/prepare_external_meeting_evidence.py`. The first refuses a mismatched base version.
+Do not regenerate the old submission ZIP or run the former PDF integration builder.

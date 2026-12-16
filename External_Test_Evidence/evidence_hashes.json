@@ -1,0 +1,54 @@
+{
+  "OPEN_FIRST_TR.md": {
+    "sha256": "f91a3e349f83233d0427426ea3d21b672c8b64b586a37f2d38b1ffa1a728df92",
+    "size": 2528
+  },
+  "example_images\\LungHist700_original_model_four_protocols.jpg": {
+    "sha256": "bd7b9281a2f2beb6f445fb51a77a90d343a0cf360981d58e64b8b1016b5b2972",
+    "size": 1302734
+  },
+  "example_images\\LungHist700_original_model_frozen_examples.jpg": {
+    "sha256": "3594f650d6e7dc617bc6c65947f4d45bad548bc3bd1d53e4966f897b04601eb2",
+    "size": 775656
+  },
+  "results\\bach_native26_summary.json": {
+    "sha256": "488e32bee54b2395cc0c72230706e581a6aff27c148ada0428a2d590d6eba0cc",
+    "size": 3697
+  },
+  "results\\best_lung_native26_confusion.png": {
+    "sha256": "946f83d3d675ade5f6632db472c7b969a4c9d6fe95722c5237faf9ea9042f4b4",
+    "size": 135298
+  },
+  "results\\best_lung_predictions_all691.csv": {
+    "sha256": "1857ca501a0abd59321e6fe503b20bd6672eadbe814b2c60a458aedc77eed30e",
+    "size": 851309
+  },
+  "results\\best_observed_native26.json": {
+    "sha256": "324d4f3d2e591262a16cb82d3d11b75cc4ba902c3bcc3b42d34e0f99a303cfe2",
+    "size": 612
+  },
+  "results\\crc_complete_summary.json": {
+    "sha256": "b96e0b6265de8b351fc00d437d1a1464bb0d0de4279ba37045731948185c74b6",
+    "size": 7161
+  },
+  "results\\lung_all_models_and_protocols.csv": {
+    "sha256": "f80595f173fe0c1b0b8c5256316b0a18e1b74bcd5c0fa7ec883ebde301c32bc1",
+    "size": 3407
+  },
+  "results\\lung_comparison_all_protocols.png": {
+    "sha256": "82b4b664ee50c7641256b20d202d1de1e106fbaf3ab38865ae4cfdf4b5364c65",
+    "size": 89609
+  },
+  "results\\resnet18_controlled_robustness_external_v1.json": {
+    "sha256": "af0ad662a4daa035aafbbcc4216d265f0193af037ff01fb02c520db5798acb15",
+    "size": 61766
+  },
+  "results\\resnet18_external_crc7k_v1.json": {
+    "sha256": "69af7d45f73e6812eb3b1a942c9ac47908da9478cc25156a0c02f887a8a1e263",
+    "size": 4276
+  },
+  "results\\resnet18_source_only_stain_lunghist_v1.json": {
+    "sha256": "7998766ceba9620229a3ee5a5e946832a7ec10f099061da03dfd08c287a0b1ce",
+    "size": 63038
+  }
+}

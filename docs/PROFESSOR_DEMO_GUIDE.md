@@ -1,5 +1,11 @@
 # Professor Demonstration Guide
 
+**Current meeting:** use the revised DOCX (29 figures) and offline
+[`NNGA_Demo/demo.py`](../NNGA_Demo/demo.py). Follow the
+[current Turkish reading guide](RAPOR_CALISMA_REHBERI_TR.md) for all sections and figures.
+The earlier PDF is archived, not the current report. External evidence is optional and
+separate: [open only if asked](../External_Test_Evidence/OPEN_FIRST_TR.md).
+
 This is a short navigation sequence for demonstrating the completed project directly from the
 repository and final report. A slide deck is intentionally deferred until the professor confirms
 whether a separate presentation is required.
@@ -69,25 +75,29 @@ Key conclusion:
 > it was better by one image, but exact paired McNemar p=1.0; therefore no statistically
 > distinguishable advantage was established.
 
-### 7. Explain robustness and independent-source transfer
+### 7. Explain controlled source-image robustness
 
-Use the current report's follow-up results and Appendix D. The matched generic-corruption
-model improved accuracy and macro-F1 over its control in all 16 internal conditions; for
-the 64-pixel condition, accuracy increased from 74.7949% to 94.6974%. This did not establish
-independent-source generalization. The separate source-only stain experiment improved
-LungHist700 transfer over its matched control but did not exceed the original model on CRC.
+Use Section 10 and Appendix D. Original-model accuracy fell from 99.6462% clean to
+67.5538% at 64-pixel resolution and 55.0051% under grayscale. The matched robustness
+experiment improved accuracy and macro-F1 over its control in all 16 conditions; the
+64-pixel control/robust accuracies were 74.7949% and 94.6974%. The source labels, split
+and 19,500-image denominator remain fixed. Explain the separate initialization and
+selection of the historical model versus matched control/robust pair.
 
-For CRC, distinguish the original model's native 26-output accuracy (20.5674%) from the
-conditional two-output diagnostic (81.9149%). The latter supplies the target organ and
-is not a replacement for the main task. Show all outcomes rather than selecting the best
-protocol. Acquisition/style differences are plausible contributors, not established causes.
+Show the new degradation plots, clean/corrupted matrices and per-class recall in Figures
+23–28. Two recovered examples and two remaining failures illustrate the full-cohort
+numbers. A strong average does not mean every class or image has recovered.
 
-Explain that patient IDs are unavailable in the source dataset and unknown visual relatives
-may remain. The benchmark is not clinical validation. The new
-[oral/BACH candidate screening](../research/EXTERNAL_DATASET_CANDIDATES_20261216.md)
-is future work; neither candidate has been evaluated here.
+Patient IDs are unavailable and unknown relatives may remain; the benchmark is not
+clinical validation. Outside-cohort studies are not part of this meeting's main report.
+If asked, open the optional evidence folder and state each model/protocol explicitly.
 
 ### 8. Optional live inference
+
+Recommended: `py -3.10 NNGA_Demo/demo.py`. This offline application recomputes 12
+selected cases, checks their recorded predictions, creates Grad-CAM maps and supports
+left/right keys. Its selected-sample metrics are distinct from the stored full-test metrics.
+The following Colab workflow is a legacy alternative, not required for this meeting.
 
 Open the [live demo notebook in Colab](https://colab.research.google.com/github/YusufOck/Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-/blob/main/notebooks/resnet18_live_demo_colab.ipynb).
 First show the frozen `37/37` replay result, then classify one chosen image and display its saved
@@ -96,8 +106,7 @@ See the complete [Live Inference Demonstration guide](LIVE_DEMO.md).
 
 ## Files to keep open before meeting
 
-1. [Current complete report: PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
-   and [editable Word file](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
+1. [Current Word report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
 2. [`README.md`](../README.md)
 3. [`docs/REPOSITORY_GUIDE.md`](REPOSITORY_GUIDE.md)
 4. [`research/final_report/figures/`](../research/final_report/figures/)
@@ -108,7 +117,8 @@ See the complete [Live Inference Demonstration guide](LIVE_DEMO.md).
 
 For personal preparation, see the [Turkish meeting quick guide](MEETING_QUICK_GUIDE_TR.md)
 and the [full Turkish defense guide](../research/DEFENSE_GUIDE_TR.md). Appendix D of the
-current PDF explains each of the 26 figures and likely examiner questions. The raw
+current DOCX explains the retained figures and likely examiner questions; the current
+Turkish guide covers all 29 figures. The raw
 validation loss increases at epochs 6, 10 and 12; there is no smoothing. Training uses
 augmentation/dropout and online measurements, while validation runs at the end of each
 epoch with fixed weights. These differences explain why the measurements are not directly

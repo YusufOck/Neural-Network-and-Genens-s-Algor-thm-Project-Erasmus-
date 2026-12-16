@@ -1,5 +1,10 @@
 # NNGA project submission
 
+**Archived package description:** this describes the earlier ZIP/PDF submission snapshot.
+The current approved course report is the revised source-only DOCX linked in the root
+README. No new PDF/ZIP has been generated. Use the root README and NNGA_Demo/README_TR.md
+for the current report and offline demonstration.
+
 **MEHMET YUSUF OCAK — ERASMUS**
 
 Neural Networks and Genetic Algorithms | 16 December 2026

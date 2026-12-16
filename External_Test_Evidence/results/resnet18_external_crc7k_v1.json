@@ -1,0 +1,135 @@
+{
+  "status": "resnet18_external_crc7k_v1_complete",
+  "experiment_type": "frozen_known_class_external_evaluation",
+  "does_not_train_or_select_a_model": true,
+  "model_state_unchanged": true,
+  "image_count": 1974,
+  "class_names": [
+    "all_benign",
+    "all_early",
+    "all_pre",
+    "all_pro",
+    "brain_glioma",
+    "brain_menin",
+    "brain_tumor",
+    "breast_benign",
+    "breast_malignant",
+    "cervix_dyk",
+    "cervix_koc",
+    "cervix_mep",
+    "cervix_pab",
+    "cervix_sfi",
+    "colon_aca",
+    "colon_bnt",
+    "kidney_normal",
+    "kidney_tumor",
+    "lung_aca",
+    "lung_bnt",
+    "lung_scc",
+    "lymph_cll",
+    "lymph_fl",
+    "lymph_mcl",
+    "oral_normal",
+    "oral_scc"
+  ],
+  "target_leaves": [
+    "colon_aca",
+    "colon_bnt"
+  ],
+  "leaf_counts": {
+    "colon_bnt": 741,
+    "colon_aca": 1233
+  },
+  "excluded_image_count": 5206,
+  "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+  "config_sha256": "47e97a500be5aaddc846bada5b71b9b07e33f423cdec72d918456749fca7a2e7",
+  "contract_sha256": "7799e4b354922e46611d2534abc56bfeeed99bd95e7eee4bc9810d125a0743f1",
+  "model_state_sha256": "36c2eb52c32f2146072fef9ea43ee41c593c7b960f97aea3c8e772347a20acf7",
+  "archive_sha256": "1bcb631804a7136dbea427bc83826f2b6b6f61939470d8aec4aede93bfaaf1af",
+  "native_26_way_metrics": {
+    "support": 1974,
+    "accuracy": 0.20567375886524822,
+    "macro_f1": 0.29384582987956026,
+    "balanced_accuracy": 0.1807940213625961,
+    "per_class": {
+      "colon_aca": {
+        "support": 1233,
+        "true_positive": 346,
+        "precision": 1.0,
+        "recall": 0.28061638280616386,
+        "f1": 0.4382520582647245
+      },
+      "colon_bnt": {
+        "support": 741,
+        "true_positive": 60,
+        "precision": 0.967741935483871,
+        "recall": 0.08097165991902834,
+        "f1": 0.149439601494396
+      }
+    }
+  },
+  "restricted_colon_2_way_metrics": {
+    "support": 1974,
+    "accuracy": 0.8191489361702128,
+    "macro_f1": 0.7788097840978748,
+    "balanced_accuracy": 0.759917058226701,
+    "per_class": {
+      "colon_aca": {
+        "support": 1233,
+        "true_positive": 1230,
+        "precision": 0.7765151515151515,
+        "recall": 0.9975669099756691,
+        "f1": 0.873269435569755
+      },
+      "colon_bnt": {
+        "support": 741,
+        "true_positive": 387,
+        "precision": 0.9923076923076923,
+        "recall": 0.5222672064777328,
+        "f1": 0.6843501326259946
+      }
+    }
+  },
+  "majority_class_baseline": {
+    "support": 1974,
+    "accuracy": 0.6246200607902735,
+    "macro_f1": 0.38447146866230125,
+    "balanced_accuracy": 0.5,
+    "per_class": {
+      "colon_aca": {
+        "support": 1233,
+        "true_positive": 1233,
+        "precision": 0.6246200607902735,
+        "recall": 1.0,
+        "f1": 0.7689429373246025
+      },
+      "colon_bnt": {
+        "support": 741,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "native_predictions_outside_colon_leaves": 1566,
+  "macro_average_scope": "The two supported ground-truth leaves; other24 leaves have no external ground-truth support.",
+  "review_selection_depends_on_prediction_outcome": false,
+  "seeded_review_paths": [
+    "CRC-VAL-HE-7K/TUM/TUM-TCGA-IFFKSDVE.tif",
+    "CRC-VAL-HE-7K/TUM/TUM-TCGA-FPAMLTAF.tif",
+    "CRC-VAL-HE-7K/TUM/TUM-TCGA-EANKCHDE.tif",
+    "CRC-VAL-HE-7K/TUM/TUM-TCGA-WANRLNWP.tif",
+    "CRC-VAL-HE-7K/NORM/NORM-TCGA-AWYHCRHN.tif",
+    "CRC-VAL-HE-7K/NORM/NORM-TCGA-DVFFLAIH.tif",
+    "CRC-VAL-HE-7K/NORM/NORM-TCGA-HMEIQITL.tif",
+    "CRC-VAL-HE-7K/NORM/NORM-TCGA-ICAGCHVP.tif"
+  ],
+  "limitations": [
+    "Normal colon mucosa is a narrower nonmalignant tissue subset, not every benign lesion or a healthy-patient label.",
+    "Acquisition, stain and field-of-view differences remain despite matching organ/modality/labels.",
+    "No patient-level IDs were validated; no patient-wise confidence interval is computed.",
+    "A two-supported-leaf external cohort cannot establish performance on all26 classes.",
+    "This additional external experiment was motivated by observed source-shift failures; retain all prior LungHist700 results and do not select checkpoints or preprocessing from these new scores."
+  ]
+}

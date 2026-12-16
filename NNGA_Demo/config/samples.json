@@ -1,0 +1,101 @@
+{
+  "selection": "Sorted historical test predictions; Python Random(42), 10 correct then 2 incorrect, shuffled before local replay",
+  "samples": [
+    {
+      "file": "images/01_cervix_pab_0201.jpg",
+      "source_path": "Cervical Cancer/cervix_pab/cervix_pab_0201.jpg",
+      "sha256": "2203129cddabb503d8d4d5b0ce9f282a95d2ea71489a7f765ef0497e4fcf6f5a",
+      "true_leaf": "cervix_pab",
+      "expected_predicted_leaf": "cervix_pab",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/02_brain_tumor_0582.jpg",
+      "source_path": "Brain Cancer/brain_tumor/brain_tumor_0582.jpg",
+      "sha256": "d04cf51d5329fb01f45c931a34f8ce7289bc096590a1eaa3f842221defac4ca5",
+      "true_leaf": "brain_tumor",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 0.9825305342674255
+    },
+    {
+      "file": "images/03_lymph_mcl_4402.jpg",
+      "source_path": "Lymphoma/lymph_mcl/lymph_mcl_4402.jpg",
+      "sha256": "ed49a314b060d598900d628b2ae09163936abcb431d18c0cd0f0e6a8a9dead35",
+      "true_leaf": "lymph_mcl",
+      "expected_predicted_leaf": "lymph_mcl",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/04_all_pro_4089.jpg",
+      "source_path": "ALL/all_pro/all_pro_4089.jpg",
+      "sha256": "933b6593fb959dfef04b7c4128907f06429766ebcb0a982a78e91028614a063c",
+      "true_leaf": "all_pro",
+      "expected_predicted_leaf": "all_pro",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/05_brain_glioma_2372.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_2372.jpg",
+      "sha256": "11110ec74ec7b68a7639742d58c9e3e9fca6d31cb860f7fc01ad9040c5464c04",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/06_oral_scc_0097.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_0097.jpg",
+      "sha256": "d53779647e8139a4b91dfea51ff964af6b50ab6d981cf73188d7e647548e54b6",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_normal",
+      "expected_confidence": 0.6811248660087585
+    },
+    {
+      "file": "images/07_cervix_dyk_3837.jpg",
+      "source_path": "Cervical Cancer/cervix_dyk/cervix_dyk_3837.jpg",
+      "sha256": "73189087423067872f258d2819c6cb54318c28508aae14ea1b48926896eaef75",
+      "true_leaf": "cervix_dyk",
+      "expected_predicted_leaf": "cervix_dyk",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/08_brain_menin_0041.jpg",
+      "source_path": "Brain Cancer/brain_menin/brain_menin_0041.jpg",
+      "sha256": "1bf8934da1c34b7bae33708198cf8eb0dc12389e1dba15604e0cb12681194fcb",
+      "true_leaf": "brain_menin",
+      "expected_predicted_leaf": "brain_tumor",
+      "expected_confidence": 0.5647530555725098
+    },
+    {
+      "file": "images/09_oral_scc_4500.jpg",
+      "source_path": "Oral Cancer/oral_scc/oral_scc_4500.jpg",
+      "sha256": "89fcd35462bb48cc3a06ec5bb260e324e6266a2d7a80ff6a8b7aec2ca92df36d",
+      "true_leaf": "oral_scc",
+      "expected_predicted_leaf": "oral_scc",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/10_cervix_koc_3605.jpg",
+      "source_path": "Cervical Cancer/cervix_koc/cervix_koc_3605.jpg",
+      "sha256": "bbe35417f2f3319f2e93656806d262b9e752a367132339edb722a906c902fc7a",
+      "true_leaf": "cervix_koc",
+      "expected_predicted_leaf": "cervix_koc",
+      "expected_confidence": 0.9999591112136841
+    },
+    {
+      "file": "images/11_all_early_0409.jpg",
+      "source_path": "ALL/all_early/all_early_0409.jpg",
+      "sha256": "8893c5593acedbae8e7e6a76190dc0d5f678d4884362e0096253721d32f7a1e3",
+      "true_leaf": "all_early",
+      "expected_predicted_leaf": "all_early",
+      "expected_confidence": 1.0
+    },
+    {
+      "file": "images/12_brain_glioma_4371.jpg",
+      "source_path": "Brain Cancer/brain_glioma/brain_glioma_4371.jpg",
+      "sha256": "ad93501b129f45f275a143209ade651e089fa80f9b522df4f5f7b6243f598587",
+      "true_leaf": "brain_glioma",
+      "expected_predicted_leaf": "brain_glioma",
+      "expected_confidence": 0.9952942728996277
+    }
+  ]
+}

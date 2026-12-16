@@ -1,0 +1,68 @@
+# NNGA yerel demo
+
+Bu klasör tek başına çalışır: repo, Colab, internet veya ImageNet ağırlığı indirmesi gerekmez.
+Python 3.10 ve listelenen paketler önceden kurulu olmalıdır. Bu bilgisayarda paketler zaten
+bulundu; demo modelin gerçek ağırlığıyla CPU ve GPU üzerinden doğrulandı.
+
+## Çalıştır
+
+VS Code'da bu klasörü aç, terminalde:
+
+```powershell
+py -3.10 demo.py
+```
+
+Proje kökünden çalıştırıyorsan `py -3.10 NNGA_Demo/demo.py` yaz.
+Sol/sağ ok önceki/sonraki görüntü; Esc kapatır. Ekrandaki butonlar da aynı işi yapar.
+Tahminler ve Grad-CAM açılışta hesaplanır, oklarla geçerken yeniden hesaplanmaz.
+GPU yoksa CPU seçilir. Gerekirse `py -3.10 demo.py --device cpu` kullan.
+İlk açılışta Python/PyTorch yüklemesi birkaç saniye sürebilir; terminalde 1/12–12/12 ilerler.
+
+Pencere açmadan hesaplama ve çizim kontrolü:
+
+```powershell
+py -3.10 demo.py --verify
+```
+
+Sonuç `output/verification.json`; çizilmiş doğru/yanlış örnekler `output/demo_preview.png`
+ve `output/demo_error_preview.png` içinde bulunur. Bu dosyalar, ana pencere çalıştırıldığında
+yeniden hesaplanan model çıktısının yerine kullanılmaz.
+
+## Gereken dosyalar
+
+- `model/best_model.pth`: orijinal last-block model; SHA-256
+  `538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d`.
+- `images/`: orijinal veri setinden 12 gerçek görüntü; her biri hash ile doğrulanır.
+- `config/samples.json`: gerçek etiketler, sabit seçim, eski tahmin/güven kayıtları.
+- `config/model_contract.json`: 26 sınıfın sırası ve ön işleme sözleşmesi.
+- `config/full_test_metrics.json`: daha önce ölçülen 19.500 görüntülük tam test sonucu.
+
+Klasörü başka bilgisayara taşırsan Python 3.10 ve `requirements.txt` paketlerini bir defa
+kurman gerekir: `py -3.10 -m pip install -r requirements.txt`. Paket kurulumu internet
+gerektirebilir; demo çalışırken internet gerekmez. Model ve görüntüler klasörün içindedir.
+Özgün veri setinin kaynak/lisans kayıtları ana projede bulunur; klinik kullanım amaçlanmaz.
+
+## Ekran nasıl okunur?
+
+Üstte gerçek görüntü, tahmin sınıfının Grad-CAM katmanı ve (yanlışsa) gerçek sınıfın
+Grad-CAM katmanı vardır. Harita modelin 224×224 girdi koordinatlarındadır. Orijinal
+görüntü paneli büyük kaynak görüntüyü gösterir; harita için RGB ve bilinear 224×224
+dönüşümü kullanılır. Isı haritası tümör maskesi veya tıbbi doğruluk kanıtı değildir.
+
+Altta gerçek/tahmin etiketleri, confidence, gerçek sınıf olasılığı, görüntü cross-entropy
+loss'u ve ilk üç sınıf gösterilir. Loss = gerçek etiket olasılığının negatif logaritması;
+F1 tek fotoğrafın skoru değildir. Çok yüksek confidence yanlış tahminde de görülebilir.
+
+12 görüntü özellikle 10 doğru–2 yanlış tarihsel tahminden seçildi. Bu nedenle %83,33 demo
+accuracy'si genel model başarısı değildir. Macro ölçümler bu seçilmiş örneklerde gerçek
+desteği olan sınıfları kapsar. İki yanlış örneğin etkisi farklı sınıflara dağıldığından
+balanced accuracy %85 olabilir. Tam test accuracy %99,6462, macro-F1 %99,6462 ve loss
+0,010893 ayrı kayıt panelidir; tam test bu demoda yeniden koşturulmaz.
+
+Model 26 seçeneğin tamamından tahmin yapar; gerçek etiket/organ modele verilmez.
+Gerçek etiket yalnız ölçüm ve (yanlış örnekte) ayrı açıklama haritası içindir.
+Model ağırlıkları güncellenmez. T4 referansıyla sayısal tutarlılık için yerel GPU'da TF32
+kapalıdır. Eski tahmin veya confidence toleransı uyuşmazsa uygulama hata verir.
+
+Bu bilgisayarda penceresiz gerçek hesaplama/çizim doğrulandı. Kullanıcı talebi gereği
+masaüstü penceresi açılıp klavye etkileşimi otomasyonla denenmedi.

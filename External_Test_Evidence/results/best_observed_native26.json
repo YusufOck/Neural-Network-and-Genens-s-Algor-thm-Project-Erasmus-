@@ -1,0 +1,13 @@
+{
+  "dataset": "LungHist700",
+  "model": "stain",
+  "protocol": "five_crop_768_mean_logits",
+  "support": 691,
+  "accuracy": 0.37626628075253254,
+  "macro_f1": 0.4169801024549628,
+  "balanced_accuracy": 0.34803507750527624,
+  "source": "resnet18_source_only_stain_lunghist_v1/summary.json",
+  "not_a_newly_validated_selected_protocol": true,
+  "checkpoint_sha256": "900ba8305e0583c6ca200e9946bda45d0ae659ef46d6a8e72a763625f396157e",
+  "interpretation": "Best observed unrestricted lung protocol among recorded variants, not general external accuracy or a replacement for the original demo model."
+}
