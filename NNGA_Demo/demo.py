@@ -13,6 +13,7 @@ import csv
 from functools import lru_cache
 
 BASE = Path(__file__).resolve().parent
+DEFAULT_MODEL = 'robust'
 
 
 def load_json(path):
@@ -21,6 +22,35 @@ def load_json(path):
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def model_profile(model_id):
+    registry=load_json(BASE/'config/model_profiles.json')
+    if model_id not in registry['models']:
+        raise ValueError(f'Unknown model: {model_id}')
+    return registry['models'][model_id]
+
+
+def recorded_metrics(model_id):
+    profile=model_profile(model_id)
+    path=BASE/profile['metrics_file']
+    if sha(path)!=profile['metrics_sha256']:
+        raise ValueError(f'Recorded metrics hash mismatch: {model_id}')
+    return load_json(path)
+
+
+def verified_weight(model_id):
+    profile=model_profile(model_id)
+    path=BASE/profile['weights_file']
+    if not path.is_file():
+        raise FileNotFoundError(
+            f'{profile["label"]} checkpoint is missing.\n'
+            f'Download from Drive: {profile["drive_path"]}\n'
+            f'Save as: {path}\n'
+            'See NNGA_Demo/README.md. Original-only startup: py -3.10 demo.py --model original')
+    if sha(path)!=profile['checkpoint_sha256']:
+        raise ValueError(f'Wrong checkpoint SHA-256 for {profile["label"]}; check the selected model and filename.')
+    return path
 
 
 def metrics(rows, classes):
@@ -101,23 +131,25 @@ def select_samples(args):
             'samples':rows,'strict_replay':False}
 
 
-def compute(device,manifest=None):
+def compute(device,manifest=None,model_id=DEFAULT_MODEL):
     import numpy as np
     import torch
     from torch import nn
     from torchvision import models, transforms
     from PIL import Image
     contract=load_json(BASE/'config/model_contract.json')
+    profile=model_profile(model_id)
     if manifest is None:manifest=load_json(BASE/'config/samples.json')
-    weight=BASE/'model/best_model.pth'
-    if not weight.is_file():
-        raise FileNotFoundError('Put the original best_model.pth in NNGA_Demo/model/. See README_TR.md.')
-    if sha(weight)!=contract['checkpoint_sha256']:raise ValueError('Wrong checkpoint SHA-256; original last-block weights required.')
+    weight=verified_weight(model_id)
+    recorded_metrics(model_id)
     torch.set_num_threads(min(4,torch.get_num_threads()))
     # T4 reference does not use TF32; preserve FP32 precision on newer local GPUs.
     torch.backends.cuda.matmul.allow_tf32=False
     torch.backends.cudnn.allow_tf32=False
     checkpoint=torch.load(weight,map_location='cpu',weights_only=True)
+    if profile.get('training_contract_sha256'):
+        assert checkpoint.get('training_contract_sha256')==profile['training_contract_sha256'],'Training contract mismatch'
+        assert checkpoint.get('epoch')==profile['selected_epoch'],'Selected epoch mismatch'
     classes=contract['class_names']
     assert checkpoint['class_names']==classes and len(classes)==26
     for key in ('model','target_level','image_size','normalization'):
@@ -157,7 +189,8 @@ def compute(device,manifest=None):
             if truth is not None and pred!=truth:
                 logits[0,truth].backward();true_cam=cam()
             confidence=float(probability[pred].item())
-            expected=entry.get('expected_predicted_leaf')
+            # Existing frozen expectations belong only to the original checkpoint.
+            expected=entry.get('expected_predicted_leaf') if model_id=='original' else None
             reproduced=(classes[pred]==expected and abs(confidence-entry['expected_confidence'])<=contract['confidence_absolute_tolerance']) if expected else None
             if manifest.get('strict_replay',True) and reproduced is False:
                 raise ValueError(f'Frozen replay failed for {image.name}: actual={classes[pred]} {confidence:.9f}, expected={expected} {entry["expected_confidence"]:.9f}')
@@ -171,11 +204,13 @@ def compute(device,manifest=None):
     finally:handle.remove()
     scores=metrics(rows,classes)
     result={'status':'local_demo_verified','checkpoint_sha256':sha(weight),'device':device,
+            'model_id':model_id,'model_label':profile['label'],'input_manifest':manifest,
             'seconds':time.monotonic()-started,'reproduced':sum(r['prediction_reproduced'] is True for r in rows),
             'sample_selection':manifest['selection'],'metrics':scores,'predictions':rows,
             'note':'Selected demonstration images; these metrics are not a new full-test or independent-source performance estimate.'}
     output=BASE/'output';output.mkdir(exist_ok=True)
     (output/'verification.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
+    (output/f'verification_{model_id}.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     return result,panels,classes
 
 
@@ -216,7 +251,7 @@ def show(result,panels,classes,verify=False):
     from matplotlib.widgets import Button
     import numpy as np
     from PIL import Image
-    rows=result['predictions'];scores=result['metrics'];full=load_json(BASE/'config/full_test_metrics.json')
+    rows=result['predictions'];scores=result['metrics'];full=recorded_metrics(result['model_id'])
     plt.rcParams.update({'font.size':10})
     fig=plt.figure(figsize=(15,8.5),facecolor='white')
     grid=fig.add_gridspec(2,3,height_ratios=[1.15,1],left=.04,right=.98,top=.9,bottom=.12,wspace=.18,hspace=.25)
@@ -236,7 +271,7 @@ def show(result,panels,classes,verify=False):
         else:
             axes[2].imshow(panel['predicted_cam'],cmap='jet',vmin=0,vmax=1);axes[2].set_title('Raw predicted-class heatmap\nCoarse layer4.1.conv2 localization')
         status='UNKNOWN TRUTH' if r['correct'] is None else 'CORRECT' if r['correct'] else 'INCORRECT'
-        fig.suptitle(f'NNGA | Mehmet Yusuf Ocak - Erasmus | {index+1}/{len(rows)} | '+status,
+        fig.suptitle(f'NNGA | {result["model_label"]} | {index+1}/{len(rows)} | '+status,
                      fontsize=17,color='#555555' if r['correct'] is None else '#177245' if r['correct'] else '#b22222')
         def percent(value):return 'N/A' if value is None else f'{value:.2%}'
         def number(value):return 'N/A' if value is None else f'{value:.6f}'
@@ -248,9 +283,9 @@ def show(result,panels,classes,verify=False):
               f'Accuracy {percent(scores["accuracy"])} | Macro-F1 {percent(scores["macro_f1"])} | Balanced acc. {percent(scores["balanced_accuracy"])}',
               f'Macro precision {percent(scores["macro_precision"])} | Macro recall {percent(scores["macro_recall"])} | Mean loss {number(scores["mean_loss"])}',
               'Macro averages: truth-supported classes among the currently loaded labelled images.','',
-              'RECORDED FULL TEST (19,500 images; original last-block model)',
+              f'RECORDED CLEAN FULL TEST (19,500 images; {result["model_label"]})',
               f'Accuracy {full["leaf_metrics"]["accuracy"]:.4%} | Macro-F1 {full["leaf_metrics"]["macro_f1"]:.4%} | Balanced acc. {full["leaf_metrics"]["balanced_accuracy"]:.4%}',
-              f'Test loss {full["loss"]:.6f} | Parent accuracy {full["parent_metrics"]["accuracy"]:.4%}',
+              f'Test loss {number(full.get("loss"))} | Parent accuracy {full["parent_metrics"]["accuracy"]:.4%}',
               'Full-test evidence is stored; only the loaded demonstration images are recomputed.',
               'Grad-CAM shows score influence, not a medically verified tumor boundary.']
         info.clear();info.axis('off');info.text(0,1,'\n'.join(text),va='top',fontsize=9.6,linespacing=1.5)
@@ -283,41 +318,64 @@ def show(result,panels,classes,verify=False):
     fig.text(.45,.085,'Left / Right: navigate     O: select images     Esc: exit',ha='center',fontsize=10)
     progress=fig.text(.45,.065,'',ha='center',fontsize=9,color='#245b87')
     manager=plt.get_current_fig_manager()
-    from tkinter import filedialog, messagebox
+    from tkinter import filedialog, messagebox, ttk
     import argparse as _argparse
     import queue
     import threading
     completed=queue.Queue()
+    profiles=load_json(BASE/'config/model_profiles.json')['models']
+    labels={p['label']:key for key,p in profiles.items()}
+    selector=ttk.Combobox(manager.canvas.get_tk_widget(),state='readonly',values=list(labels))
+    selector.set(result['model_label'])
+    selector.place(relx=.79,rely=.935,relwidth=.20,relheight=.04)
+
+    def submit(manifest,model_id,preserve_index=False):
+        if state['busy']:return
+        state['busy']=True
+        state['target_index']=state['index'] if preserve_index else 0
+        for button in (prev,nxt,choose):button.set_active(False)
+        selector.configure(state='disabled')
+        progress.set_text(f'Computing {profiles[model_id]["label"]}: {len(manifest["samples"])} images...')
+        fig.canvas.draw_idle()
+        def worker():
+            try:completed.put(('ok',compute(result['device'],manifest,model_id=model_id)))
+            except Exception as exc:completed.put(('error',str(exc)))
+        threading.Thread(target=worker,daemon=True).start()
+        timer.start()
+
     def pick(_event):
         if state['busy']:return
         paths=filedialog.askopenfilenames(parent=manager.window,initialdir=str(BASE/'bank'),
             title='Select images - hold Ctrl to select multiple files',
             filetypes=[('Images','*.jpg *.jpeg *.png *.tif *.tiff *.bmp'),('All files','*.*')])
         if not paths:return  # Cancel keeps the current images and metrics unchanged.
-        state['busy']=True
-        for button in (prev,nxt,choose):button.set_active(False)
-        progress.set_text(f'Computing predictions and Grad-CAM for {len(paths)} images...')
-        fig.canvas.draw_idle()
-        def worker():
-            try:
-                args=_argparse.Namespace(bank_class=None,all_bank=False,images=list(paths),true_labels=None,count=3)
-                completed.put(('ok',compute(result['device'],select_samples(args))))
-            except Exception as exc:completed.put(('error',str(exc)))
-        threading.Thread(target=worker,daemon=True).start()
-        timer.start()
+        try:
+            args=_argparse.Namespace(bank_class=None,all_bank=False,images=list(paths),true_labels=None,count=3)
+            submit(select_samples(args),result['model_id'])
+        except Exception as exc:messagebox.showerror('Could not load images',str(exc),parent=manager.window)
+
+    def switch_model(_event):
+        requested=labels[selector.get()]
+        if requested!=result['model_id']:submit(result['input_manifest'],requested,preserve_index=True)
+
+    selector.bind('<<ComboboxSelected>>',switch_model)
     def poll():
-        nonlocal result,panels,classes,rows,scores
+        nonlocal result,panels,classes,rows,scores,full
         if state['closed']:return False
         try:kind,payload=completed.get_nowait()
         except queue.Empty:return True
         timer.stop();state['busy']=False
         for button in (prev,nxt,choose):button.set_active(True)
+        selector.configure(state='readonly')
         if kind=='error':
+            selector.set(result['model_label'])
             progress.set_text('Loading failed; previous images were preserved.')
             messagebox.showerror('Could not load images',payload,parent=manager.window)
         else:
             result,panels,classes=payload;rows=result['predictions'];scores=result['metrics']
-            draw(0)
+            full=recorded_metrics(result['model_id'])
+            selector.set(result['model_label'])
+            draw(min(state['target_index'],len(rows)-1))
             progress.set_text(f'Loaded {len(rows)} images; labelled: {scores["support"]}.')
         fig.canvas.draw_idle()
         return True
@@ -335,6 +393,7 @@ def show(result,panels,classes,verify=False):
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--verify',action='store_true')
     parser.add_argument('--device',choices=['auto','cpu','cuda'],default='auto')
+    parser.add_argument('--model',choices=['robust','original'],default=DEFAULT_MODEL)
     group=parser.add_mutually_exclusive_group();group.add_argument('--images',nargs='+')
     group.add_argument('--class',dest='bank_class');group.add_argument('--all-bank',action='store_true')
     parser.add_argument('--count',type=int,default=3);parser.add_argument('--list-classes',action='store_true')
@@ -344,9 +403,9 @@ def main():
         print('\n'.join(load_json(BASE/'config/model_contract.json')['class_names']));return
     if args.true_labels and not args.images:parser.error('--true-labels requires --images')
     manifest=select_samples(args)
-    result,panels,classes=compute(args.device,manifest)
+    result,panels,classes=compute(args.device,manifest,model_id=args.model)
     show(result,panels,classes,args.verify)
-    print('Verified replay:',result['reproduced'],'/',len(result['predictions']))
+    print('Model:',result['model_label'],'| Original-reference matches:',result['reproduced'],'/',len(result['predictions']))
 
 
 if __name__=='__main__':

@@ -1,0 +1,48 @@
+{
+  "model_id": "robust",
+  "checkpoint_sha256": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361",
+  "class_names": [
+    "all_benign",
+    "all_early",
+    "all_pre",
+    "all_pro",
+    "brain_glioma",
+    "brain_menin",
+    "brain_tumor",
+    "breast_benign",
+    "breast_malignant",
+    "cervix_dyk",
+    "cervix_koc",
+    "cervix_mep",
+    "cervix_pab",
+    "cervix_sfi",
+    "colon_aca",
+    "colon_bnt",
+    "kidney_normal",
+    "kidney_tumor",
+    "lung_aca",
+    "lung_bnt",
+    "lung_scc",
+    "lymph_cll",
+    "lymph_fl",
+    "lymph_mcl",
+    "oral_normal",
+    "oral_scc"
+  ],
+  "image_count": 19500,
+  "selected_epoch": 12,
+  "loss": null,
+  "loss_note": "Full-test cross-entropy was not retained in the compact clean comparison evidence.",
+  "leaf_metrics": {
+    "accuracy": 0.9952820512820513,
+    "macro_f1": 0.9952873818897765,
+    "balanced_accuracy": 0.9952820512820514
+  },
+  "parent_metrics": {
+    "accuracy": 0.999948717948718,
+    "macro_f1": 0.9999166666574074,
+    "balanced_accuracy": 0.9999166666666667
+  },
+  "source_metrics": "research\\model_results\\resnet18_controlled_robustness_internal_v1\\robust\\variants\\clean\\metrics.json",
+  "source_metrics_sha256": "4a3c243042744a6880f0e3addee7d3f8f0e56b6912c7f9df56ab46e68bf3ae25"
+}

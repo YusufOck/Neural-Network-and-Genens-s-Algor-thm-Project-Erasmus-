@@ -1,5 +1,12 @@
 # NNGA yerel demo
 
+**Güncel model seçimi:** Varsayılan **Robust ResNet18**. Sağ alttaki listeden
+**Original ResNet18** seçilebilir. Aynı görüntüler korunur; tahmin, Grad-CAM ve metrikler
+seçilen modelle yeniden hesaplanır. Orijinal dosya `model/best_model.pth`, robust dosya
+`model/best_model_robust.pth` olmalıdır. Robust Drive yolu:
+`MyDrive/NNGA_OUTPUTS/resnet18_controlled_robustness_training_v1/robust/best_model.pth`.
+Orijinal modeli doğrudan açmak için: `py -3.10 demo.py --model original`.
+
 Arayüz İngilizcedir: `Select images...`, `Previous`, `Next`. Tek etiketli görüntüde
 veya tek hücreli seçimde confusion matrix yerine `Selection summary` gösterilir.
 Çok sınıflı seçimlerde matris korunur; koyu hücrelerde sayılar beyazdır. Windows'un

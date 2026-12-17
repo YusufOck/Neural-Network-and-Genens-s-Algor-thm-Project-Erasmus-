@@ -32,13 +32,14 @@ grayscale accuracy rose from 65.5282% to 84.5487%.
 
 Open NNGA_Demo/Demo_Ac.vbs on the prepared Windows computer, or run
 `py -3.10 demo.py` from NNGA_Demo. See the [English demo instructions](../NNGA_Demo/README.md).
-The application recomputes 26-class predictions and Grad-CAM locally. It uses the original
-last-block checkpoint, not the separate robustness checkpoint. The default 12 examples
-were deliberately selected as ten correct and two incorrect cases. Selection metrics are
+The application recomputes 26-class predictions and Grad-CAM locally. Its model dropdown
+defaults to Robust ResNet18 and also offers the original last-block checkpoint. The default
+12 examples were selected as ten correct and two incorrect original-model cases; robust
+predictions can differ. Selection metrics are
 separate from stored full-test metrics. The bank contains five test images per leaf.
 
-The checkpoint is present in the local demo folder and must accompany a copied installation.
-Large weights and the full dataset are not distributed through Git. Expected checkpoint SHA-256:
+Both checkpoints must accompany a copied installation; see the English demo guide for filenames
+and hashes. Large weights and the full dataset are not distributed through Git. Original SHA-256:
 `538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d`.
 
 DOCX structure, image payloads, internal navigation and the corruption table were checked.

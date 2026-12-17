@@ -15,6 +15,7 @@ Suggested order:
 7. Launch the [offline demo](../NNGA_Demo/README.md); select test images from its bank.
 
 The examiner guide links each step to source code, notebook, JSON/CSV results and images.
-No new training is required for the meeting. The demo uses the original last-block model;
-the robust checkpoint is a distinct experiment. Current-selection metrics are not a full-test
+No new training is required for the meeting. The demo defaults to Robust ResNet18; the model
+dropdown also offers Original ResNet18 on the same images, with matching full-test metrics.
+Current-selection metrics are not a full-test
 estimate. A separate slide deck is not required for the report-led presentation.

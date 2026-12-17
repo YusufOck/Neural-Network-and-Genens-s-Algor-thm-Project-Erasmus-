@@ -52,6 +52,7 @@ The desktop application brings the main outputs together:
 - Original image and predicted class, alongside the known label when available.
 - Prediction confidence, top-three class probabilities and image loss.
 - Grad-CAM maps showing regions influencing the predicted class score.
+- A model dropdown: **Robust ResNet18 by default**, with Original ResNet18 for same-image comparison.
 - Accuracy, macro-F1, precision and recall for the loaded labelled selection.
 - A confusion matrix for selections involving multiple classes.
 - Separate recorded metrics from the complete 19,500-image test evaluation.
@@ -82,14 +83,17 @@ cd Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-
 py -3.10 -m pip install -r NNGA_Demo/requirements.txt
 ```
 
-Place the trained checkpoint at:
+Place the trained checkpoints at:
 
 ```text
 NNGA_Demo/model/best_model.pth
+NNGA_Demo/model/best_model_robust.pth
 ```
 
-The original Drive location is
-`MyDrive/NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth`.
+The original Drive location is `MyDrive/NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth`.
+For the default robust model, download
+`MyDrive/NNGA_OUTPUTS/resnet18_controlled_robustness_training_v1/robust/best_model.pth`
+and save it locally as `best_model_robust.pth`.
 Weights are supplied separately from Git; the application checks the expected SHA-256.
 Then launch:
 
@@ -105,7 +109,9 @@ py -3.10 NNGA_Demo/demo.py --images "NNGA_Demo/bank/brain_glioma/01.jpg"
 ```
 
 The bank contains **five test images per class, 130 in total**. The default twelve-image
-illustration includes ten correct and two incorrect predictions. Folder selection chooses
+illustration was selected as ten correct and two incorrect original-model predictions;
+robust predictions can differ. Switching the model preserves the input images and recomputes
+predictions, Grad-CAM and metrics. Folder selection chooses
 input files; the network still predicts across all 26 outputs. Selection metrics describe
 the currently loaded labelled images, while the full-test panel shows the recorded benchmark.
 
@@ -253,7 +259,7 @@ NNGA/
 │   ├── README.md               English demo instructions
 │   ├── bank/                   Five test images per class
 │   ├── config/                 Model, sample and metric contracts
-│   └── model/                  Place best_model.pth here; weights supplied separately
+│   └── model/                  Original and robust checkpoints, supplied separately
 ├── src/                        Training, evaluation, search, split and audit code
 ├── notebooks/                  Colab experiment entrypoints
 ├── config/                     Taxonomy and frozen experiment settings

@@ -1,0 +1,24 @@
+{
+  "default_model": "robust",
+  "models": {
+    "robust": {
+      "label": "Robust ResNet18",
+      "weights_file": "model/best_model_robust.pth",
+      "checkpoint_sha256": "0beef4125d88e04c25ee02e9266d1fe34a67b56f0145f930c94ecdf07e9f6361",
+      "selected_epoch": 12,
+      "training_contract_sha256": "24ee1785a6954f05293d3bbe952d1f4e12168557f24771fafccbf5d56cab2b23",
+      "drive_path": "MyDrive/NNGA_OUTPUTS/resnet18_controlled_robustness_training_v1/robust/best_model.pth",
+      "metrics_file": "config/robust_full_test_metrics.json",
+      "metrics_sha256": "94d54bb3d77f8b1d5b309b89c136d70a34fa4ba5224bcb19282bf3ad00b4f2b3"
+    },
+    "original": {
+      "label": "Original ResNet18",
+      "weights_file": "model/best_model.pth",
+      "checkpoint_sha256": "538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d",
+      "selected_epoch": 11,
+      "drive_path": "MyDrive/NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth",
+      "metrics_file": "config/full_test_metrics.json",
+      "metrics_sha256": "feaa9ef88cef2e51f5acf79d281af9f12b9ef0f47f72f3977bc0c1bf51153674"
+    }
+  }
+}

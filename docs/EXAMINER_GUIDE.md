@@ -63,6 +63,11 @@ examples explain outcomes; full-cohort records establish the scores. The follow-
 
 ## Source code and notebooks
 
+The desktop demo now defaults to **Robust ResNet18** and offers **Original ResNet18** in its
+model dropdown. Switching recomputes the same selected images, Grad-CAM and metrics. The
+recorded full-test panel is model-specific; the original benchmark score is not reused as
+the robust model's score. See [checkpoint download and setup](../NNGA_Demo/README.md).
+
 | Experiment | Python implementation | Colab notebook |
 |---|---|---|
 | Frozen-head baseline | [train.py](../src/train.py) | [Baseline](../notebooks/resnet18_26leaf_baseline_colab.ipynb) |
