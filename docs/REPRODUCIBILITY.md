@@ -18,6 +18,10 @@ the local Python version.
 Download the Kaggle Multi Cancer archive separately. The dataset is excluded from Git because it
 is approximately 8.6 GiB.
 
+Source: [Multi Cancer Dataset on Kaggle](https://www.kaggle.com/datasets/obulisainaren/multi-cancer).
+The recorded archive is approximately 8.62 GiB. Dataset access may require a Kaggle account.
+Neither the full source data nor the project checkpoints are downloaded by `git clone`.
+
 Expected local structure:
 
 ```text
@@ -46,6 +50,7 @@ Expected accepted-image total: 130,000 after excluding two `*.bak.jpg` files.
 ## Run automated tests
 
 ```powershell
+py -3.10 -m pip install pytest
 py -3.10 -m pytest -q
 ```
 
@@ -145,6 +150,7 @@ excluded from Git. Compact verified metrics, figures, and audit summaries are tr
 ## Live inference demonstration
 
 For the current offline meeting workflow, use the [English local demo instructions](../NNGA_Demo/README.md).
+The report-aligned command is `py -3.10 NNGA_Demo/demo.py --model original` from the repository root.
 The prepared Windows installation runs without Colab; a fresh clone requires the checkpoint
 separately. The following Colab workflow remains an optional recorded replay method.
 

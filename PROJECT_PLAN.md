@@ -1,5 +1,11 @@
 # Completion and delivery status
 
+**Current report scope (17 December):** dataset/split audit, baseline classification,
+error analysis, Grad-CAM and GA/random evaluation. Additional robustness/external records
+are retained as historical investigations, outside the current report. Use the
+[main repository README](README.md) for current run instructions.
+
+
 **Mehmet Yusuf Ocak — Erasmus. Updated 17 December 2026.**
 
 ## Completed course-report work
@@ -10,7 +16,6 @@
 - Test metrics, class-wise reports, histories, confusion matrices and error/calibration audit.
 - Frozen-sample Grad-CAM and local offline image-picker demonstration.
 - Equal-budget GA/random proxy search, full confirmation and shared-test comparison.
-- Controlled source-image corruption audit and matched robustness training/comparison.
 - Final English report, examiner guide, source/evidence map and English demo instructions.
 - Obsolete report drafts and delivery archives removed from the current tree.
 

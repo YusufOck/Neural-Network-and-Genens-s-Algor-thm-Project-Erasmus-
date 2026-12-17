@@ -1,5 +1,11 @@
 # Model Evaluation and Graphics Catalogue
 
+**Current report scope (17 December):** dataset/split audit, baseline classification,
+error analysis, Grad-CAM and GA/random evaluation. Additional robustness/external records
+are retained as historical investigations, outside the current report. Use the
+[main repository README](../README.md) for current run instructions.
+
+
 This catalogue answers two questions: which measurements exist for each model, and where the
 professor-facing evidence is stored.
 
@@ -102,9 +108,9 @@ Shared-test evidence is in
 The professor-facing summary is
 [GA shared-test comparison](../research/final_report/figures/20_ga_shared_test.png).
 
-## Controlled-corruption and matched robustness figures
+## Historical robustness figures — outside the final report
 
-Report figures 23–28 are stored in [source_scope_figures](../research/final_report/source_scope_figures/):
+The earlier report's figures 23–28 are retained in [source_scope_figures](../research/final_report/source_scope_figures/):
 
 - [All 16 conditions: accuracy and macro-F1](../research/final_report/source_scope_figures/23_degradation_and_recovery.png)
 - [Original clean confusion](../research/final_report/source_scope_figures/24_clean_confusion.png)
@@ -116,7 +122,8 @@ Report figures 23–28 are stored in [source_scope_figures](../research/final_re
 The [complete comparison CSV](../research/model_results/resnet18_controlled_robustness_internal_v1/comparison_metrics.csv)
 contains every condition. [Training records](../research/model_results/resnet18_controlled_robustness_training_v1/)
 include both arms and their validation selection. The original model and the matched control/robust
-pair are different checkpoints. Figure 29 is a raw-history zoom, not another experiment.
+pair are different checkpoints. The earlier raw-history Figure 29 is retained as Figure 21
+in the final report; it is a learning-curve zoom, not another experiment.
 
 ## Overall coverage
 

@@ -2,6 +2,11 @@
 
 **Mehmet Yusuf Ocak — Erasmus, Neural Networks and Genetic Algorithms**
 
+**Final-report workflow:** from the repository root, run
+`py -3.10 NNGA_Demo/demo.py --model original`. This selects the model evaluated in the
+submitted report. The optional Robust profile and no-argument Robust default remain available
+from earlier experiments; those experiments are outside the final report scope.
+
 This application offers **Robust ResNet18 (default)** and **Original ResNet18** locally. It recomputes
 26-class predictions and Grad-CAM; no training or Google Colab connection is needed.
 The interface is in English. Native file-dialog buttons follow the operating-system language.

@@ -1,5 +1,11 @@
 # Experiments and Results
 
+**Current report scope (17 December):** dataset/split audit, baseline classification,
+error analysis, Grad-CAM and GA/random evaluation. Additional robustness/external records
+are retained as historical investigations, outside the current report. Use the
+[main repository README](../README.md) for current run instructions.
+
+
 ## Shared evaluation contract
 
 All reportable classifiers used the fixed known-family-grouped split:
@@ -174,7 +180,7 @@ modality and data source, and the dataset was already augmented. The practical s
 known exact and reviewed relations, but unknown near relatives may remain. Results therefore
 demonstrate strong performance on this controlled dataset benchmark, not clinical generalization.
 
-## Controlled robustness training: completed and verified
+## Historical robustness follow-up — outside the final report
 
 After the completed internal corruption and external source audits, a matched augmentation
 ablation was prepared. Control and robust ResNet18 arms start from the same head-only epoch-9

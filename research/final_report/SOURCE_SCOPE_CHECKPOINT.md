@@ -1,5 +1,21 @@
 # Approved course scope — 16 December 2026
 
+## Superseding final course scope — 17 December 2026
+
+Following the user's reported professor feedback and explicit authorization, the latest
+student-designed Updated.docx now excludes external-dataset and controlled-corruption/robustness
+experiments. There are 21 numbered figures, 14 numbered data tables and 18 references.
+Discussion/Conclusion are sections 10/11; the raw learning-curve figure is now 21.
+Backup/recovery: `artifacts/report_professor_scope_20261217/` and
+`scripts/remove_report_robustness_scope.py`. Cover, styles, section page settings, retained
+image bytes and header/footer structures were checked against the latest designed backup.
+The student exported `Updatedlast.pdf`; its 40 pages pass the reduced-scope text checks.
+That export is published under the standard `Updated.pdf` name; the previous PDF is backed
+up locally rather than left as the public current report. English README/review indexes now
+describe the reduced report and provide dataset, model, directory and run instructions.
+The report-aligned demo command uses `--model original`. Existing app profiles, weights and
+all historical experiment evidence remain unchanged. The older records below are historical.
+
 ## Final delivery polish — later 16 December
 
 The same Updated.docx is now polished from an immutable backup in

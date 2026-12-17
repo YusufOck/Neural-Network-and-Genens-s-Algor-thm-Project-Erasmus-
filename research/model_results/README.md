@@ -1,5 +1,11 @@
 # Recorded model results
 
+**Current report scope (17 December):** dataset/split audit, baseline classification,
+error analysis, Grad-CAM and GA/random evaluation. Additional robustness/external records
+are retained as historical investigations, outside the current report. Use the
+[main repository README](../../README.md) for current run instructions.
+
+
 Start with the [English examiner guide](../../docs/EXAMINER_GUIDE.md) or
 [final report](../../deliverables/README.md). These folders contain compact, verified experiment
 evidence: metrics, histories, confusion matrices, image sheets and provenance.

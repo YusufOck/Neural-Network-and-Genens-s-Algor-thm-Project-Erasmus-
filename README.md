@@ -6,8 +6,8 @@ Neural Networks and Genetic Algorithms<br>
 National University of Science and Technology POLITEHNICA Bucharest
 
 An end-to-end image-classification project that combines **26-class prediction**, an
-**interactive desktop demo**, **Grad-CAM visual explanations**, **genetic-algorithm
-hyperparameter search** and **robustness training**. The complete workflow connects dataset
+**interactive desktop demo**, **Grad-CAM visual explanations** and **genetic-algorithm
+hyperparameter search**. The complete workflow connects dataset
 preparation, reproducible training, numerical evaluation and visual demonstration.
 
 | Project highlight | Recorded result |
@@ -15,8 +15,6 @@ preparation, reproducible training, numerical evaluation and visual demonstratio
 | Dataset | **130,000 images · 26 leaf classes · 8 parent groups** |
 | Last-block ResNet18 test accuracy | **99.6462%** |
 | Last-block ResNet18 test macro-F1 | **99.6462%** |
-| Matched robustness comparison | **Higher accuracy and macro-F1 in all 16 conditions** |
-| Resolution-64 accuracy: control → robust | **74.7949% → 94.6974%** |
 | Local demonstration | **Image picker · 130-image bank · Grad-CAM · Keyboard navigation** |
 
 The classification scores above use the fixed **19,500-image source test set**.
@@ -26,6 +24,19 @@ The classification scores above use the fixed **19,500-image source test set**.
 · **[Run the demo](#quick-start-run-the-desktop-demo)**
 · **[Examiner guide](docs/EXAMINER_GUIDE.md)**
 
+## Find what you need
+
+| I want to… | Go directly to |
+|---|---|
+| Read the submitted project | [Final PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf) |
+| Run predictions on the included images | [Demo quick start](#quick-start-run-the-desktop-demo) |
+| Find the dataset download and local folder | [Dataset placement](#where-to-download-the-dataset-and-where-to-put-it) |
+| Find the required model weights | [New-computer setup](#on-a-new-computer) |
+| Locate the Python implementation | [Main implementation files](#main-implementation-files) |
+| Repeat a training experiment | [Training and reproduction](#training-and-reproduction) |
+| Inspect numerical scores and plots | [Results and visual evidence](#results-and-visual-evidence) |
+| Find a file by purpose or report section | [English examiner guide](docs/EXAMINER_GUIDE.md) |
+
 ## Contents
 
 - [What the application does](#what-the-application-does)
@@ -33,12 +44,12 @@ The classification scores above use the fixed **19,500-image source test set**.
 - [Dataset and labels](#dataset-and-labels)
 - [Methods and implementation](#methods-and-implementation)
 - [Model development and results](#model-development-and-results)
-- [Robustness training](#robustness-training)
 - [Genetic algorithm experiment](#genetic-algorithm-experiment)
 - [Project structure](#project-structure)
 - [Training and reproduction](#training-and-reproduction)
 - [Results and visual evidence](#results-and-visual-evidence)
 - [Documentation and report](#documentation-and-report)
+- [Troubleshooting](#troubleshooting)
 - [Evaluation scope](#evaluation-scope)
 
 ## What the application does
@@ -52,7 +63,7 @@ The desktop application brings the main outputs together:
 - Original image and predicted class, alongside the known label when available.
 - Prediction confidence, top-three class probabilities and image loss.
 - Grad-CAM maps showing regions influencing the predicted class score.
-- A model dropdown: **Robust ResNet18 by default**, with Original ResNet18 for same-image comparison.
+- Original ResNet18 inference for the final report, with model-specific probabilities and metrics.
 - Accuracy, macro-F1, precision and recall for the loaded labelled selection.
 - A confusion matrix for selections involving multiple classes.
 - Separate recorded metrics from the complete 19,500-image test evaluation.
@@ -63,16 +74,21 @@ The desktop application brings the main outputs together:
 
 ### On the prepared project computer
 
-Double-click **`NNGA_Demo/Demo_Ac.vbs`**, or run this command from the repository root:
+To demonstrate the model evaluated in the final report, run this command from the repository root:
 
 ```powershell
-py -3.10 NNGA_Demo/demo.py
+py -3.10 NNGA_Demo/demo.py --model original
 ```
 
 Choose **Select images...**, open a class folder in `bank/`, select one or more images and
 press Open. Use the **left/right arrow keys** or Previous/Next buttons to navigate.
 
 ### On a new computer
+
+You can use `git clone` below or choose **Code → Download ZIP** on GitHub and extract the
+project. Run commands from the extracted repository root, the folder containing this README.
+The included images and stored results are already in the repository; training data and
+trained weights are separate prerequisites.
 
 **Requirements:** Python 3.10 and the trained checkpoint. CPU inference is supported;
 the recorded training experiments used a Tesla T4 GPU on Colab.
@@ -83,42 +99,82 @@ cd Neural-Network-and-Genens-s-Algor-thm-Project-Erasmus-
 py -3.10 -m pip install -r NNGA_Demo/requirements.txt
 ```
 
-Place the trained checkpoints at:
+Place the original last-block checkpoint at:
 
 ```text
 NNGA_Demo/model/best_model.pth
-NNGA_Demo/model/best_model_robust.pth
 ```
 
-The original Drive location is `MyDrive/NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth`.
-For the default robust model, download
-`MyDrive/NNGA_OUTPUTS/resnet18_controlled_robustness_training_v1/robust/best_model.pth`
-and save it locally as `best_model_robust.pth`.
-Weights are supplied separately from Git; the application checks the expected SHA-256.
+The recorded Drive location is
+`MyDrive/NNGA_OUTPUTS/resnet18_lastblock_finetune_v1/best_model.pth`.
+This is the student's Drive path, **not a public download link**. For a fresh installation,
+obtain the trained file from the author or the separately supplied model artifacts.
+The checkpoint is not included in GitHub's Download ZIP.
+
+Expected SHA-256:
+`538f2891075f0870e450cd6aa7eda0a5e06ecb73eefd14a4f6a0cd869759d54d`.
+On Windows, verify the downloaded file with:
+
+```powershell
+Get-FileHash NNGA_Demo/model/best_model.pth -Algorithm SHA256
+```
+
 Then launch:
 
 ```powershell
-py -3.10 NNGA_Demo/demo.py
+py -3.10 NNGA_Demo/demo.py --model original
 ```
 
 Examples for loading selected bank images:
 
 ```powershell
-py -3.10 NNGA_Demo/demo.py --class brain_glioma --count 3
-py -3.10 NNGA_Demo/demo.py --images "NNGA_Demo/bank/brain_glioma/01.jpg"
+py -3.10 NNGA_Demo/demo.py --model original --class brain_glioma --count 3
+py -3.10 NNGA_Demo/demo.py --model original --images "NNGA_Demo/bank/brain_glioma/01.jpg"
 ```
 
 The bank contains **five test images per class, 130 in total**. The default twelve-image
 illustration was selected as ten correct and two incorrect original-model predictions;
-robust predictions can differ. Switching the model preserves the input images and recomputes
-predictions, Grad-CAM and metrics. Folder selection chooses
+they illustrate the original model used in the report. Folder selection chooses
 input files; the network still predicts across all 26 outputs. Selection metrics describe
 the currently loaded labelled images, while the full-test panel shows the recorded benchmark.
+
+The app also retains an optional Robust profile from earlier experiments, outside the final
+report scope. Its no-argument/Windows-launcher default is still Robust; use `--model original`
+for the report-aligned workflow above. Both profiles and their checkpoint paths are documented
+in the demo guide. The full 130,000-image dataset is **not required** for the included bank.
 
 See the **[English demo guide](NNGA_Demo/README.md)** for controls, label lookup, checkpoint
 verification, Grad-CAM interpretation and troubleshooting.
 
 ## Dataset and labels
+
+### Where to download the dataset and where to put it
+
+Download the archive from the [official Kaggle dataset page](https://www.kaggle.com/datasets/obulisainaren/multi-cancer).
+Kaggle may require sign-in and acceptance of its access terms. The source ZIP is approximately
+8.62 GiB and is supplied separately from this repository. Extract it so the eight parent
+folders are directly inside this local directory:
+
+```text
+archive/Multi Cancer/Multi Cancer/
+├── ALL/
+├── Brain Cancer/
+├── Breast Cancer/
+├── Cervical Cancer/
+├── Kidney Cancer/
+├── Lung and Colon Cancer/
+├── Lymphoma/
+└── Oral Cancer/
+```
+
+Check the nesting after extraction: pass the directory containing these eight folders to
+`--data-dir`. Do not point the trainer at the outer ZIP or an extra parent directory.
+In the recorded Colab runs the extracted path was
+`/content/NNGA_DATA/Multi Cancer/Multi Cancer`; the Drive ZIP was
+`MyDrive/NNGA_DATA/Multi Cancer.zip`.
+
+### Class inventory
+
 
 The project uses the [Multi Cancer Dataset by Obuli Sai Naren](https://www.kaggle.com/datasets/obulisainaren/multi-cancer).
 Each of the 26 leaf classes contains 5,000 images. The collection includes microscopy,
@@ -154,7 +210,6 @@ same prediction. [Complete taxonomy and label definitions](docs/DATASET_TAXONOMY
 | Optimization | AdamW, weight decay, dropout, validation checkpoint selection | Train and select models consistently |
 | Search | Genetic algorithm and equal-budget random search | Explore learning rate, weight decay and dropout |
 | Explainability | Grad-CAM, probability and error analysis | Connect numerical results to image-level behaviour |
-| Robustness | Controlled image corruptions and matched augmentation training | Improve recognition under reduced image quality |
 
 ### Reproducible, known-family-grouped split
 
@@ -197,36 +252,6 @@ and dropout `0.30`. The best epoch is selected by validation macro-F1.
 The result folders include raw histories, class-wise precision/recall/F1, leaf and parent
 confusion matrices, calibration measurements and image-level examples. The report's Section 7
 and Appendix D explain the learning curves and metric interpretation.
-
-## Robustness training
-
-The robustness study evaluates recognition under **16 input conditions**: clean images and
-three levels each of blur, resolution reduction, JPEG compression, darkening and desaturation.
-The same 19,500 test images and labels are used in each condition.
-
-To improve resilience, two matched ResNet18 arms share the same initialization, training split,
-12-epoch budget and clean/stress-validation selection rule. The **robust arm** additionally
-receives one random corruption on 50% of training inputs.
-
-| Condition | Matched control accuracy | Robust accuracy | Gain |
-|---|---:|---:|---:|
-| Clean | 99.2615% | **99.5282%** | +0.2667 pp |
-| Blur sigma 2 | 77.8821% | **95.2974%** | +17.4153 pp |
-| Resolution 64 | 74.7949% | **94.6974%** | +19.9026 pp |
-| JPEG quality 15 | 82.2462% | **93.3692%** | +11.1230 pp |
-| Brightness 0.45 | 86.4000% | **98.1436%** | +11.7436 pp |
-| Grayscale | 65.5282% | **84.5487%** | +19.0205 pp |
-
-**The robust model exceeds its matched control in both accuracy and macro-F1 in all 16 conditions.**
-
-![Complete robustness comparison](research/final_report/source_scope_figures/23_degradation_and_recovery.png)
-
-The original last-block baseline and the new matched control/robust pair are separate
-checkpoints. The original clean accuracy is 99.6462%; robust training prioritizes resilience
-across clean and transformed inputs. Both original and matched results are available in the
-[complete comparison CSV](research/model_results/resnet18_controlled_robustness_internal_v1/comparison_metrics.csv).
-[Before/after image panels](research/model_results/resnet18_controlled_robustness_internal_v1/before_after_panels/)
-show how predictions change on actual transformed examples.
 
 ## Genetic algorithm experiment
 
@@ -284,9 +309,6 @@ Large data, model weights and generated runtime outputs are kept outside Git.
 | [src/build_practical_leakage_reduced_split.py](src/build_practical_leakage_reduced_split.py) | Known-family grouping and split construction |
 | [src/run_ga_random_search.py](src/run_ga_random_search.py) | GA/random hyperparameter search |
 | [src/run_gradcam_audit.py](src/run_gradcam_audit.py) | Frozen-sample Grad-CAM analysis |
-| [src/evaluate_internal_robustness.py](src/evaluate_internal_robustness.py) | Fixed-model corruption evaluation |
-| [src/train_controlled_robustness.py](src/train_controlled_robustness.py) | Matched control and robustness training |
-| [src/compare_controlled_robustness.py](src/compare_controlled_robustness.py) | Before/after robustness comparison |
 | [NNGA_Demo/demo.py](NNGA_Demo/demo.py) | Interactive application |
 
 ## Training and reproduction
@@ -299,8 +321,34 @@ For the full development environment, from the repository root:
 ```powershell
 py -3.10 -m pip install -r requirements.txt
 py -3.10 src/train.py --help
+py -3.10 -m pip install pytest
 py -3.10 -m pytest -q
 ```
+
+### Example local training command
+
+After installing the full dependencies and placing the dataset, this PowerShell command
+starts a new SmallCNN reproduction run. It is an executable example, not a command needed
+to view existing results. Choose a new output directory for each new run.
+
+```powershell
+py -3.10 src/train.py `
+  --model small_cnn --target-level subclass `
+  --data-dir "archive/Multi Cancer/Multi Cancer" `
+  --split-manifest research/splits/practical_leakage_reduced_split_v1.csv `
+  --output-dir artifacts/reproduction_smallcnn `
+  --experiment-type reproduction --epochs 25 --batch-size 32 `
+  --learning-rate 0.001 --weight-decay 0.0001 --dropout 0.35 `
+  --normalization imagenet --augmentation minimal --seed 42 `
+  --num-workers 2 --early-stopping-patience 0
+```
+
+The run writes `history.csv`, `test_metrics.json`, `classification_reports.json`,
+`test_predictions.csv`, learning curves, confusion matrices and checkpoints to its output
+directory. A CUDA GPU is used when available; the recorded full experiments used T4 GPUs.
+The model loader always receives the saved split manifest for a reportable comparison.
+
+### Recorded Colab training workflows
 
 The experiment notebooks contain the exact training commands, setup steps, integrity checks
 and resume logic. Use the matching notebook to reproduce a reported experiment:
@@ -314,14 +362,31 @@ and resume logic. Use the matching notebook to reproduce a reported experiment:
 | GA/random search | [ga_resnet18_lastblock_search_colab.ipynb](notebooks/ga_resnet18_lastblock_search_colab.ipynb) |
 | Full-data confirmation | [ga_random_full_confirmation_colab.ipynb](notebooks/ga_random_full_confirmation_colab.ipynb) |
 | Shared-test comparison | [ga_random_shared_test_colab.ipynb](notebooks/ga_random_shared_test_colab.ipynb) |
-| Initial corruption evaluation | [resnet18_internal_robustness_colab.ipynb](notebooks/resnet18_internal_robustness_colab.ipynb) |
-| Matched robustness training | [resnet18_controlled_robustness_training_colab.ipynb](notebooks/resnet18_controlled_robustness_training_colab.ipynb) |
 
-Last-block and robustness experiments require their specified initialization checkpoints.
+Last-block fine-tuning requires the specified frozen-head initialization checkpoint.
 Resume a completed or interrupted run only through its recorded contract. The
 [reproducibility guide](docs/REPRODUCIBILITY.md) explains data placement and dependencies.
 
 ## Results and visual evidence
+
+### Saved experiment directories
+
+| Experiment | Recorded outputs |
+|---|---|
+| Frozen-head ResNet18 | [resnet18_26leaf_baseline_v1](research/model_results/resnet18_26leaf_baseline_v1/) |
+| SmallCNN | [smallcnn_26leaf_baseline_v1](research/model_results/smallcnn_26leaf_baseline_v1/) |
+| Last-block fine-tuning | [resnet18_lastblock_finetune_v1](research/model_results/resnet18_lastblock_finetune_v1/) |
+| GA/random proxy search | [ga_resnet18_lastblock_search_v1](research/model_results/ga_resnet18_lastblock_search_v1/) |
+| Winners' full training/validation confirmation | [ga_random_full_confirmation_v1](research/model_results/ga_random_full_confirmation_v1/) |
+| Frozen candidates' shared test | [ga_random_shared_test_v1](research/model_results/ga_random_shared_test_v1/) |
+
+For baseline folders, `test_metrics.json` stores overall scores, `classification_reports.json`
+stores per-class precision/recall/F1, `history.csv` stores epoch values, and `learning_curves.png`
+plus `leaf_confusion_matrix.png`/`parent_confusion_matrix.png` provide plots. Larger original
+prediction packages and weights remain in Drive; verification summaries describe the compact
+evidence retained in Git. These stored results can be inspected without downloading the dataset.
+
+### Direct visual and numerical evidence
 
 | Evidence | Open |
 |---|---|
@@ -332,14 +397,12 @@ Resume a completed or interrupted run only through its recorded contract. The
 | Detailed confusion matrix | [Leaf matrix](research/model_results/resnet18_lastblock_finetune_v1/leaf_confusion_matrix.png) |
 | Grad-CAM examples | [Seven contact sheets](research/model_results/resnet18_lastblock_finetune_v1/gradcam_v1/contact_sheets/) |
 | Confidence and error analysis | [Audit folder](research/model_results/resnet18_lastblock_finetune_v1/error_analysis_v1/) |
-| All 16 robustness conditions | [Comparison CSV](research/model_results/resnet18_controlled_robustness_internal_v1/comparison_metrics.csv) |
-| Corrupted inputs and model predictions | [Before/after panels](research/model_results/resnet18_controlled_robustness_internal_v1/before_after_panels/) |
 
 ![Grad-CAM examples](research/final_report/figures/15_gradcam_examples.jpg)
 
 ## Documentation and report
 
-The English report contains **29 figures, 19 numbered data tables and 18 references**.
+The English report contains **21 figures, 14 numbered data tables and 18 references**.
 
 - [Final PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 - [Editable DOCX](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
@@ -351,12 +414,24 @@ The English report contains **29 figures, 19 numbered data tables and 18 referen
 - [Graphics catalogue](docs/MODEL_EVALUATION_GRAPHICS.md)
 - [Submission index](docs/SUBMISSION_README_EN.md)
 
+## Troubleshooting
+
+| Situation | What to check |
+|---|---|
+| Missing `best_model.pth` | Obtain the original trained checkpoint and place it in `NNGA_Demo/model/`; installing dependencies does not download project weights |
+| Missing robust checkpoint at startup | Launch the report workflow with `--model original`; no-argument startup retains the optional historical Robust default |
+| Checkpoint hash mismatch | Check the selected model, filename and SHA-256 against `NNGA_Demo/config/model_profiles.json` |
+| `No module named torch` or similar | Install `NNGA_Demo/requirements.txt` using the same `py -3.10` interpreter used to launch the app |
+| Window fails to open | Read `NNGA_Demo/output/window.log`, or run the command in a terminal to see the exception |
+| Dataset directory not found | `--data-dir` must point to the folder containing ALL, Brain Cancer and the other six parent folders |
+| Unknown true label for a new image | Prediction still works; automatic truth lookup is available for the supplied bank or checked original dataset files, not arbitrary renamed images |
+| Slow first inference | Model loading and Grad-CAM run before navigation; CPU works for the small demo, while full training was performed on GPU |
+| Split-manifest validation fails | Use the committed fixed CSV unchanged and check the recorded hash; do not generate a different split for the reported comparison |
+
 ## Evaluation scope
 
-Results describe the fixed Multi Cancer source benchmark and the declared synthetic-corruption
-conditions. The dataset has no patient/slide IDs; grouping controls known image families, while
-unknown relationships may remain. The robustness follow-up is exploratory and uses the previously
-observed source test set. Parent scores summarize dataset groups, and Grad-CAM visualizes
+Results describe the fixed Multi Cancer source benchmark. The dataset has no patient/slide IDs; grouping controls known image families, while
+unknown relationships may remain. Parent scores summarize dataset groups, and Grad-CAM visualizes
 class-score influence. The system is an educational classification project rather than a
 clinically validated diagnostic tool. Historical experiment records are preserved in `research/`.
 

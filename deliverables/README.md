@@ -5,11 +5,11 @@
 - [Final PDF](NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 - [Editable English DOCX](NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
 
-The report contains 29 figures, 19 numbered data tables and 18 references. It covers the dataset
+The report contains 21 figures, 14 numbered data tables and 18 references. It covers the dataset
 and duplicate audit, fixed split, neural-network baselines, error analysis, Grad-CAM, equal-budget
-GA/random search and matched source-image robustness experiments. The PDF was exported by the
-student. The DOCX remains the editable source; native Word pagination was not verified by the
-unavailable headless renderer.
+GA/random search. The 40-page PDF was exported by the student after the scope revision;
+its text was checked for the retained results and excluded sections. The DOCX remains
+the editable source.
 
 Superseded report drafts, companion reports and delivery archives were removed from the current
 tree. Model weights and the full dataset are distributed separately, not inside this folder.

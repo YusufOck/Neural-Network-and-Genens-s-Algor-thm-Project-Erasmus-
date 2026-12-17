@@ -11,9 +11,9 @@ have completed; opening a result or notebook does not require retraining.
 - [Editable DOCX](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
 - [Submission index](SUBMISSION_README_EN.md)
 
-The DOCX has 29 figures, 19 numbered data tables and 18 references. Cover identity, contents,
+The DOCX has 21 figures, 14 numbered data tables and 18 references. Cover identity, contents,
 figure/table lists and appendices are included. Historical development notes are retained
-separately; the report focuses on source classification and controlled-corruption robustness.
+separately; the report focuses on source classification, explainability and GA/random evaluation.
 
 ## Questions and evidence to open
 
@@ -30,9 +30,6 @@ separately; the report focuses on source classification and controlled-corruptio
 | Can we see actual correct and incorrect images? | [Prediction examples](../research/final_report/figures/17_prediction_examples.png), [all error sheets](../research/model_results/resnet18_lastblock_finetune_v1/error_analysis_v1/contact_sheets/) |
 | Where is Grad-CAM? | [Contact sheets](../research/model_results/resnet18_lastblock_finetune_v1/gradcam_v1/contact_sheets/), [audit summary](../research/model_results/resnet18_lastblock_finetune_v1/gradcam_v1/summary.json) |
 | Did GA outperform random search? | [Shared-test records](../research/model_results/ga_random_shared_test_v1/), [comparison plot](../research/final_report/figures/20_ga_shared_test.png) |
-| How much did corruption hurt? | [All-condition plot](../research/final_report/source_scope_figures/23_degradation_and_recovery.png) |
-| How much did robust training improve? | [Full comparison CSV](../research/model_results/resnet18_controlled_robustness_internal_v1/comparison_metrics.csv), [training protocol](CONTROLLED_ROBUSTNESS_TRAINING.md) |
-| Can we see corrupted inputs and predictions? | [Before/after panels](../research/model_results/resnet18_controlled_robustness_internal_v1/before_after_panels/) |
 | Can the model run live? | [English offline demo guide](../NNGA_Demo/README.md) |
 
 ## Interpreting the main figures
@@ -52,21 +49,15 @@ Only two errors cross parent groups, explaining 99.9897% parent accuracy.
 uses validation. Shared test has 52 GA-only versus 51 random-only correct cases; p = 1.0.
 The one-image net difference does not establish general GA superiority.
 
-**Figures 21–28, robustness:** the matched control and robust arms share the head-only epoch-9
-initialization and 12-epoch budget. Robust training adds one random corruption to half of
-training inputs. The selected epochs are control 7 and robust 12. Both are evaluated on
-the same 19,500 test images under 16 conditions. Robust exceeds control in accuracy and
-macro-F1 in all 16; resolution-64 accuracy improves 74.7949% to 94.6974%, grayscale 65.5282%
-to 84.5487%. The original clean baseline remains slightly higher than robust on clean images.
-Conditions are named transformations, not an equally spaced severity axis. Selected visual
-examples explain outcomes; full-cohort records establish the scores. The follow-up is exploratory.
+**Figure 21, raw validation fluctuations:** this is the same recorded 12-epoch learning
+history at full and enlarged scales; it is not another experiment. Section 10 discusses
+the source results and Section 11 concludes the report.
 
 ## Source code and notebooks
 
-The desktop demo now defaults to **Robust ResNet18** and offers **Original ResNet18** in its
-model dropdown. Switching recomputes the same selected images, Grad-CAM and metrics. The
-recorded full-test panel is model-specific; the original benchmark score is not reused as
-the robust model's score. See [checkpoint download and setup](../NNGA_Demo/README.md).
+For the report-aligned demonstration, run `py -3.10 NNGA_Demo/demo.py --model original`
+from the repository root. Additional historical model profiles remain available in the app,
+but are outside the final report scope. See [English demo setup](../NNGA_Demo/README.md).
 
 | Experiment | Python implementation | Colab notebook |
 |---|---|---|
@@ -77,8 +68,6 @@ the robust model's score. See [checkpoint download and setup](../NNGA_Demo/READM
 | Full confirmation | [Confirmation](../src/run_ga_random_full_confirmation.py) | [Full confirmation](../notebooks/ga_random_full_confirmation_colab.ipynb) |
 | Shared test | [Evaluation](../src/evaluate_ga_random_shared_test.py) | [Shared test](../notebooks/ga_random_shared_test_colab.ipynb) |
 | Grad-CAM | [Audit](../src/run_gradcam_audit.py) | [Grad-CAM](../notebooks/resnet18_lastblock_gradcam_colab.ipynb) |
-| Initial corruption audit | [Evaluation](../src/evaluate_internal_robustness.py) | [Corruption audit](../notebooks/resnet18_internal_robustness_colab.ipynb) |
-| Robustness training | [Training](../src/train_controlled_robustness.py), [comparison](../src/compare_controlled_robustness.py) | [Matched experiment](../notebooks/resnet18_controlled_robustness_training_colab.ipynb) |
 | Fixed split | [Builder](../src/build_practical_leakage_reduced_split.py) | Use the saved manifest for every comparison |
 
 See [reproducibility](REPRODUCIBILITY.md) for environments and data placement. Model weights,

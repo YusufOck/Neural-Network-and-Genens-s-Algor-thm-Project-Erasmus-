@@ -1,21 +1,21 @@
-# Professor demonstration guide
+# Report-led demonstration guide
 
-Use the [English examiner guide](EXAMINER_GUIDE.md) as the current navigation index.
-Open the [final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
-or [editable report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx).
+Start with the [final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
+and the [English examiner guide](EXAMINER_GUIDE.md). The current report has 21 figures and
+14 numbered data tables.
 
-Suggested order:
+1. Define 26-leaf prediction and the derived eight-parent result.
+2. Show the fixed known-family-grouped split and its verification report.
+3. Compare the three baselines using the same test images.
+4. Read the learning curves, confusion matrices, image examples and Grad-CAM.
+5. Explain the GA/random search design and paired comparison.
+6. Launch the report model from the repository root:
 
-1. Define 26-leaf prediction and derived eight-parent evaluation.
-2. Show the known-family-grouped fixed split and its verification report.
-3. Compare frozen-head, SmallCNN and last-block baselines on the same test images.
-4. Read the learning curves, class confusion, error examples and Grad-CAM.
-5. Explain the equal-budget GA/random comparison and its one-image difference.
-6. Show corruption failures and matched robustness recovery, including residual errors.
-7. Launch the [offline demo](../NNGA_Demo/README.md); select test images from its bank.
+```powershell
+py -3.10 NNGA_Demo/demo.py --model original
+```
 
-The examiner guide links each step to source code, notebook, JSON/CSV results and images.
-No new training is required for the meeting. The demo defaults to Robust ResNet18; the model
-dropdown also offers Original ResNet18 on the same images, with matching full-test metrics.
-Current-selection metrics are not a full-test
-estimate. A separate slide deck is not required for the report-led presentation.
+Select images from `NNGA_Demo/bank/` and navigate with the arrow keys. This uses the original
+last-block checkpoint evaluated in the report. The app's additional Robust profile and
+historical experiments remain outside the submitted report scope. See the
+[English app guide](../NNGA_Demo/README.md) for all controls and model filenames.
