@@ -15,6 +15,9 @@ def write(path,text):
 
 def main():
     p=ROOT/'README.md'; text=p.read_text(encoding='utf-8')
+    if '## Quick start: run the desktop demo' in text:
+        print('The newer project-first README is present; preserving the final delivery documentation.')
+        return
     if '**Current course submission' not in text:
         # A resumed run starts from the recorded pre-publication README, not a
         # partially rewritten document. This does not change model evidence.
