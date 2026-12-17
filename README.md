@@ -1,8 +1,8 @@
 # Multi-Cancer Image Classification
 ### Neural Networks, Transfer Learning and Genetic Algorithms
 
-**MEHMET YUSUF OCAK — ERASMUS**  
-Neural Networks and Genetic Algorithms  
+**MEHMET YUSUF OCAK — ERASMUS**<br>
+Neural Networks and Genetic Algorithms<br>
 National University of Science and Technology POLITEHNICA Bucharest
 
 An end-to-end image-classification project that combines **26-class prediction**, an
