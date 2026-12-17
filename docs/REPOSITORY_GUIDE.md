@@ -169,5 +169,5 @@ The English report is
 [`deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx`](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx).
 
 It contains 29 figures, 19 numbered data tables, 18 references, detailed methods,
-numerical results and appendices. The [user-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+numerical results and appendices. The [user-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 is retained alongside it. Superseded delivery archives and report drafts were removed.

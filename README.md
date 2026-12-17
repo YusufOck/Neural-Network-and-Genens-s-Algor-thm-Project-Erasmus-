@@ -11,7 +11,7 @@
 
 | Open | Contents |
 |---|---|
-| **[Final report — PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)** | User-exported report for reading and discussion |
+| **[Final report — PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)** | User-exported report for reading and discussion |
 | **[Final report — Word](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)** | Editable English report: 29 figures, 19 numbered data tables, 18 references |
 | **[Examiner guide](docs/EXAMINER_GUIDE.md)** | Questions, numerical evidence, visuals, code and notebook locations |
 | **[Offline demonstration](NNGA_Demo/README.md)** | Setup, image selection, keyboard controls, metrics and Grad-CAM |
@@ -338,7 +338,7 @@ directories and Drive checkpoints must not be overwritten.
 - [Current Project Plan](PROJECT_PLAN.md)
 - [Research Evidence Index](research/README.md)
 - [Current complete English report (Word)](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
-- [User-exported final PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf). The editable DOCX above remains the source document. Obsolete report drafts and delivery archives were removed during the final cleanup.
+- [User-exported final PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf). The editable DOCX above remains the source document. Obsolete report drafts and delivery archives were removed during the final cleanup.
 - [Report contents and verification notes](docs/RESULTS_UPDATE.md)
 - [Submission contents and demo requirements (English)](docs/SUBMISSION_README_EN.md)
 

@@ -5,7 +5,7 @@ It now contains 29 figures. Independent-source experiments have been removed fro
 main report per the course meeting scope; their research records are preserved separately.
 Use the [current Turkish study guide](RAPOR_CALISMA_REHBERI_TR.md) and
 [offline demonstration](../NNGA_Demo/README_TR.md). Native Word pagination has not been
-verified in this headless environment. A [user-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+verified in this headless environment. A [user-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 is also retained. Old delivery archives and report drafts were deleted during cleanup.
 
 The following describes the **archived earlier integration**, including its old PDF;

@@ -27,7 +27,7 @@ def main():
 
 | Open | Contents |
 |---|---|
-| **[Final report — PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)** | User-exported report for reading and discussion |
+| **[Final report — PDF](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)** | User-exported report for reading and discussion |
 | **[Final report — Word](deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)** | Editable English report: 29 figures, 19 numbered data tables, 18 references |
 | **[Examiner guide](docs/EXAMINER_GUIDE.md)** | Questions, numerical evidence, visuals, code and notebook locations |
 | **[Offline demonstration](NNGA_Demo/README.md)** | Setup, image selection, keyboard controls, metrics and Grad-CAM |
@@ -207,7 +207,7 @@ have completed; opening a result or notebook does not require retraining.
 
 ## Final report
 
-- [Final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+- [Final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 - [Editable DOCX](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
 - [Submission index](SUBMISSION_README_EN.md)
 
@@ -284,7 +284,7 @@ this guide, the README, the final report and linked review instructions are in E
     write('docs/PROFESSOR_DEMO_GUIDE.md', '''# Professor demonstration guide
 
 Use the [English examiner guide](EXAMINER_GUIDE.md) as the current navigation index.
-Open the [final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+Open the [final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 or [editable report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx).
 
 Suggested order:

@@ -7,7 +7,7 @@ Neural Networks and Genetic Algorithms. Delivery index updated 17 December 2026.
 ## Report and evidence
 
 - [Current editable English report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
-- [User-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+- [User-exported final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 - [Repository and evidence guide](REPOSITORY_GUIDE.md)
 - [English examiner guide](EXAMINER_GUIDE.md)
 

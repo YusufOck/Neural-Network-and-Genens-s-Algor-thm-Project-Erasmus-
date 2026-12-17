@@ -7,7 +7,7 @@ have completed; opening a result or notebook does not require retraining.
 
 ## Final report
 
-- [Final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+- [Final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 - [Editable DOCX](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
 - [Submission index](SUBMISSION_README_EN.md)
 

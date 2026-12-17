@@ -1,7 +1,7 @@
 # Professor demonstration guide
 
 Use the [English examiner guide](EXAMINER_GUIDE.md) as the current navigation index.
-Open the [final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+Open the [final PDF](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 or [editable report](../deliverables/NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx).
 
 Suggested order:

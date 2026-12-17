@@ -2,7 +2,7 @@
 
 **MEHMET YUSUF OCAK — ERASMUS**
 
-- [Final PDF](NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated_FINISHED_PROJECT.pdf)
+- [Final PDF](NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.pdf)
 - [Editable English DOCX](NNGA_Final_Report_Mehmet_Yusuf_Ocak_Erasmus_Updated.docx)
 
 The report contains 29 figures, 19 numbered data tables and 18 references. It covers the dataset
